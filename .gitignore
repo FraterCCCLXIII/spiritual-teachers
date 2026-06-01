@@ -4,5 +4,4 @@ build/
 .cache-loader/
 *.log
 .DS_Store
-*.lcpdf
-*.lcpl
+source/

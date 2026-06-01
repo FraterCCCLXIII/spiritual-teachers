@@ -8,7 +8,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TXT = ROOT / "scripts" / "rawlinson-extract" / "book-of-enlightened-masters.txt"
+SOURCE_DIR = ROOT / "source" / "rawlinson"
+TXT = SOURCE_DIR / "book-of-enlightened-masters.txt"
 OUT_JSON = ROOT / "scripts" / "rawlinson-directory.json"
 OUT_MD = ROOT / "scripts" / "rawlinson-directory.md"
 

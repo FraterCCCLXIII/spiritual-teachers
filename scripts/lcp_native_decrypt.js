@@ -3,10 +3,11 @@ const path = require("path");
 const zlib = require("zlib");
 
 const ROOT = path.resolve(__dirname, "..");
+const SOURCE_DIR = path.join(ROOT, "source", "rawlinson");
 const LCP_NODE = "/Applications/Thorium.app/Contents/Resources/app.asar.unpacked/external-assets/lcp.node";
-const LCPL = path.join(ROOT, "bookofenlightene00rawl.lcpl");
-const LCPDF = path.join(ROOT, "The book of enlightened masters.lcpdf");
-const OUT_DIR = path.join(ROOT, "scripts", "rawlinson-extract");
+const LCPL = path.join(SOURCE_DIR, "bookofenlightene00rawl.lcpl");
+const LCPDF = path.join(SOURCE_DIR, "The book of enlightened masters.lcpdf");
+const OUT_DIR = SOURCE_DIR;
 const OUT_PDF = path.join(OUT_DIR, "book-of-enlightened-masters.pdf");
 
 const passphrase = process.env.ARCHIVE_ORG_EMAIL || process.argv[2];

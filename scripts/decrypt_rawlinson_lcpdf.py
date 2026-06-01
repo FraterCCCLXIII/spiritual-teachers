@@ -17,9 +17,10 @@ from pathlib import Path
 from Crypto.Cipher import AES
 
 ROOT = Path(__file__).resolve().parent.parent
-LCPDF = ROOT / "The book of enlightened masters.lcpdf"
-LCPL = ROOT / "bookofenlightene00rawl.lcpl"
-OUT_DIR = ROOT / "scripts" / "rawlinson-extract"
+SOURCE_DIR = ROOT / "source" / "rawlinson"
+LCPDF = SOURCE_DIR / "The book of enlightened masters.lcpdf"
+LCPL = SOURCE_DIR / "bookofenlightene00rawl.lcpl"
+OUT_DIR = SOURCE_DIR
 AES_BLOCK = 16
 
 
