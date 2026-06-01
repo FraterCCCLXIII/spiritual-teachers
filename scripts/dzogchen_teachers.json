@@ -1,0 +1,1811 @@
+{
+  "teachers": [
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1943",
+      "nationality": "Tibetan",
+      "current_location": "China",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "alak-zenkar-rinpoche",
+      "name": "Alak Zenkar Rinpoche",
+      "status": "living",
+      "bio": "Alak Zenkar Rinpoche Tupten Nyima, born in 1943 in Lhagang, East Tibet, was recognized as the incarnation of Alak Zenkar Pema Ngödrup Rolwé Dorje. Renowned as a pivotal figure in the revival of Buddhism and Tibetan literature in Kham, he was nurtured under masters including the Sixth Dzogchen Rinpoche and Khenpo Yönten Gönpo. His contributions include significant translations and scholarly works, alongside roles in educational institutions and cultural preservation in Tibet and China.",
+      "core_teachings": [
+        "Dzogchen and Tibetan literary revival",
+        "Nyingma scriptural transmission",
+        "Rimé non-sectarian scholarship"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1975",
+      "nationality": "Tibetan",
+      "current_location": "Finland",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "tulku-dakpa-rinpoche",
+      "name": "Tulku Dakpa Rinpoche",
+      "status": "living",
+      "update_slug": "tulku-dakpa",
+      "bio": "Tulku Dakpa Rinpoche, born in 1975, is a prominent lama in the Nyingma School, recognized by Mindrolling Trichen Rinpoche as the reincarnation of Drupwang Rogza Sonam Palge. He received rigorous training at Mindrolling Monastery's University of Tibetan Buddhism, mastering sutra and tantra. In 2005, Rinpoche founded Danakosha Ling in Finland, becoming the first resident Tibetan Buddhist master there, and teaches extensively worldwide.",
+      "core_teachings": [
+        "Nyingma sutra and tantra",
+        "Mindrolling lineage empowerments",
+        "Secular ethics and the Four Noble Truths"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1952",
+      "nationality": "Tibetan",
+      "current_location": "Montana, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "tulku-sang-ngag",
+      "name": "Tulku Sang-ngag",
+      "status": "living",
+      "bio": "Gochen Tulku Sang-ngag Rinpoche, born in 1952 in Chamdo, Tibet, hails from the renowned Namchak family linked to the hermitage of Tsasum Lingpa. Recognized in childhood by Jamyang Khyentse Chökyi Lodrö and Dzigar Kongtrul Rinpoche, he embodies the lineage of Gyelwa Chokyang, one of Guru Rinpoche's heart disciples. He founded Ewam International Centers worldwide, including the Garden of One Thousand Buddhas in Montana.",
+      "core_teachings": [
+        "Namchak lineage meditation",
+        "Dzogchen and scholarship",
+        "Ewam center dharma propagation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1953",
+      "nationality": "Tibetan",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khenpo-namdrol-rinpoche",
+      "name": "Khenpo Namdrol Rinpoche",
+      "status": "living",
+      "bio": "Khenchen Namdrol Tsering, born in 1953 in Samar, Derge, is a distinguished figure in the Nyingma tradition, revered for his expertise in the Guhyagarbha Tantra and its commentaries. He fled Tibet in 1959 and ordained at thirteen under Penor Rinpoche's guidance. He established the Ngagyur Nyingma Institute at Namdroling Monastery in 1978 and teaches globally from the Palyul Retreat Centre in Nepal.",
+      "core_teachings": [
+        "Guhyagarbha Tantra commentary",
+        "Nyingma philosophical training",
+        "Longchen Nyingtik practice"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "",
+      "website": "",
+      "teacher": "Chögyal Namkhai Norbu",
+      "school": "",
+      "slug": "malcolm-smith",
+      "name": "Malcolm Smith",
+      "status": "living",
+      "bio": "Ācārya Malcolm Smith is a practitioner and translator specializing in Dzogchen, a student of the Great Perfection since 1992 under Chögyal Namkhai Norbu, Kunzang Dechen Lingpa, and Taklung Tsetrul Rinpoche. A veteran of a traditional three-year solitary retreat, he was awarded the Ācārya degree by the Sakya Institute in 2004 and graduated from Shang Shung Institute's School of Tibetan Medicine in 2009. He has translated major texts including Buddhahood in This Life and volumes of the Seventeen Dzogchen Tantras.",
+      "core_teachings": [
+        "Seventeen Dzogchen Tantras translation",
+        "Aural and textual Dzogchen lineages",
+        "Yoga of the Natural State"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "chokyi-nyima-rinpoche",
+      "name": "Chökyi Nyima Rinpoche",
+      "status": "living",
+      "update_slug": "chokyi-nyima-rinpoche",
+      "bio": "Chökyi Nyima Rinpoche is a Tibetan Buddhist teacher and meditation master, abbot of Ka-Nying Shedrub Ling Monastery in Kathmandu, Nepal. He is the author of several books, founder of meditation centers around the world, and an acclaimed teacher teaching internationally. His teachings integrate Dzogchen with Mahamudra and emphasize accessible meditation for Western students.",
+      "core_teachings": [
+        "Ka-Nying Shedrub Ling abbotship",
+        "Dzogchen and Mahamudra integration",
+        "Universal dharma for lay practitioners"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Nepalese Tibetan",
+      "current_location": "International",
+      "website": "https://pundarika.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "tsoknyi-rinpoche",
+      "name": "Tsoknyi Rinpoche",
+      "status": "living",
+      "update_slug": "tsoknyi-rinpoche",
+      "profile_completeness": "full",
+      "bio": "Tsoknyi Rinpoche or Ngawang Tsoknyi Gyatso is a Nepalese Tibetan Buddhist teacher and author, and the founder of the Pundarika Foundation. He is the third Tsoknyi Rinpoche, recognized by the 16th Karmapa as the reincarnation of Drubwang Tsoknyi Rinpoche. He is a tulku of the Drukpa Kagyü and Nyingma traditions and the holder of the Ratna Lingpa and Tsoknyi lineages.",
+      "core_teachings": [
+        "Essence love and subtle body",
+        "Pundarika Foundation retreats",
+        "Dzogchen in everyday life"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1975",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "https://tergar.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "yongey-mingyur-rinpoche",
+      "name": "Yongey Mingyur Rinpoche",
+      "status": "living",
+      "update_slug": "yongey-mingyur-rinpoche",
+      "profile_completeness": "full",
+      "bio": "Yongey Mingyur Rinpoche is a Tibetan teacher and master of the Karma Kagyu and Nyingma lineages of Tibetan Buddhism. He has authored two best-selling books and oversees the Tergar Meditation Community, a global network of Buddhist meditation centers. His teaching emphasizes joyful awareness, accessible meditation, and scientific collaboration on mindfulness research.",
+      "core_teachings": [
+        "Joyful awareness meditation",
+        "Tergar Meditation Community",
+        "Dzogchen and Mahamudra"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Indian Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khandro-rinpoche",
+      "name": "Khandro Rinpoche",
+      "status": "living",
+      "update_slug": "khandro-rinpoche",
+      "bio": "Mindrolling Jetsün Khandro Rinpoche is a lama in Tibetan Buddhism, born in Kalimpong, India, daughter of the late Mindrolling Trichen. Recognized by the 16th Karmapa at age two as the reincarnation of the Great Dakini Urgyen Tsomo of Tsurphu Monastery, she is considered an incarnation of Yeshe Tsogyal. She teaches internationally, emphasizing precise Vajrayana practice and the role of women in Buddhism.",
+      "core_teachings": [
+        "Mindrolling lineage",
+        "Dakini practice and women's dharma",
+        "Rigpa and compassionate activity"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "Tulku Urgyen Rinpoche",
+      "school": "",
+      "slug": "tsikey-chokling-rinpoche",
+      "name": "Tsikey Chokling Rinpoche",
+      "status": "living",
+      "update_slug": "tsikey-chokling-rinpoche",
+      "bio": "Tsikey Chokling Rinpoche was a revered teacher, writer, and master of Vajrayana ceremonies within the Nyingma tradition, recognized as the fourth reincarnation of Chokgyur Lingpa by the 16th Karmapa. Born as the second son of Tulku Urgyen Rinpoche, he upheld the Chokling Tersar lineage. He oversaw monasteries and centers across Tibet, India, Bhutan, and Sikkim.",
+      "core_teachings": [
+        "Chokling Tersar lineage",
+        "Vajrayana ritual mastery",
+        "Terma revelation tradition"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "https://ligmincha.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "tenzin-wangyal-rinpoche",
+      "name": "Tenzin Wangyal Rinpoche",
+      "status": "living",
+      "update_slug": "tenzin-wangyal-rinpoche",
+      "profile_completeness": "full",
+      "bio": "Tenzin Wangyal Rinpoche is a teacher of the Bon Tibetan religious tradition, founder and director of the Ligmincha Institute and Chamma Ling centers dedicated to Bon teachings. He integrates ancient Bon Dzogchen with contemporary neuroscience and dream yoga, making the teachings accessible to Western practitioners. He teaches globally on trekchö, tögal, and the nature of mind.",
+      "core_teachings": [
+        "Bon Dzogchen trekchö and tögal",
+        "Dream yoga and sleep yoga",
+        "Ligmincha Institute programs"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1925",
+      "nationality": "Tibetan",
+      "current_location": "Kathmandu, Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lopon-tenzin-namdak",
+      "name": "Lopon Tenzin Namdak",
+      "status": "deceased",
+      "died": "2025",
+      "update_slug": "lopon-tenzin-namdak",
+      "bio": "Lopön Tenzin Namdak (1925–2025) was the preeminent senior teacher of Bon, specializing in Dzogchen and the Mother Tantras. He earned his geshe degree at Menri Monastery and established significant Bonpo educational institutions in India and Nepal. He played a crucial role in preserving Bon traditions and teaching Western students worldwide until his passing in June 2025.",
+      "core_teachings": [
+        "Bon Dzogchen and Mother Tantras",
+        "Menri Monastery education",
+        "Zhang Zhung oral tradition"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "French",
+      "current_location": "France",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "jean-luc-achard",
+      "name": "Jean-Luc Achard",
+      "status": "living",
+      "bio": "Jean-Luc Achard is a Researcher at CNRS specializing in Tibetan Studies, focusing on the history and doctrinal specifics of the Dzogchen tradition within the Nyingma and Bön schools. His approach combines philological and doctrinal studies of ancient and modern texts, particularly the Seventeen Tantras and Nyingthig cycles. He regularly publishes in the Revue d'Études Tibétaines.",
+      "core_teachings": [
+        "Dzogchen philological research",
+        "Seventeen Tantras scholarship",
+        "Nyingma and Bön doctrinal comparison"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "San Francisco, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "chaphur-rinpoche",
+      "name": "Chaphur Rinpoche",
+      "status": "living",
+      "bio": "Geshe Chaphur Rinpoche, born in Amdo Ngaba, Eastern Tibet, was identified as the reincarnation of Chaphur Phuntsok Wangyal Rinpoche by eminent lamas including Bon-Gya Rinpoche. He earned his Geshe degree from Menri Monastery in 2008 and served as president of the Bon School of Dialectics. Founder of the Gyalshen Institute in San Francisco, he specializes in the Oral Tradition of Zhang Zhung.",
+      "core_teachings": [
+        "Bon Zhang Zhung oral tradition",
+        "Pure Dzogchen practice",
+        "Bon philosophical dialectics"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khemsar-rinpoche",
+      "name": "Khemsar Rinpoche",
+      "status": "living",
+      "bio": "Lama Khemsar Rinpoche, the 17th Lama Phuntsog T. Khemsar Rinpoche, is a distinguished master of Yungdrung Bön Buddhism and a prominent spiritual figure in the West. He founded the Tibetan Yungdrung Bön Study Centre in the UK, the Tibetan Yungdrung Bön Institute in Miami, and Kun-zhi-Ling centers in Lugano and Torino. His teachings advocate living religiously through practice rather than mere discussion.",
+      "core_teachings": [
+        "Yungdrung Bön Dzogchen",
+        "Inner wisdom over external attachment",
+        "Cross-tradition spiritual practice"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "California, USA",
+      "website": "https://dharmata.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "anam-thubten",
+      "name": "Anam Thubten",
+      "status": "living",
+      "bio": "Anam Thubten is a Tibetan Buddhist teacher known for accessible teachings on meditation and mindfulness. Raised in Tibet, he began Buddhist training in the Nyingma tradition at a young age under notable masters. Since the 1990s he has shared his wisdom with Western audiences as spiritual adviser and Dharma teacher for the Dharmata Foundation, and authored The Magic of Awareness and No Self, No Problem.",
+      "core_teachings": [
+        "Direct awareness meditation",
+        "No-self and emptiness",
+        "Mindfulness in daily life"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Colorado, USA",
+      "website": "https://msb.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "dzigar-kongtrul-rinpoche",
+      "name": "Dzigar Kongtrul Rinpoche",
+      "status": "living",
+      "update_slug": "dzigar-kongtrul-rinpoche",
+      "bio": "Dzigar Kongtrul Rinpoche is a Tibetan Buddhist teacher and founder of Mangala Shri Bhuti, rooted in the Longchen Nyingtik and Khyen-Kong-Chok-Sum lineages of the Nyingma tradition originating with Jamgon Kongtrul Lodro Thaye. He is the author of many books including It's Up to You, Light Comes Through, and Training in Tenderness. He teaches globally on compassion, self-reflection, and Dzogchen.",
+      "core_teachings": [
+        "Longchen Nyingtik lineage",
+        "Tsewa and compassionate warrior training",
+        "Rimé non-sectarian practice"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Canada",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khenpo-sonam",
+      "name": "Khenpo Sonam",
+      "status": "living",
+      "bio": "Khenpo Sonam, also known as Professor Sonam, has served as resident Khenpo at Thrangu Monastery Canada since March 2013. Born into a family of six siblings, he embraced monastic life at age seven and pursued further studies in South India under various Tibetan Buddhist scholars. He teaches on Shantideva's Way of the Bodhisattva and Gampopa's Precious Garland of the Supreme Path.",
+      "core_teachings": [
+        "Kagyu monastic education",
+        "Bodhisattva path texts",
+        "Buddhist debate and philosophy"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "California, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-drimed-lodro",
+      "name": "Lama Drimed Lodro",
+      "status": "living",
+      "bio": "Lama Drimed Lodro Rinpoche, born in Tibet, began Buddhist studies at twelve under Galo Rinpoche and studied fourteen years at Sertha Larung Five Sciences Buddhist Academy under H.H. Jigme Phuntsok Rinpoche. He received extensive empowerments from Penor Rinpoche and Yangthang Rinpoche. In 2003 he moved to the U.S., founding the Shensem Tsogpa Tibetan Cultural Center and Dechen Rang Dharma Center.",
+      "core_teachings": [
+        "Sertha Larung Khenpo training",
+        "Vajrayana empowerments",
+        "Ngondro and Dzogchen"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1949",
+      "nationality": "Tibetan",
+      "current_location": "France",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-jigme-rinpoche",
+      "name": "Lama Jigme Rinpoche",
+      "status": "living",
+      "update_slug": "lama-jigme-rinpoche",
+      "bio": "Lama Jigme Rinpoche, born in 1949 in Kham, Tibet, is a prominent teacher in the Karma Kagyu school and brother of the late 14th Shamar Rinpoche. Appointed by the 16th Karmapa as his European representative, he oversees Dhagpo Kagyu Ling in France. He fled Tibet in 1959 and received extensive transmissions from the 16th Karmapa.",
+      "core_teachings": [
+        "Karma Kagyu European transmission",
+        "Dhagpo Kagyu Ling leadership",
+        "Mahamudra and Dzogchen"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1925",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "gyatrul-rinpoche",
+      "name": "Gyatrul Rinpoche",
+      "status": "deceased",
+      "bio": "Gyatrul Rinpoche (1925–2023) was a revered senior lama of the Palyul lineage within the Nyingma school, recognized as the reincarnation of Sampa Künkyap by Jamyang Khyentse Chökyi Lodrö. Following exile from Tibet in 1959, he established Buddhist centers across North America, notably Tashi Choling in Oregon and Orgyen Dorje Den in San Francisco. He passed away on April 8, 2023, in Half Moon Bay, California.",
+      "core_teachings": [
+        "Palyul Nyingma lineage",
+        "Dzogchen retreat practice",
+        "North American center founding"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "Garchen Rinpoche",
+      "school": "",
+      "slug": "traga-rinpoche",
+      "name": "Traga Rinpoche",
+      "status": "living",
+      "bio": "Traga Rinpoche is a revered Dzogchen master renowned for profound teachings and extensive retreat experience. Trained under Drikung Kyabgon Chetsang and Garchen Rinpoche, he received comprehensive instruction in Drikung Kagyu texts, Mahamudra, and the entire Dzogchen Yangzab tradition. In 1998 he was enthroned as Lopon Rinpoche at the Garchen Buddhist Institute.",
+      "core_teachings": [
+        "Dzogchen Yangzab tradition",
+        "Drikung Kagyu Mahamudra",
+        "Intensive retreat practice"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1944",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "bhakha-tulku",
+      "name": "Bhakha Tulku",
+      "status": "living",
+      "bio": "Bhakha Tulku Rinpoche, also known as Bhakha Tulku Pema Tenzing (b. 1944), is the tenth incarnation in the Bhakha Tulku lineage from Bhakha Gompa in southeastern Tibet. Recognized as a tulku by the 16th Karmapa and Dudjom Rinpoche, he is considered an incarnation of Pema Lingpa. He has undergone extensive traditional training including a three-year retreat and studies at Mindroling Monastery.",
+      "core_teachings": [
+        "Pema Lingpa lineage",
+        "Mindroling monastic training",
+        "Three-year retreat practice"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "British",
+      "current_location": "Wales, UK",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "ngakchang-rinpoche",
+      "name": "Ngakchang Rinpoche",
+      "status": "living",
+      "bio": "Ngak'chang Rinpoche, founder of the international Nyingma organization Sang-ngak-chö-dzong, was recognized by Dudjom Rinpoche as the reincarnation of Aro Yeshé, son of Khyungchen Aro Lingma. Between 1970 and 1984 he studied extensively in the Himalayas under revered Nyingma masters. He and Khandro Déchen teach spiritual practices integrated into daily life.",
+      "core_teachings": [
+        "Aro gTér lineage",
+        "Ngakpa non-monastic training",
+        "Vajrayana in everyday life"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "",
+      "website": "",
+      "teacher": "Wangdor Rinpoche",
+      "school": "",
+      "slug": "lama-lena",
+      "name": "Lama Lena",
+      "status": "living",
+      "bio": "Lama Lena (Yeshe Kaytup) is a teacher of Direct Mind Perception Meditation (Dzogchen and Mahamudra) and a lineage holder of several traditions, revered for her clear, poetic, and humorous teaching style. Beginning in 1972 she studied with Lama Thubten Yeshe in Nepal, then spent seven years in retreat under Ven. Wangdor Rimpoche at Tso Pema. She travels widely teaching and translating from the lineages she holds.",
+      "core_teachings": [
+        "Direct mind perception",
+        "Dzogchen and Mahamudra",
+        "Tso Pema lineage"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "Michigan, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "traktung-yeshe-dorje",
+      "name": "Traktung Yeshe Dorje",
+      "status": "living",
+      "bio": "Traktung Rinpoche, also known as Stuart Alan Kirkpatrick, leads the Vajrayana Buddhist community Flaming Jewel based in Ann Arbor. Since 1990 he has spread teachings across the US, Europe, and Latin America. Recognized as a tulku of Do Khyentse Yeshe Dorje, an incarnation of Jigme Lingpa and Dorje Trollo, he honors Dungsay Thinley Norbu as his root lama.",
+      "core_teachings": [
+        "Do Khyentse Yeshe Dorje lineage",
+        "Flaming Jewel sangha",
+        "Ngakpa dratsang preservation"
+      ],
+      "known_also_as": [
+        "Stuart Alan Kirkpatrick"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "California, USA",
+      "website": "https://pristinemind.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "orgyen-chowang",
+      "name": "Orgyen Chowang",
+      "status": "living",
+      "bio": "Orgyen Chowang Rinpoche, a meditation master based in the San Francisco Bay Area, is renowned for teachings on unconditional happiness. A disciple of Jigmed Phuntsok Rinpoche, he spent nine formative years at Larung Gar in Tibet. In 1996 he began teaching in the United States and established the Pristine Mind Foundation in 2011.",
+      "core_teachings": [
+        "Pristine Mind meditation",
+        "Unconditional happiness",
+        "Dzogchen at Larung Gar"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1947",
+      "nationality": "American",
+      "current_location": "Colorado, USA",
+      "website": "https://www.taramandala.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "tsultrim-allione",
+      "name": "Tsultrim Allione",
+      "status": "living",
+      "update_slug": "tsultrim-allione",
+      "bio": "Lama Tsultrim Allione is an author and teacher who studied in Tibetan Buddhism's Karma Kagyu lineage. Born in 1947 in Maine, she became one of the first American women ordained as a Tibetan nun in 1970. She is best known for Women of Wisdom and founded Tara Mandala, a retreat center in southern Colorado, in 1993 with her husband David Petit.",
+      "core_teachings": [
+        "Chöd and dakini practice",
+        "Women of Wisdom namtar",
+        "Tara Mandala retreats"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1963",
+      "nationality": "Tibetan",
+      "current_location": "Belgium",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "dzogchen-ranyak-patrul-rinpoche",
+      "name": "Ranyak Patrul",
+      "status": "living",
+      "update_slug": "dzogchen-ranyak-patrul-rinpoche",
+      "bio": "Ranyak Patrul Rinpoche, born in 1963 near Dzogchen Monastery in Kham, is a revered Nyingma lama and author, recognized as the fourth reincarnation of Dza Patrul Rinpoche in 1997 by Mindrolling Trichen Rinpoche. Founder of the Dzogchen Centre Belgium and Zangdok Palri Institute, he oversees global projects promoting Buddhist education and translation.",
+      "core_teachings": [
+        "Patrul Rinpoche lineage",
+        "Dzogchen Centre Belgium",
+        "Nyingma philosophical education"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "British",
+      "current_location": "Mexico",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "keith-dowman",
+      "name": "Keith Dowman",
+      "status": "living",
+      "bio": "Keith Dowman, known as 'golden dorje,' is a revered translator and teacher of Dzogchen with over five decades of Buddhist practice. Originally from England, he arrived in Banares in 1966 and later settled in Kathmandu, studying under Dudjom Rinpoche and Kanjur Rinpoche. Based in Tepoztlan, Mexico since 2021, he continues to teach radical Dzogchen worldwide.",
+      "core_teachings": [
+        "Radical nonsectarian Dzogchen",
+        "Longchenpa translations",
+        "Direct introduction to rigpa"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1950",
+      "nationality": "American",
+      "current_location": "California, USA",
+      "website": "https://www.alanwallace.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "b-allan-wallace",
+      "name": "B. Allan Wallace",
+      "status": "living",
+      "bio": "Bruce Alan Wallace (born 1950) is a prominent American author and expert in Tibetan Buddhism, exploring intersections of Eastern and Western scientific and philosophical inquiry. He founded the Santa Barbara Institute for Consciousness Studies and was ordained as a Buddhist monk by the Dalai Lama in 1975. He leads the Shamatha Project and conducts retreats globally.",
+      "core_teachings": [
+        "Shamatha and contemplative science",
+        "Buddhism and neuroscience dialogue",
+        "Dzogchen and Madhyamaka"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "North Carolina, USA",
+      "website": "https://www.pemakhandro.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "pema-khandro",
+      "name": "Pema Khandro",
+      "status": "living",
+      "bio": "Pema Khandro is a scholar-practitioner and Tibetan Buddhism teacher, founder of Ngakpa International, Dakini Mountain Retreat Center, and the Buddhist Studies Institute. With a Ph.D. in Buddhist Studies, she holds lineage in Nyingma and Kagyu traditions and is recognized as a tulku. She specializes in Vajrayana and Dzogchen, emphasizing non-monastic training in North America.",
+      "core_teachings": [
+        "Ngakpa non-monastic Vajrayana",
+        "Dakini Mountain retreats",
+        "Dzogchen for lay practitioners"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Scottish",
+      "current_location": "Scotland",
+      "website": "",
+      "teacher": "Chhimed Rigdzin Lama",
+      "school": "",
+      "slug": "james-low",
+      "name": "James Low",
+      "status": "living",
+      "bio": "James Low is a dedicated disciple and teacher within the Byangter and Khordong lineages, following Chhimed Rigdzin Lama. His journey began in the 1960s in India under Kalu Rinpoche, Chatral Rinpoche, and Dudjom Rinpoche. Since 1976 he has taught with full lineage authority, focusing on making Dzogchen teachings relevant to Western audiences.",
+      "core_teachings": [
+        "Byangter and Khordong Dzogchen",
+        "CR Lama lineage translations",
+        "Dharma in everyday life"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1935",
+      "nationality": "Tibetan",
+      "current_location": "Dharamshala, India",
+      "website": "https://www.dalailama.com/",
+      "teacher": "",
+      "school": "",
+      "slug": "dalai-lama",
+      "name": "Dalai Lama",
+      "status": "living",
+      "update_slug": "dalai-lama",
+      "bio": "The 14th Dalai Lama, Tenzin Gyatso, is the highest spiritual leader of Tibetan Buddhism and former head of state of Tibet. Born on 6 July 1935, he is considered a living Bodhisattva and emanation of Avalokiteśvara. He retired as political head in 2011 and resides in Dharamshala, India, promoting global peace, compassion, and interfaith dialogue.",
+      "core_teachings": [
+        "Compassion and nonviolence",
+        "Madhyamaka and Dzogchen",
+        "Secular ethics"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "chamtrul-rinpoche",
+      "name": "Chamtrul Rinpoche",
+      "status": "living",
+      "bio": "Chamtrul Rinpoche Lobsang Gyatso, recognized as the reincarnation of the second Chamtrul Rinpoche, Pema Nangsel Dorje, began monastic training at fourteen under Dzogchen Master Naljor Yeshe Wangchuk. Awarded the title of Khenpo, he possesses deep knowledge of Sutra, Tantra, and Buddhist philosophy. He teaches worldwide, emphasizing non-violence, inner peace, and harmony.",
+      "core_teachings": [
+        "Sutra, Tantra, and philosophy",
+        "Non-violence and inner peace",
+        "Dzogchen master Naljor Yeshe Wangchuk lineage"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1961",
+      "nationality": "Bhutanese",
+      "current_location": "International",
+      "website": "https://www.siddharthasintent.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "dzongsar-khyentse",
+      "name": "Dzongsar Khyentse",
+      "status": "living",
+      "update_slug": "dzongsar-khyentse",
+      "profile_completeness": "full",
+      "bio": "Dzongsar Jamyang Khyentse Rinpoche, also known as Khyentse Norbu, is a Tibetan/Bhutanese lama, filmmaker, and writer. He is the author of What Makes You Not a Buddhist, Not for Happiness, and The Guru Drinks Bourbon. He leads Siddhartha's Intent and upholds the Khyentse lineage of Rimé teachings including Dzogchen.",
+      "core_teachings": [
+        "Rimé non-sectarian Buddhism",
+        "Ngöndro and preliminary practices",
+        "Madhyamaka and Dzogchen"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1955",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "gangteng-tulku",
+      "name": "Gangteng Tulku",
+      "status": "living",
+      "bio": "Gangteng Tulku Rinpoche, Kunzang Rigdzin Pema Namgyal, born in 1955 in Trongsa, Central Bhutan, is the ninth Gangteng Tulku and a master of Dzogchen within the Nyingma tradition. Enthroned at Gangteng Gompa at 16, he has dedicated his life to transmitting Pema Lingpa's teachings globally since 1986, establishing Yeshe Khorlo Centres worldwide.",
+      "core_teachings": [
+        "Pema Lingpa treasure lineage",
+        "Dzogchen transmission",
+        "Yeshe Khorlo Centres"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1950",
+      "nationality": "American",
+      "current_location": "Massachusetts, USA",
+      "website": "https://www.surya.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "surya-das",
+      "name": "Surya Das",
+      "status": "living",
+      "update_slug": "surya-das",
+      "bio": "Lama Surya Das (born Jeffrey Miller, 1950) is an American lama in the Tibetan Buddhist tradition, Dharma heir of Nyoshul Khenpo Rinpoche. He co-founded the Dzogchen Foundation and Center in 1991 and is a prolific author, poet, and meditation teacher renowned for interfaith dialogue. Based in Cambridge, Massachusetts, he continues to promote Buddhism in the West.",
+      "core_teachings": [
+        "Dzogchen Foundation teachings",
+        "Nyoshul Khenpo lineage",
+        "Interfaith dialogue"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1950",
+      "nationality": "Tibetan",
+      "current_location": "New York, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khenpo-tsewang-dongyal",
+      "name": "Khenpo Tsewang Dongyal",
+      "status": "living",
+      "bio": "Khenpo Tsewang Dongyal Rinpoche, born in 1950 in Kham, Tibet, is a renowned Tibetan Buddhist master and scholar, recognized as the reincarnation of Khenpo Sherab Khyentse. In 1988 he co-founded the Padmasambhava Buddhist Center and has authored numerous Dharma books. He travels globally teaching and preserving the Nyingma tradition's cultural history.",
+      "core_teachings": [
+        "Padmasambhava Buddhist Center",
+        "Nyingma cultural preservation",
+        "Guru Rinpoche legacy"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1965",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "https://www.nalandabodhi.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "dzogchen-ponlop-rinpoche",
+      "name": "Dzogchen Ponlop",
+      "status": "living",
+      "update_slug": "dzogchen-ponlop-rinpoche",
+      "bio": "The 7th Dzogchen Ponlop is abbot of Dzogchen Monastery, founder and spiritual director of Nalandabodhi and the Nītārtha Institute for Higher Buddhist Studies. He is one of the highest tülkus in the Nyingma lineage and an accomplished Karma Kagyu lineage holder, a leading Tibetan Buddhist scholar and meditation master.",
+      "core_teachings": [
+        "Nalandabodhi and Nītārtha Institute",
+        "Mahamudra and Dzogchen",
+        "Mind training (lojong)"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Danish",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "erik-pema-kunsang",
+      "name": "Erik Pema Kunsang",
+      "status": "living",
+      "bio": "Erik Pema Kunsang is a Danish translator and was, along with Marcia Binder Schmidt, director of Rangjung Yeshe Translations and Publications in Kathmandu. He has translated over fifty volumes of Tibetan texts and oral teachings. His projects include the Rangjung Yeshe Wiki, compiling an extensive glossary bridging Tibetan and English Buddhist terminology.",
+      "core_teachings": [
+        "Nyingma text translation",
+        "Rangjung Yeshe publications",
+        "Tibetan-English Buddhist glossary"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "dungsey-garab-dorje-rinpoche",
+      "name": "Garab Dorje Rinpoche",
+      "status": "living",
+      "bio": "Dungsey Garab Dorje Rinpoche, born in Brekha, Bhutan, embodies the lineage of King Trisong Detsen and Guru Padmasambhava through H.H. Dudjom Rinpoche and H.H. Dungse Thinley Norbu Rinpoche. He studied at Penor Rinpoche's Institute and Mindroling Monastery and oversees monks, nuns, and elderly at multiple centers in Bhutan. He leads the Dudjom New Treasure Lineage with devotion and wisdom.",
+      "core_teachings": [
+        "Dudjom New Treasure Lineage",
+        "Vajrakilaya and Tröma Nakmo",
+        "Bhutanese dharma centers"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "tulku-thadral",
+      "name": "Tulku Thadral",
+      "status": "living",
+      "bio": "Tulku Thadral Rinpoche, born in India, is recognized as the reincarnation of Lama Thadral Dorje by Dudjom Rinpoche Jigdral Yeshe Dorje. He received extensive teachings from Dudjom Rinpoche, Dilgo Khyentse Rinpoche, and Kyabje Trulshik Rinpoche. In 1998 he was enthroned and appointed Principal of the Dudjom Shedra, teaching philosophy, meditation, and ritual globally.",
+      "core_teachings": [
+        "Dudjom Tersar lineage",
+        "Dudjom Shedra education",
+        "Longchen Nyingthik practice"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Austrian",
+      "current_location": "Austria",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "orgyen-jigme-rinpoche",
+      "name": "Orgyen Jigme Rinpoche",
+      "status": "living",
+      "bio": "Orgyen Tenzin Jigme, also known as Markus Amann, resides in Austria with a background in Philosophy and a Master's degree from Vienna University. His journey into Buddhist view and meditation began in the nineties under students of Chogyam Trungpa Rinpoche in the Shambhala tradition. Formally taking refuge in 1997 with Jigme Khyentse Rinpoche, he conducts retreats and lectures across Austria and Europe.",
+      "core_teachings": [
+        "Shambhala and Nyingma integration",
+        "European dharma propagation",
+        "Philosophy and Buddhist view"
+      ],
+      "known_also_as": [
+        "Markus Amann"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "California, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "chakung-jigme-wangdrak",
+      "name": "Chakung Jigme Wangdrak",
+      "status": "living",
+      "bio": "Chakung Jigme Wangdrak Rinpoche was born in the Golok region of Eastern Tibet, a fourth descendant of Dudjom Lingpa. Recognized at 15 as the reincarnation of Rigzin Longsel Nyingpo, he studied at Larung Gar under Khenchen Jigme Phuntsok. Since 2011 he has resided in the San Francisco Bay Area, founding The Abhaya Fellowship in 2014 and Longsal Ling Dharma center in 2016.",
+      "core_teachings": [
+        "Dudjom Lingpa lineage",
+        "Longsal Ling dharma center",
+        "Nyingma Gyudbum preservation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "California, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-sonam-tsering",
+      "name": "Lama Sonam Tsering",
+      "status": "living",
+      "bio": "Lama Sonam Tsering Rinpoche, a revered Nyingma master, began Buddhist training at Dudul Rabten Ling monastery under H.H. Dudjom Rinpoche. Invited to the US by Chagdud Rinpoche, he established the practice of drubchen and Dudjom Tersar Lama dances nationwide. He now resides at Pema Osel Ling with oversight of Vajrayana Foundation.",
+      "core_teachings": [
+        "Dudjom Tersar drubchen",
+        "Dudjom Tersar lama dances",
+        "Nyingma ritual mastery"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1954",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khenchen-tsewang-gyatso",
+      "name": "Khenchen Tsewang Gyatso",
+      "status": "living",
+      "bio": "Khenchen Tsewang Gyatso Rinpoche, a revered Dzogchen Master of the Nyingma tradition, was born in 1954 in the Lhodrak Valley of Tibet. His family fled to Darjeeling in 1962, where he began monastic education at age ten. Enthroned as Khenpo by HH Penor Rinpoche in 1983, he is renowned for teaching globally and nurturing Palyul centers worldwide.",
+      "core_teachings": [
+        "Palyul Nyingma Dzogchen",
+        "Global Palyul center nurturing",
+        "Longchen Nyingtik transmission"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1967",
+      "nationality": "Tibetan",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "shechen-rabjam",
+      "name": "Shechen Rabjam",
+      "status": "living",
+      "bio": "Shechen Rabjam Rinpoche, born in 1967, is the grandson of Dilgo Khyentse Rinpoche and the seventh in the Rabjam lineage. He leads Shechen Monastery in Nepal, nurturing 450 monks, and founded the Shechen Philosophical College and Retreat Center. He revitalizes Tibetan culture through the Tsering Art School and humanitarian efforts.",
+      "core_teachings": [
+        "Shechen Monastery leadership",
+        "Dilgo Khyentse lineage",
+        "Tibetan cultural preservation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1993",
+      "nationality": "Nepalese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khyentse-yangsi",
+      "name": "Khyentse Yangsi",
+      "status": "living",
+      "bio": "Dilgo Khyentse Yangsi Rinpoche is the recognized reincarnation of Dilgo Khyentse Rinpoche, born on June 30, 1993, in Nepal. Identified through Trulshik Rinpoche's visions and confirmed by the Dalai Lama, he was enthroned at Shechen Tennyi Dargyeling Monastery in 1996. He serves as acting abbot of monasteries and a nunnery, completing a nine-year philosophical course.",
+      "core_teachings": [
+        "Dilgo Khyentse reincarnation lineage",
+        "Shechen monastic education",
+        "Rimé Khyentse transmission"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "daniel-brown",
+      "name": "Daniel Brown",
+      "status": "deceased",
+      "bio": "Dr. Daniel Brown was a distinguished psychologist and meditation expert renowned for pioneering work in trauma, memory, and meditation. With a Ph.D. from the University of Chicago, he served as Associate Clinical Professor at Harvard Medical School for 37 years. His research bridged Western psychology with Eastern meditation traditions, exploring neurocircuitry and clinical applications of Dzogchen and Mahamudra.",
+      "core_teachings": [
+        "Trauma and meditation integration",
+        "Hypnosis and behavioral medicine",
+        "Dzogchen and clinical psychology"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1946",
+      "nationality": "American",
+      "current_location": "Massachusetts, USA",
+      "website": "",
+      "teacher": "Chögyal Namkhai Norbu",
+      "school": "",
+      "slug": "jim-valby",
+      "name": "Jim Valby",
+      "status": "living",
+      "bio": "Jim Valby (born 1946) is a distinguished scholar and translator specializing in Tibetan Buddhist texts. Originally from Rochester, New York, he earned Masters and Doctorate degrees at the University of Saskatchewan under Herbert Guenther. A student of Chögyal Namkhai Norbu since 1982, he has contributed to translations and the Ka-ter Translation Project since 2003.",
+      "core_teachings": [
+        "Dzogchen Community translations",
+        "Ka-ter Translation Project",
+        "Zhang Zhung and Bon texts"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1971",
+      "nationality": "Tibetan",
+      "current_location": "France",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "nida-chenagtsang",
+      "name": "Nida Chenagtsang",
+      "status": "living",
+      "bio": "Nida Chenagtsang, born in Amdo, Tibet in 1971, is a leading Tibetan physician and scholar trained at Mentsee Khang in Lhasa. Founder of Sorig Khang International, he promotes Tibetan medicine globally and co-founded the Ngak Mang Institute for preserving lay yogic traditions. He established Menla Ling in the Eure Valley, hosting Mantra Yoga retreats.",
+      "core_teachings": [
+        "Tibetan medicine (Sowa Rigpa)",
+        "Ngakpa lay yogic tradition",
+        "Mantra Yoga retreats"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1981",
+      "nationality": "Nepalese",
+      "current_location": "Nepal",
+      "website": "https://chokgyurlingpa.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "kyabgon-phakchok-rinpoche",
+      "name": "Phakchok",
+      "status": "living",
+      "update_slug": "kyabgon-phakchok-rinpoche",
+      "bio": "Phakchok Rinpoche is a teacher of the Nyingma lineage and chief lineage holder of the Taklung Kagyu lineage. He is Vajra Master of Ka-Nying Shedrup Ling monastery, abbot of several monasteries in Nepal, and Director of the Chokgyur Lingpa Foundation engaged in humanitarian projects.",
+      "core_teachings": [
+        "Taklung Kagyu lineage",
+        "Chokgyur Lingpa Foundation",
+        "Ka-Nying Shedrup Ling vajra mastery"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Colorado, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "anyen-rinpoche",
+      "name": "Anyen Rinpoche",
+      "status": "living",
+      "bio": "Anyen Rinpoche is a rare teacher raised in the high mountains of eastern Tibet by a family of yak herders. Recognized as a tulku by Dzogchen yogi Chupur Lama at three days old, he served his root lama Khenchen Tsara Dharmakirti Rinpoche for nearly eighteen years. He holds an unbroken lineage of the Longchen Nyingthig and shares profound knowledge worldwide.",
+      "core_teachings": [
+        "Longchen Nyingthig lineage",
+        "Dzogchen yogic training",
+        "Death and dying teachings"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Washington, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "kilung-rinpoche",
+      "name": "Kilung Rinpoche",
+      "status": "living",
+      "bio": "Dza Kilung Rinpoche Jigme Tandzin Chödrak is the fifth reincarnation of Getse Lama Jigme Ngotsar Gyatso, founder of Kilung Monastery and one of Rigdzin Jigme Lingpa's four Heart Sons. He leads Kilung Monastery revitalization and founded Pema Kilaya in 2003 and the Yeshe Long Buddhist Center in Washington in 2014.",
+      "core_teachings": [
+        "Longchen Nyingtik lineage",
+        "Kilung Monastery renewal",
+        "The Relaxed Mind meditation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1948",
+      "nationality": "Venezuelan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "elias-capriles",
+      "name": "Elias Capriles",
+      "status": "living",
+      "bio": "Elías Manuel Capriles Arias, born in Venezuela in 1948, is a prominent author and scholar in philosophy, psychology, Buddhism, and related disciplines. He held the Chair of Oriental Studies at the University of Los Andes from 1993 to 2003. He is renowned for extensive writings on transformation, political philosophy, Buddhism, aesthetics, and ecology.",
+      "core_teachings": [
+        "Bön and Dzogchen philosophy",
+        "Political and ecological Buddhism",
+        "Transformation and Madhyamaka"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lho-ontul",
+      "name": "Lho Ontul",
+      "status": "living",
+      "bio": "Venerable Lho Ontul Rinpoche is a revered spiritual guide, born in Tibet and identified in youth as an emanation of Nuden Dorje within the Drikung Kagyu lineage. He resides at Tso Pema Monastery in India alongside his family. Together with his son Karma Ratna Rinpoche, he travels extensively teaching across the United States, Canada, and Europe.",
+      "core_teachings": [
+        "Drikung Kagyu lineage",
+        "Tso Pema monastery teachings",
+        "Mahamudra and Dzogchen"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "latri-nyima-dakpa",
+      "name": "Latri Nyima Dakpa",
+      "status": "living",
+      "bio": "Latri Khenpo Nyima Dakpa Rinpoche is a senior Geshe and Rinpoche at sMenri Monastery in Dolanji, India, and a prominent Bön master, lineage holder and abbot of Latri Monastery in eastern Tibet. He founded the Bön Children's Home in India and has taught Bön in the U.S., Europe, and Asia since 1989 as Spiritual Director of Yeru Bön Center.",
+      "core_teachings": [
+        "Bön Dzogchen",
+        "Latri Monastery lineage",
+        "Yeru Bön Center programs"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1962",
+      "nationality": "Nepalese",
+      "current_location": "India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "menri-lopon-trinley-nyima",
+      "name": "Menri Lopon Trinley Nyima",
+      "status": "living",
+      "bio": "Menri Ponlop Trinley Nyima Rinpoche is the esteemed head teacher at Menri Monastery in Dolanji, India, born in Tsarka, Dolpo, Nepal, into the distinguished Yangton family lineage. Graduating from Menri Monastery's Bön Dialectic School in 1989, he was appointed lopon in 1992. He oversaw the selection of the 34th Menri Trizin in 2018.",
+      "core_teachings": [
+        "Bön Sutra, Tantra, and Dzogchen",
+        "Menri Monastery education",
+        "Yangton lineage preservation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Tso Pema, India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-wangdor",
+      "name": "Lama Wangdor",
+      "status": "deceased",
+      "bio": "Wangdor Rinpoche was a revered Tibetan Dzogchen master known for lifelong retreats in Tso Pema, India's Holy Caves. Born into a nomadic family in Kham, he began intensive spiritual training at Dzigar Monastery at age seven. Fleeing Tibet in 1959, he settled in Tso Pema where he meditated for over 60 years, building monasteries and statues.",
+      "core_teachings": [
+        "Tso Pema cave retreat",
+        "Dzogchen lifelong practice",
+        "Monastery and statue building"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "California, USA",
+      "website": "",
+      "teacher": "Chagdud Rinpoche",
+      "school": "",
+      "slug": "lama-drimed-norbu",
+      "name": "Lama Drimed Norbu",
+      "status": "living",
+      "bio": "Lama Drimed Norbu, officially recognized in 1995, serves as head Lama of Rigdzin Ling, the seat of Chagdud Rinpoche's legacy in California. Recognized as an emanation of one of Padmasambhava's 25 students, he conducts annual Ngondro and Dzogchen retreats, imparting the Dzogchen view and Longchenpa practices. He is currently in his second three-year retreat.",
+      "core_teachings": [
+        "Ngondro and Dzogchen retreats",
+        "Longchenpa practices",
+        "Rigdzin Ling leadership"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1939",
+      "nationality": "Tibetan",
+      "current_location": "Orissa, India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "namkha-drimed",
+      "name": "Namkha Drimed",
+      "status": "living",
+      "bio": "Namkha Drimed Rabjam Rinpoche, born March 1, 1939, at Rigon Tashi Choling in Kham, is a tertön and spiritual leader of the Ripa lineage within the Nyingma tradition. Recognized as the reincarnation of Sariputra and King Gesar, he is the father of Gyetrul Jigme Rinpoche and Khandro Tseyang Palmo. He resides in Orissa, India, leading a community of several thousand Tibetan exiles.",
+      "core_teachings": [
+        "Ripa Nyingma lineage",
+        "Gesar and treasure revelation",
+        "Tibetan exile community leadership"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Arizona, USA",
+      "website": "https://www.garchen.net/",
+      "teacher": "",
+      "school": "",
+      "slug": "garchen-rinpoche",
+      "name": "Garchen",
+      "status": "living",
+      "update_slug": "garchen-rinpoche",
+      "bio": "Garchen Rinpoche is a Tibetan Buddhist teacher in the Drikung Kagyu lineage, believed to be an incarnation of Siddha Gar Chodingpa, a heart-disciple of Jigten Sumgön. He was also believed to have incarnated as Mahasiddha Aryadeva in ancient India. He teaches widely on devotion, compassion, and Dzogchen.",
+      "core_teachings": [
+        "Drikung Kagyu devotion practice",
+        "Dzogchen Yangzab",
+        "Garchen Buddhist Institute"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1965",
+      "nationality": "Tibetan",
+      "current_location": "Oregon, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "jigme-tromge",
+      "name": "Jigme Tromge",
+      "status": "living",
+      "bio": "Jigme Tromge Rinpoche (b. 1965) is a prominent Nyingma lineage holder of his father Chagdud Tulku Rinpoche's teachings. Born in Orissa, India, he was recognized as the incarnation of Tsewang Norbu and Yudra Nyingpo. After training under Dudjom Rinpoche and Dilgo Khyentse Rinpoche and completing a three-year retreat, he settled at Ati Ling in 1992.",
+      "core_teachings": [
+        "Chagdud Tulku lineage",
+        "Ati Ling retreat center",
+        "Dzogchen North and South America"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1961",
+      "nationality": "Tibetan",
+      "current_location": "France",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-tenzin-samphel",
+      "name": "Lama Tenzin Samphel",
+      "status": "living",
+      "bio": "Lama Tenzin Samphel, born in 1961 in the Himalayan region, is a respected Nyingma lama who studied under Kyabje Dudjom Rinpoche and Dilgo Khyentse Rinpoche. In 1987, at Dudjom Rinpoche's request, he moved to France to represent Dungsey Shenphen Dawa Rinpoche. He founded Shedup Kunsang Chöling Buddhist Center and has been its spiritual leader since 2002.",
+      "core_teachings": [
+        "Dudjom Tersar lineage",
+        "Shedup Kunsang Chöling center",
+        "Multilingual dharma teaching"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Florida, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "drupon-thinley-ningpo",
+      "name": "Drupon Thinley Ningpo",
+      "status": "living",
+      "bio": "Drupon Thinley Ningpo Rinpoche embarked on his spiritual path early, studying under Lama Kedrub Siddhi Rinpoche at Brong-ngur Monastery and receiving Mahamudra teachings from Drubwang Pachung Rinpoche at Drikung Thil. Escaping to India in 1988, he was awarded the title Drupon in 2000. He now resides at the Tibetan Meditation Center in Gainesville, Florida.",
+      "core_teachings": [
+        "Drikung Kagyu Mahamudra",
+        "Drupon retreat mastery",
+        "Florida dharma community"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1965",
+      "nationality": "Tibetan",
+      "current_location": "Arizona, USA",
+      "website": "",
+      "teacher": "Garchen Rinpoche",
+      "school": "",
+      "slug": "lama-thubten-nima",
+      "name": "Lama Thubten Nima",
+      "status": "living",
+      "bio": "Lama Thubten Nima Rinpoche, born in 1965 during the Chinese Cultural Revolution, began his spiritual journey at fourteen under the yogi Tamga. He received refuge ordination from Garchen Rinpoche at Gar Monastery and trained in diverse tantric practices. He is Short-Term Retreat Master and Chant Master at The Garchen Institute in Arizona.",
+      "core_teachings": [
+        "Garchen lineage tantric practice",
+        "Yangzab terma preliminary practices",
+        "Garchen Institute retreat leadership"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Arunachal Pradesh, India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "dungse-rigdzin-dorje",
+      "name": "Dungse Rigdzin Dorje",
+      "status": "living",
+      "bio": "Dungse Rigdzin Dorje Rinpoche, son and spiritual successor of Kunzang Dechen Lingpa Rinpoche, is a revered Tibetan Lama leading monks and nuns from Zangdokpalri Temple in Arunachal Pradesh, India. He conducts ancient rituals for spiritual healing rooted in centuries of Tibetan tradition, addressing spiritual, emotional, and physical well-being.",
+      "core_teachings": [
+        "Zangdokpalri ritual healing",
+        "Kunzang Dechen Lingpa lineage",
+        "Ancient Tibetan ceremony"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Australian",
+      "current_location": "",
+      "website": "",
+      "teacher": "Tsoknyi Rinpoche",
+      "school": "",
+      "slug": "lama-tony-duff",
+      "name": "Lama Tony Duff",
+      "status": "living",
+      "bio": "Lama Tony Duff is a seasoned practitioner and translator of Tibetan Buddhism with over four decades of experience. He was the first Tibetan Buddhist monk ordained in Australia and co-founded the Chenrezig Institute. He studied under Chogyam Trungpa Rinpoche and served as Tsoknyi Rinpoche's translator in Nepal, producing numerous key translations emphasizing Mahamudra and Dzogchen.",
+      "core_teachings": [
+        "Mahamudra and Dzogchen translation",
+        "Padma Karpo translations",
+        "Australian dharma founding"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1939",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "tulku-thondup",
+      "name": "Tulku Thondup",
+      "status": "deceased",
+      "bio": "Tulku Thondup Rinpoche, born in Golok, Amdo, Tibet in 1939 and passed away in 2023, was identified at age four as the reincarnation of Konme Khenpo of Dodrupchen monastery. He taught at Lucknow and Visva-Bharati Universities before moving to the United States in 1980 as a visiting scholar at Harvard University. He dedicated his efforts to translating Nyingma lineage texts through the Buddhayana Foundation.",
+      "core_teachings": [
+        "Nyingma text translation",
+        "Healing and peaceful death",
+        "Buddhayana Foundation publications"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Varanasi, India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lopon-ogyan-tenzin",
+      "name": "Lopon Ogyan Tenzin",
+      "status": "living",
+      "bio": "Lopön Ogyan Tanzin Rinpoche is a Nyingma Vajrayana master and scholar, recognized as a senior student of Dudjom Rinpoche. Born in Pemakö, he descends from the tertön Pema Lingpa and Jikme Kundrol Namgyal. Trained by Dudjom Rinpoche and Changchak Rinpoche, he actively supports the ngakpa tradition and directs several spiritual centers in Varanasi.",
+      "core_teachings": [
+        "Dudjom Rinpoche lineage",
+        "Ngakpa tradition support",
+        "Pema Lingpa treasure lineage"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1969",
+      "nationality": "Tibetan",
+      "current_location": "Kathmandu, Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khenchen-tenpa-yungdrung",
+      "name": "Khenchen Tenpa Yungdrung",
+      "status": "living",
+      "bio": "Khenchen Tenpa Yungdrung Rinpoche is a revered figure in the Yungdrung Bön tradition, serving as Abbot of Triten Norbutse Monastery in Kathmandu and co-founder of Shenten Dargye Ling. Born in 1969, he studied at Menri Monastery, earning the Geshe degree before focusing on Tantra and Dzogchen. Appointed Abbot in 2001, he teaches globally and established the Tise Himalayan International School.",
+      "core_teachings": [
+        "Bön Dzogchen at Triten Norbutse",
+        "Shenten Dargye Ling",
+        "Tibetan cultural education"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1964",
+      "nationality": "Bhutanese",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "sangye-nyenpa",
+      "name": "Sangye Nyenpa",
+      "status": "living",
+      "bio": "Sangyé Nyenpa Rinpoche, the tenth in the lineage, was born in 1964 near Paro Taktshang, Bhutan. Recognized and enthroned at age five by the 16th Karmapa, he received extensive teachings at Rumtek's Nalanda Institute, earning the title of Acharya. He currently resides at Benchen Phuntsok Darjeeling Monastery in Kathmandu and oversees Benchen Monastery reconstruction in Tibet.",
+      "core_teachings": [
+        "Karma Kagyu lineage",
+        "Benchen Monastery leadership",
+        "Mahamudra and Dzogchen"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1927",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "dodrupchen-rinpoche",
+      "name": "Dodrubchen",
+      "status": "deceased",
+      "bio": "Kyabjé Dodrupchen Rinpoche, Tubten Trinlé Pal Zangpo (1927–2022), known as the Fourth Dodrupchen Rinpoche, was a revered master in the Nyingma and Dzogchen traditions. Born in Golok, Tibet, he received teachings from Jamyang Khyentse Chökyi Lodrö and Yukhok Chatralwa, focusing on Longchen Nyingtik. He established monastic colleges, spread teachings globally, and founded centers in the West.",
+      "core_teachings": [
+        "Longchen Nyingtik transmission",
+        "Dodrupchen Monastery stewardship",
+        "Global Nyingma teaching"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1990",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "dudjom-pema-zhepa",
+      "name": "Dudjom Pema Zhepa",
+      "status": "deceased",
+      "bio": "Dudjom Sangye Pema Shepa (1990–2022) was a revered Tibetan Buddhist lama recognized as the reincarnation of Dudjom Rinpoche, grandson of Dudjom Rinpoche. He undertook extensive spiritual training under masters including Chadral Rinpoche, receiving teachings spanning the Dudjom Tersar lineage. He presided over ceremonies and granted empowerments globally before his sudden parinirvana in 2022.",
+      "core_teachings": [
+        "Dudjom Tersar lineage",
+        "Global empowerment ceremonies",
+        "Nyingma wisdom and compassion"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "American",
+      "current_location": "Hawaii, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-dechen-yeshe-wangmo",
+      "name": "Lama Dechen Yeshe Wangmo",
+      "status": "living",
+      "bio": "Dechen Yeshe Wangmo is a respected teacher in the Nyingma lineage who completed a traditional three-year retreat in 1985 in Karma Kagyu and Shangpa Kagyu traditions. Authorized to teach by Lama Tharchin Rinpoche in 1992, she founded Jnanasukha Foundation promoting Dudjom Rinpoche's Treasure lineage through Bero Jeydren Publications. She directs Vajrayana Foundation Hawai'i and Lotus Gate Sanctuary.",
+      "core_teachings": [
+        "Dudjom treasure lineage",
+        "Three-year retreat training",
+        "Bero Jeydren Publications"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "California, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lopon-jigme-thutop-namgyal",
+      "name": "Lopon Jigme Thutop Namgyal",
+      "status": "living",
+      "bio": "Lopön Jigme Thutop Namgyal Rinpoche is a contemporary Nyingma master residing in Marin County, California. Born in Orissa, India, he was educated at the Tibetan Institute of Varanasi and appointed Dorje Lopön by Chatral Rinpoche in 1992. He received teachings from Dudjom Rinpoche, Dilgo Khyentse Rinpoche, and other eminent masters.",
+      "core_teachings": [
+        "Dorje Lopön ritual mastery",
+        "Nyingma philosophical training",
+        "Marin County dharma community"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "karma-lhundup",
+      "name": "Karma Lhundup",
+      "status": "living",
+      "bio": "Ngakpa Karma Lhundup Rinpoche is a respected ngakpa of the Nyingma lineage, recognized as the reincarnation of 19th-century mahasiddha Wariktsel Thokme. He has studied under the Dalai Lama and Kyabje Trulshik Rinpoche, specializing in Dudjom Tersar, Northern Treasures, and Dzogchen meditation. He travels globally offering accessible teachings with humility and warmth.",
+      "core_teachings": [
+        "Dudjom Tersar and Northern Treasures",
+        "Ngakpa Dzogchen meditation",
+        "Accessible global teachings"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "katok-moktsa",
+      "name": "Katok Moktsa",
+      "status": "deceased",
+      "bio": "Katok Moktsa Rinpoche, who passed away in September 2021, was esteemed as one of the Five Golden Throne Holders within the Katok Monastery lineage. Residing predominantly in Kham, Eastern Tibet, his younger brother was Bairo Rinpoche and his nephew is the current Gyalwang Drukchen Rinpoche. His life was dedicated to preserving and disseminating Buddhist teachings within the Katok tradition.",
+      "core_teachings": [
+        "Katok Monastery lineage",
+        "Eastern Tibet dharma preservation",
+        "Golden throne holder stewardship"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Washington, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "tulku-yeshe-gyatso-rinpoche",
+      "name": "Tulku Yeshe Gyatso",
+      "status": "living",
+      "bio": "Tulku Choeying Yeshi Rinpoche is a Dzogchen master, poet, author, healer, artist, and astrologer, recognized as the reincarnation of Dzogchen Gyalt-sab Thodo Rinpoche. He received teachings and traditional Tibetan medicine from forty-five masters representing all five schools of Tibetan Buddhism. He founded the Heruka Institute in Seattle and fourteen branches worldwide.",
+      "core_teachings": [
+        "Dzogchen Gyalt-sab lineage",
+        "Chöd mastery",
+        "Heruka Institute global network"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "Toronto, Canada",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "khenpo-sonam-tobgyal",
+      "name": "Khenpo Sonam Tobgyal",
+      "status": "living",
+      "bio": "Khenpo Sonam Tobgyal Rinpoche, founder of the Riwoche Tibetan Buddhist Temple in Toronto, was born near the Dokham Riwoche monastery in Tibet. Mentored from a young age by his uncle Riwoche Khenpo Drodul, he studied at the first shedra in Riwoche and became one of its first Khenpo graduates. Fleeing to India in 1960, he established a thriving dharma community in Toronto in 1990.",
+      "core_teachings": [
+        "Riwoche Kagyu lineage",
+        "Toronto dharma community",
+        "Monastic shedra education"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1949",
+      "nationality": "Tibetan",
+      "current_location": "",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "third-bardor-tulku-rinpoche",
+      "name": "Bardor Tulku",
+      "status": "deceased",
+      "update_slug": "third-bardor-tulku-rinpoche",
+      "bio": "The Third Bardor Tulku Rinpoche (May 1, 1949 – April 1, 2021) was a revered Tibetan Buddhist teacher and lineage holder of Terchen Barway Dorje. Born in Kham, East Tibet, he fled to India after the 1959 uprising and trained by the 16th Karmapa at Rumtek Monastery. He founded Kunzang Palchen Ling and the Raktrul Foundation in Red Hook, New York.",
+      "core_teachings": [
+        "Barom Kagyu treasure teachings",
+        "Kunzang Palchen Ling",
+        "Karma Triyana Dharmachakra support"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1966",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "kyabje-namkhai-nyingpo-rinpoche",
+      "name": "Kyabje Namkhai Nyingpo",
+      "status": "living",
+      "bio": "Namkhai Nyingpo Jigmé Péma Thrinley, the seventh reincarnation of Namkhai Nyingpo, resides at Lhodrak Kharchu Monastery in Bhutan. Born in 1966, his predecessor foretold his incarnation. He has received teachings from the Dalai Lama, Sakya Trizin, Dilgo Khyentse Rinpoche, Trulshik Rinpoche, and Dudjom Rinpoche, caring for over 1,000 monks across ten global monasteries.",
+      "core_teachings": [
+        "Lhodrak Kharchu Monastery",
+        "Namkhai Nyingpo reincarnation lineage",
+        "Global monastic stewardship"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1968",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lhalung-sungtrul",
+      "name": "Lhalung Sungtrul",
+      "status": "living",
+      "bio": "Lhalung Sungtrul Rinpoche, Jigdrel Kunzang Dorji, is the 11th in a direct line of incarnations of the great tertön Pema Lingpa. Born in 1968 in the Chumi Valley, Bumthang, Bhutan, he was recognized as the undisputed 11th incarnation by Dudjom Rinpoche, Dilgo Khyentse Rinpoche, and the 16th Gyalwa Karmapa in 1969.",
+      "core_teachings": [
+        "Pema Lingpa treasure lineage",
+        "Bhutanese tertön tradition",
+        "Lhalung incarnation line"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "dungzin-garab-dorje",
+      "name": "Dungzin Garab Dorje",
+      "status": "living",
+      "bio": "Dungse Garab Rinpoche, a revered holder of the Dudjom Tersar lineage, was born in eastern Bhutan, descending from Dudjom Rinpoche and Thinley Norbu Rinpoche. As guardian of Rangjung Monastery, he conducts annual drupchen ceremonies and empowers practitioners in Vajrakilaya and Tröma Nakmo practices. He extends teachings globally, particularly guiding strict Tröma Nakmo retreats in the United States.",
+      "core_teachings": [
+        "Dudjom Tersar drupchen",
+        "Vajrakilaya and Tröma Nakmo",
+        "Rangjung Monastery stewardship"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1945",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-namdrol-zangpo",
+      "name": "Lama Namdrol Zangpo",
+      "status": "living",
+      "bio": "Lama Namdrol Zangpo, widely known as Khoma Rinpoche, was born in 1945 in Ganglapong village, Bhutan. His spiritual journey deepened under Dudjom Jigdrel Yeshey Dorji, Taglung Tsetrul Rinpoche, and Dilgo Khyentse Rinpoche. He founded Lungten Choeling Gonpa in Khoma village and established retreat centers Rigzin Samtenling Drubdey and Wogmin Sangchenling Drubdey.",
+      "core_teachings": [
+        "Dudjom Rinpoche lineage",
+        "Bhutanese retreat centers",
+        "Khoma village dharma"
+      ],
+      "known_also_as": [
+        "Khoma Rinpoche"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Bhutanese",
+      "current_location": "Bhutan",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "lama-jigme-tenzin-yonphula",
+      "name": "Lama Jigme Tenzin Yonphula",
+      "status": "living",
+      "bio": "Yongphula Lama Jigme Tenzin, also known as Yonphula Rinpoche, born in Bhutan, hails from the esteemed lineage of Pema Lingpa. Trained under his father Lama Karpo and guided by Dudjom Rinpoche, he holds significant roles as lineage holder of Longchen Nyingtik and Dudjom Tersar in Eastern Bhutan. He manages Yongphula Monastery and fulfills the spiritual responsibilities of his family heritage.",
+      "core_teachings": [
+        "Pema Lingpa lineage",
+        "Longchen Nyingtik and Dudjom Tersar",
+        "Yongphula Monastery stewardship"
+      ],
+      "known_also_as": [
+        "Yonphula Rinpoche"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1972",
+      "nationality": "Tibetan",
+      "current_location": "India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "34th-menri-trizin",
+      "name": "34th Menri Trizin",
+      "status": "living",
+      "bio": "Lungtok Dawa Dhargyal Rinpoche, the 34th Menri Trizin, is the spiritual leader of Bön and abbot of Menri Monastery in Dolanji, India. Born November 29, 1972, in Amdo, Tibet, he became a monk at 17 and received his geshe degree from Gamal Monastery at 24. Selected as the 34th Menri Trizin on January 1, 2018, his enthronement took place September 6, 2018.",
+      "core_teachings": [
+        "Bön spiritual leadership",
+        "Menri Monastery abbotship",
+        "Bön Dzogchen transmission"
+      ],
+      "known_also_as": [
+        "Lungtok Dawa Dhargyal Rinpoche"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1967",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "chongtul-rinpoche",
+      "name": "Chongtul Rinpoche",
+      "status": "living",
+      "bio": "Chongtul Rinpoche, born in 1967 in Oachghat, Himachal Pradesh, India, is a revered Tibetan lama and spiritual leader in the Bon tradition. Recognized by the 33rd Menri Trizin as a reincarnation, he began formal training at Menri Monastery at age seven. He founded Bon Shen Ling in the USA to promote Bon teachings and meditation worldwide.",
+      "core_teachings": [
+        "Bon philosophical studies",
+        "Bon Shen Ling USA",
+        "Global Bon community building"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "International",
+      "website": "https://kunsanggar.org/",
+      "teacher": "",
+      "school": "",
+      "slug": "geshe-dangsong-namgyal",
+      "name": "Geshe Dangsong Namgyal",
+      "status": "living",
+      "bio": "Geshe Dangsong Namgyal is a dedicated practitioner and teacher of Pure Dzogchen within the Tibetan Bön tradition. Raised as a ritual master in Tibet's Kham region, he completed a three-year ngondro retreat and pursued advanced studies at Menri Monastery in India, earning a Geshe degree in 2011. Founder of Kunsang Gar, he shares Pure Dzogchen wisdom worldwide.",
+      "core_teachings": [
+        "Pure Bön Dzogchen",
+        "Kunsang Gar teachings",
+        "Ngondro and advanced meditation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1969",
+      "nationality": "Tibetan",
+      "current_location": "British Columbia, Canada",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "geshe-yongdong",
+      "name": "Geshe YongDong",
+      "status": "living",
+      "bio": "Geshe YongDong Losar, known as Geshela, is a revered Tibetan Bön lama based in Courtenay, BC. Born in 1969 in Tibet's Ngawa County, he entered Nangzhig Monastery at thirteen, earning the geshe degree after eleven years of study. Founder of Sherab Chamma Ling and Bon Da Ling centers, he teaches globally with humor, humility, and deep commitment to Bön.",
+      "core_teachings": [
+        "Sherab Chamma Ling Bön center",
+        "Bön meditation and healing",
+        "Humla Valley cultural preservation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "New York, USA",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "rahob-tulku",
+      "name": "Rahob Tulku",
+      "status": "living",
+      "bio": "Rahob Rinpoche Thupten Kalsang, recognized at one year old as the reincarnation of Head Lama Jyamyang Drupbai Wampo by the Fifth Dzogchen Rinpoche, trained at Rahob Monastery in Eastern Tibet. He pursued higher education at Drepung University and Varanasi Sanskrit University, then ten years of Theravada practice in Thailand. He established the Rahob Dharma Center in New York's Berkshires in 1979.",
+      "core_teachings": [
+        "Rahob Monastery lineage",
+        "Cross-tradition Buddhist study",
+        "Rahob Dharma Center"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Tibetan",
+      "current_location": "India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "geshe-ngawang-sonam",
+      "name": "Geshe Sonam",
+      "status": "living",
+      "bio": "Geshe Ngawang Sonam is a distinguished Tibetan Buddhist scholar and translator based in India. After joining Sera Monastic University in 1995, he was selected as one of the Dalai Lama's English translators in 2008. Awarded the prestigious Geshe Lharampa degree in 2019, he has authored books and translated classical Buddhist texts, serving in the Dalai Lama's Office.",
+      "core_teachings": [
+        "Geshe Lharampa philosophical training",
+        "Dalai Lama Office translation",
+        "Classical Buddhist text translation"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1954",
+      "nationality": "Indian",
+      "current_location": "Sikkim, India",
+      "website": "",
+      "teacher": "Chatral Rinpoche",
+      "school": "",
+      "slug": "rigdzin-dorjee-rinpoche",
+      "name": "Rigdzin Dorjee Sikkim",
+      "status": "living",
+      "bio": "Rigzin Dorjee Rinpoche, a contemporary Nyingma master born in 1954, is a key disciple of Chatral Rinpoche. At fifteen he took monastic vows and earned the acharya title at Varanasi's Higher Buddhist Institute. He founded the Nyingma Institute and Retreat Center in Sikkim and the Longchen Nyingtik Institute in the USA in 1998.",
+      "core_teachings": [
+        "Rigdzin Sokdrup lineage",
+        "Longchen Nyingtik Institute",
+        "Chatral Rinpoche disciple training"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1982",
+      "nationality": "Nepalese",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "ngawang-jigdral-rinpoche",
+      "name": "Gomchen Ngawang Jigdral",
+      "status": "living",
+      "update_slug": "ngawang-jigdral-rinpoche",
+      "bio": "Tulku Ngawang Jigdral Rinpoche, born Pemba Sherpa in 1982, is revered as the 3rd reincarnation of Gomchen Rinpoche Sangay Yeshey, a renowned yogi lama from Eastern Tibet. He completed a rigorous three-year meditation retreat from 2011–2015 and received transmissions from the Dalai Lama, Penor Rinpoche, and Taklung Tsetrul Rinpoche. He founded and heads Pema Namding Monastery in Solukhumbu, Nepal.",
+      "core_teachings": [
+        "Gomchen yogi lineage",
+        "Pema Namding Monastery",
+        "Three-year retreat mastery"
+      ],
+      "known_also_as": [
+        "Pemba Sherpa"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "1949",
+      "nationality": "Nepalese",
+      "current_location": "Nepal",
+      "website": "",
+      "teacher": "Tulku Urgyen Rinpoche",
+      "school": "",
+      "slug": "sridhar-rana",
+      "name": "Sridhar Rana",
+      "status": "living",
+      "bio": "The Vidyadhara Acharya Mahayogi Sridhar Rana Rinpoche, born in Kathmandu, Nepal in 1949, initially explored Hindu Tantra before finding his path in the Buddhadharma. He studied under Roshi Nanrei Kobori, Seung Sahn, and Tulku Urgyen Rinpoche. After a six-and-a-half-year retreat, he was bestowed the titles Rinpoche and Mahayogi, honored as Vidyadhara in 2013.",
+      "core_teachings": [
+        "Non-sectarian Buddhist tradition",
+        "Long retreat practice",
+        "Written dharma discourses"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Indian",
+      "current_location": "Kerala, India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "yogi-prabodha-jnana",
+      "name": "Yogi Prabodha Jnana",
+      "status": "living",
+      "bio": "Yogi Prabodha Jnana is a modern exponent of Buddhist wisdom dedicated to making ancient teachings accessible. His journey from science and technology to ordination as a yogi under eminent Nyingma masters reflects deep commitment to meditation and spiritual exploration. Co-founder of a Dharma center in Bangalore and Way of Bodhi, he guides others in wisdom-awareness based in Thiruvananthapuram, Kerala.",
+      "core_teachings": [
+        "Way of Bodhi dharma",
+        "Nyingma yogi ordination",
+        "Accessible Buddhist wisdom"
+      ]
+    },
+    {
+      "sub_tradition": "Tibetan / Vajrayana / Dzogchen",
+      "born": "",
+      "nationality": "Indian",
+      "current_location": "Kerala, India",
+      "website": "",
+      "teacher": "",
+      "school": "",
+      "slug": "yogini-abhaya-devi",
+      "name": "Yogini Abhaya Devi",
+      "status": "living",
+      "bio": "Yogini Abhaya Devi is a dedicated teacher and practitioner of Buddhist philosophy and meditation. Training under Nyingma lineage masters including Kyabje Penor Rinpoche and Kyabje Karma Kuchen Rinpoche, she was ordained as a yogini and immersed herself in intense meditation and solitary retreats in the Himalayas. In 2016 she co-founded Way of Bodhi with Yogi Prabodha Jnana to make Buddhism accessible globally.",
+      "core_teachings": [
+        "Nyingma yogini ordination",
+        "Way of Bodhi teachings",
+        "Wisdom-awareness in daily life"
+      ]
+    }
+  ]
+}

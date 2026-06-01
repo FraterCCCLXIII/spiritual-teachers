@@ -1,0 +1,640 @@
+{
+  "source": "Andrew Rawlinson, The Book of Enlightened Masters (1997)",
+  "generated": "2026-06-01",
+  "summary": {
+    "directory_and_appendix_entries": 107,
+    "individual_entries": 97,
+    "group_entries": 10,
+    "matched_in_project": 97,
+    "unmatched": 0,
+    "profiles_updated": 0
+  },
+  "matched": [
+    {
+      "rawlinson_name": "Abhayananda / Marie Louise",
+      "section": "directory",
+      "matched_slug": "swami-abhayananda-marie-louise",
+      "matched_path": "advaita-vedanta/swami-abhayananda-marie-louise.md"
+    },
+    {
+      "rawlinson_name": "Abhishiktananda",
+      "section": "directory",
+      "matched_slug": "abhishiktananda",
+      "matched_path": "christian-mysticism/abhishiktananda.md"
+    },
+    {
+      "rawlinson_name": "Agueli",
+      "section": "directory",
+      "matched_slug": "ivan-agueli",
+      "matched_path": "other-traditions/traditionalism/ivan-agueli.md"
+    },
+    {
+      "rawlinson_name": "Ahkon Norbu Lhamo",
+      "section": "directory",
+      "matched_slug": "ahkon-norbu-lhamo",
+      "matched_path": "buddhist/tibetan/ahkon-norbu-lhamo.md"
+    },
+    {
+      "rawlinson_name": "Robert Aitken",
+      "section": "directory",
+      "matched_slug": "robert-aitken",
+      "matched_path": "buddhist/zen/robert-aitken.md"
+    },
+    {
+      "rawlinson_name": "Ananda Maitreya",
+      "section": "directory",
+      "matched_slug": "ananda-maitreya",
+      "matched_path": "buddhist/theravada/ananda-maitreya.md"
+    },
+    {
+      "rawlinson_name": "Sri Aurobindo",
+      "section": "directory",
+      "matched_slug": "sri-aurobindo",
+      "matched_path": "advaita-vedanta/sri-aurobindo.md"
+    },
+    {
+      "rawlinson_name": "Swami Bhaktipada",
+      "section": "directory",
+      "matched_slug": "swami-bhaktipada",
+      "matched_path": "advaita-vedanta/swami-bhaktipada.md"
+    },
+    {
+      "rawlinson_name": "Helena Blavatsky",
+      "section": "directory",
+      "matched_slug": "helena-blavatsky",
+      "matched_path": "other-traditions/theosophy/helena-blavatsky.md"
+    },
+    {
+      "rawlinson_name": "Paul Carus",
+      "section": "directory",
+      "matched_slug": "paul-carus",
+      "matched_path": "spiritual-influencers/paul-carus.md"
+    },
+    {
+      "rawlinson_name": "Swami Chetanananda",
+      "section": "directory",
+      "matched_slug": "swami-chetanananda",
+      "matched_path": "advaita-vedanta/swami-chetanananda.md"
+    },
+    {
+      "rawlinson_name": "Chicoine",
+      "section": "directory",
+      "matched_slug": "gb-chicoine",
+      "matched_path": "contemporary-nondual/gb-chicoine.md"
+    },
+    {
+      "rawlinson_name": "Ch\u00f6gyam Trungpa",
+      "section": "directory",
+      "matched_slug": "chogyam-trungpa",
+      "matched_path": "buddhist/tibetan/chogyam-trungpa.md"
+    },
+    {
+      "rawlinson_name": "Daya Mata",
+      "section": "directory",
+      "matched_slug": "daya-mata",
+      "matched_path": "advaita-vedanta/daya-mata.md"
+    },
+    {
+      "rawlinson_name": "Dharmapata",
+      "section": "directory",
+      "matched_slug": "dharmapata",
+      "matched_path": "contemporary-nondual/dharmapata.md"
+    },
+    {
+      "rawlinson_name": "Dharmapali",
+      "section": "directory",
+      "matched_slug": "ven-dharmapali",
+      "matched_path": "buddhist/theravada/ven-dharmapali.md"
+    },
+    {
+      "rawlinson_name": "Karlfried Graf D\u00fcrckheim",
+      "section": "directory",
+      "matched_slug": "karlfried-graf-durckheim",
+      "matched_path": "christian-mysticism/karlfried-graf-durckheim.md"
+    },
+    {
+      "rawlinson_name": "Enomiya-Lassalle",
+      "section": "directory",
+      "matched_slug": "hugo-enomiya-lassalle",
+      "matched_path": "christian-mysticism/hugo-enomiya-lassalle.md"
+    },
+    {
+      "rawlinson_name": "Ren\u00e9 Gu\u00e9non",
+      "section": "directory",
+      "matched_slug": "rene-guenon",
+      "matched_path": "other-traditions/traditionalism/rene-guenon.md"
+    },
+    {
+      "rawlinson_name": "George Gurdjieff",
+      "section": "directory",
+      "matched_slug": "george-gurdjieff",
+      "matched_path": "other-traditions/fourth-way/george-gurdjieff.md"
+    },
+    {
+      "rawlinson_name": "P.D. Ouspensky",
+      "section": "directory",
+      "matched_slug": "pd-ouspensky",
+      "matched_path": "other-traditions/pd-ouspensky.md"
+    },
+    {
+      "rawlinson_name": "Madame Ouspensky",
+      "section": "directory",
+      "matched_slug": "madame-ouspensky",
+      "matched_path": "other-traditions/fourth-way/madame-ouspensky.md"
+    },
+    {
+      "rawlinson_name": "Maurice Nicoll",
+      "section": "directory",
+      "matched_slug": "maurice-nicoll",
+      "matched_path": "new-age/maurice-nicoll.md"
+    },
+    {
+      "rawlinson_name": "Colin de Ropp",
+      "section": "directory",
+      "matched_slug": "colin-de-ropp",
+      "matched_path": "other-traditions/fourth-way/colin-de-ropp.md"
+    },
+    {
+      "rawlinson_name": "Alfred Orage",
+      "section": "directory",
+      "matched_slug": "alfred-orage",
+      "matched_path": "other-traditions/fourth-way/alfred-orage.md"
+    },
+    {
+      "rawlinson_name": "John G. Bennett",
+      "section": "directory",
+      "matched_slug": "john-g-bennett",
+      "matched_path": "other-traditions/fourth-way/john-g-bennett.md"
+    },
+    {
+      "rawlinson_name": "Jeanne de Salzmann",
+      "section": "directory",
+      "matched_slug": "jeanne-de-salzmann",
+      "matched_path": "other-traditions/fourth-way/jeanne-de-salzmann.md"
+    },
+    {
+      "rawlinson_name": "Hansadutta",
+      "section": "directory",
+      "matched_slug": "hansadutta",
+      "matched_path": "advaita-vedanta/hansadutta.md"
+    },
+    {
+      "rawlinson_name": "Jae Jah Noh",
+      "section": "directory",
+      "matched_slug": "jae-jah-noh",
+      "matched_path": "contemporary-nondual/jae-jah-noh.md"
+    },
+    {
+      "rawlinson_name": "Jampa Thaye",
+      "section": "directory",
+      "matched_slug": "lama-jampa-thaye",
+      "matched_path": "buddhist/tibetan/lama-jampa-thaye.md"
+    },
+    {
+      "rawlinson_name": "Jayatirtha",
+      "section": "directory",
+      "matched_slug": "jayatirtha",
+      "matched_path": "advaita-vedanta/jayatirtha.md"
+    },
+    {
+      "rawlinson_name": "John-Roger",
+      "section": "directory",
+      "matched_slug": "john-roger",
+      "matched_path": "new-age/john-roger.md"
+    },
+    {
+      "rawlinson_name": "Kapilavaddho",
+      "section": "directory",
+      "matched_slug": "kapilavaddho",
+      "matched_path": "buddhist/theravada/kapilavaddho.md"
+    },
+    {
+      "rawlinson_name": "Karuna Dharma",
+      "section": "directory",
+      "matched_slug": "karuna-dharma",
+      "matched_path": "buddhist/zen/karuna-dharma.md"
+    },
+    {
+      "rawlinson_name": "Hazrat Inayat Khan",
+      "section": "directory",
+      "matched_slug": "hazrat-inayat-khan",
+      "matched_path": "sufism/hazrat-inayat-khan.md"
+    },
+    {
+      "rawlinson_name": "Klevnick",
+      "section": "directory",
+      "matched_slug": "linda-klevnick",
+      "matched_path": "buddhist/zen/linda-klevnick.md"
+    },
+    {
+      "rawlinson_name": "Krishna Prem",
+      "section": "directory",
+      "matched_slug": "krishna-prem",
+      "matched_path": "advaita-vedanta/krishna-prem.md"
+    },
+    {
+      "rawlinson_name": "Kriyananda (Higgins)",
+      "section": "directory",
+      "matched_slug": "kriyananda-higgins",
+      "matched_path": "advaita-vedanta/kriyananda-higgins.md"
+    },
+    {
+      "rawlinson_name": "Kriyananda (Walters)",
+      "section": "directory",
+      "matched_slug": "kriyananda",
+      "matched_path": "other-traditions/kriyananda.md"
+    },
+    {
+      "rawlinson_name": "Lee Lozowick",
+      "section": "directory",
+      "matched_slug": "lee-lozowick",
+      "matched_path": "other-traditions/lee-lozowick.md"
+    },
+    {
+      "rawlinson_name": "MacDonough",
+      "section": "directory",
+      "matched_slug": "daino-macdonough",
+      "matched_path": "buddhist/zen/daino-macdonough.md"
+    },
+    {
+      "rawlinson_name": "MacKie",
+      "section": "directory",
+      "matched_slug": "james-mackie",
+      "matched_path": "sufism/james-mackie.md"
+    },
+    {
+      "rawlinson_name": "Maclaren",
+      "section": "directory",
+      "matched_slug": "leon-maclaren",
+      "matched_path": "other-traditions/fourth-way/leon-maclaren.md"
+    },
+    {
+      "rawlinson_name": "Taizan Maezumi",
+      "section": "directory",
+      "matched_slug": "taizan-maezumi",
+      "matched_path": "buddhist/zen/taizan-maezumi.md"
+    },
+    {
+      "rawlinson_name": "Mahendranath",
+      "section": "directory",
+      "matched_slug": "guru-mahendranath",
+      "matched_path": "new-age/guru-mahendranath.md"
+    },
+    {
+      "rawlinson_name": "Meher Baba",
+      "section": "directory",
+      "matched_slug": "meher-baba",
+      "matched_path": "advaita-vedanta/meher-baba.md"
+    },
+    {
+      "rawlinson_name": "Miao Kwang Sudharma",
+      "section": "directory",
+      "matched_slug": "miao-kwang-sudharma",
+      "matched_path": "buddhist/tibetan/miao-kwang-sudharma.md"
+    },
+    {
+      "rawlinson_name": "Nanavira Thera",
+      "section": "directory",
+      "matched_slug": "nanavira-thera",
+      "matched_path": "buddhist/mahayana/nanavira-thera.md"
+    },
+    {
+      "rawlinson_name": "Patrizia Norelli-Bachelet",
+      "section": "directory",
+      "matched_slug": "patrizia-norelli-bachelet",
+      "matched_path": "new-age/patrizia-norelli-bachelet.md"
+    },
+    {
+      "rawlinson_name": "Nyanatiloka",
+      "section": "directory",
+      "matched_slug": "nyanatiloka",
+      "matched_path": "buddhist/theravada/nyanatiloka.md"
+    },
+    {
+      "rawlinson_name": "Ole Nydahl",
+      "section": "directory",
+      "matched_slug": "ole-nydahl",
+      "matched_path": "buddhist/tibetan/ole-nydahl.md"
+    },
+    {
+      "rawlinson_name": "Henry Steel Olcott",
+      "section": "directory",
+      "matched_slug": "henry-steel-olcott",
+      "matched_path": "other-traditions/theosophy/henry-steel-olcott.md"
+    },
+    {
+      "rawlinson_name": "\u00d6sel Tendzin",
+      "section": "directory",
+      "matched_slug": "osel-tendzin",
+      "matched_path": "buddhist/tibetan/osel-tendzin.md"
+    },
+    {
+      "rawlinson_name": "Pema Ch\u00f6dr\u00f6n",
+      "section": "directory",
+      "matched_slug": "pema-chodron",
+      "matched_path": "buddhist/tibetan/pema-chodron.md"
+    },
+    {
+      "rawlinson_name": "Prabhasa Dharma",
+      "section": "directory",
+      "matched_slug": "prabhasa-dharma",
+      "matched_path": "buddhist/tibetan/prabhasa-dharma.md"
+    },
+    {
+      "rawlinson_name": "A.C. Bhaktivedanta Swami Prabhupada",
+      "section": "directory",
+      "matched_slug": "a-c-bhaktivedanta-swami-prabhupada",
+      "matched_path": "advaita-vedanta/a-c-bhaktivedanta-swami-prabhupada.md"
+    },
+    {
+      "rawlinson_name": "Rajarsi Janakananda",
+      "section": "directory",
+      "matched_slug": "rajarsi-janakananda",
+      "matched_path": "advaita-vedanta/rajarsi-janakananda.md"
+    },
+    {
+      "rawlinson_name": "Ramana Maharshi",
+      "section": "directory",
+      "matched_slug": "ramana-maharshi",
+      "matched_path": "advaita-vedanta/ramana-maharshi.md"
+    },
+    {
+      "rawlinson_name": "Salanave",
+      "section": "directory",
+      "matched_slug": "miriam-salanave",
+      "matched_path": "buddhist/theravada/miriam-salanave.md"
+    },
+    {
+      "rawlinson_name": "Sangharakshita",
+      "section": "directory",
+      "matched_slug": "sangharakshita",
+      "matched_path": "other-traditions/sangharakshita.md"
+    },
+    {
+      "rawlinson_name": "Satchakrananda",
+      "section": "directory",
+      "matched_slug": "satchakrananda",
+      "matched_path": "contemporary-nondual/satchakrananda.md"
+    },
+    {
+      "rawlinson_name": "Schloegl",
+      "section": "directory",
+      "matched_slug": "irmgard-schloegl",
+      "matched_path": "buddhist/zen/irmgard-schloegl.md"
+    },
+    {
+      "rawlinson_name": "Frithjof Schuon",
+      "section": "directory",
+      "matched_slug": "frithjof-schuon",
+      "matched_path": "other-traditions/traditionalism/frithjof-schuon.md"
+    },
+    {
+      "rawlinson_name": "Shankar Das",
+      "section": "directory",
+      "matched_slug": "shankar-das",
+      "matched_path": "advaita-vedanta/shankar-das.md"
+    },
+    {
+      "rawlinson_name": "Shunyata",
+      "section": "directory",
+      "matched_slug": "alfred-sorensen",
+      "matched_path": "other-traditions/alfred-sorensen.md"
+    },
+    {
+      "rawlinson_name": "Siddhaswarupananda",
+      "section": "directory",
+      "matched_slug": "siddhaswarupananda",
+      "matched_path": "advaita-vedanta/siddhaswarupananda.md"
+    },
+    {
+      "rawlinson_name": "Soyen Shaku",
+      "section": "directory",
+      "matched_slug": "soyen-shaku",
+      "matched_path": "buddhist/zen/soyen-shaku.md"
+    },
+    {
+      "rawlinson_name": "Subramuniyaswami",
+      "section": "directory",
+      "matched_slug": "sivaya-subramuniyaswami",
+      "matched_path": "advaita-vedanta/sivaya-subramuniyaswami.md"
+    },
+    {
+      "rawlinson_name": "Ajahn Sumedho",
+      "section": "directory",
+      "matched_slug": "ajahn-sumedho",
+      "matched_path": "buddhist/theravada/ajahn-sumedho.md"
+    },
+    {
+      "rawlinson_name": "Teundroup",
+      "section": "directory",
+      "matched_slug": "lama-denis-teundroup",
+      "matched_path": "buddhist/tibetan/lama-denis-teundroup.md"
+    },
+    {
+      "rawlinson_name": "Tundra Wind",
+      "section": "directory",
+      "matched_slug": "tundra-wind",
+      "matched_path": "buddhist/zen/tundra-wind.md"
+    },
+    {
+      "rawlinson_name": "Alice Coltrane / Turiyasangitananda",
+      "section": "directory",
+      "matched_slug": "alice-coltrane",
+      "matched_path": "advaita-vedanta/alice-coltrane.md"
+    },
+    {
+      "rawlinson_name": "Irmgard Tweedie",
+      "section": "directory",
+      "matched_slug": "irmgard-tweedie",
+      "matched_path": "sufism/irmgard-tweedie.md"
+    },
+    {
+      "rawlinson_name": "Paul Twitchell",
+      "section": "directory",
+      "matched_slug": "paul-twitchell",
+      "matched_path": "new-age/paul-twitchell.md"
+    },
+    {
+      "rawlinson_name": "S.N. Goenka",
+      "section": "directory",
+      "matched_slug": "sn-goenka",
+      "matched_path": "buddhist/theravada/sn-goenka.md"
+    },
+    {
+      "rawlinson_name": "Swami Vivekananda",
+      "section": "directory",
+      "matched_slug": "swami-vivekananda",
+      "matched_path": "advaita-vedanta/swami-vivekananda.md"
+    },
+    {
+      "rawlinson_name": "Paramahansa Yogananda",
+      "section": "directory",
+      "matched_slug": "paramahansa-yogananda",
+      "matched_path": "advaita-vedanta/paramahansa-yogananda.md"
+    },
+    {
+      "rawlinson_name": "Yogeshwar Muni",
+      "section": "directory",
+      "matched_slug": "yogeshwar-muni",
+      "matched_path": "contemporary-nondual/yogeshwar-muni.md"
+    },
+    {
+      "rawlinson_name": "Dhyani Ywahoo",
+      "section": "directory",
+      "matched_slug": "dhyani-ywahoo",
+      "matched_path": "other-traditions/dhyani-ywahoo.md"
+    },
+    {
+      "rawlinson_name": "Adi Da Samraj",
+      "section": "directory",
+      "matched_slug": "adi-da",
+      "matched_path": "contemporary-nondual/adi-da.md"
+    },
+    {
+      "rawlinson_name": "Joya Santanya",
+      "section": "directory",
+      "matched_slug": "joya-santanya",
+      "matched_path": "new-age/joya-santanya.md"
+    },
+    {
+      "rawlinson_name": "Abhayananda / Haines",
+      "section": "appendix",
+      "matched_slug": "swami-abhayananda-haines",
+      "matched_path": "advaita-vedanta/swami-abhayananda-haines.md"
+    },
+    {
+      "rawlinson_name": "Omraam Mikha\u00ebl A\u00efvanhov",
+      "section": "appendix",
+      "matched_slug": "omraam-mikhael-aivanhov",
+      "matched_path": "new-age/omraam-mikhael-aivanhov.md"
+    },
+    {
+      "rawlinson_name": "Atulananda",
+      "section": "appendix",
+      "matched_slug": "swami-atulananda",
+      "matched_path": "advaita-vedanta/swami-atulananda.md"
+    },
+    {
+      "rawlinson_name": "Titus Burckhardt",
+      "section": "appendix",
+      "matched_slug": "titus-burckhardt",
+      "matched_path": "other-traditions/traditionalism/titus-burckhardt.md"
+    },
+    {
+      "rawlinson_name": "Wolfgang Dahlke",
+      "section": "appendix",
+      "matched_slug": "wolfgang-dahlke",
+      "matched_path": "buddhist/tibetan/wolfgang-dahlke.md"
+    },
+    {
+      "rawlinson_name": "Alexandra David-N\u00e9el",
+      "section": "directory",
+      "matched_slug": "alexandra-david-neel",
+      "matched_path": "spiritual-influencers/alexandra-david-neel.md"
+    },
+    {
+      "rawlinson_name": "Walter Evans-Wentz",
+      "section": "appendix",
+      "matched_slug": "walter-evans-wentz",
+      "matched_path": "spiritual-influencers/walter-evans-wentz.md"
+    },
+    {
+      "rawlinson_name": "Wallace D. Wattles",
+      "section": "appendix",
+      "matched_slug": "wallace-d-wattles",
+      "matched_path": "new-age/wallace-d-wattles.md"
+    },
+    {
+      "rawlinson_name": "Christmas Humphreys",
+      "section": "appendix",
+      "matched_slug": "christmas-humphreys",
+      "matched_path": "buddhist/mahayana/christmas-humphreys.md"
+    },
+    {
+      "rawlinson_name": "J. Krishnamurti",
+      "section": "appendix",
+      "matched_slug": "j-krishnamurti",
+      "matched_path": "advaita-vedanta/j-krishnamurti.md"
+    },
+    {
+      "rawlinson_name": "Lobsang Rampa",
+      "section": "appendix",
+      "matched_slug": "lobsang-rampa",
+      "matched_path": "new-age/lobsang-rampa.md"
+    },
+    {
+      "rawlinson_name": "Lokanatha",
+      "section": "appendix",
+      "matched_slug": "lokanatha",
+      "matched_path": "buddhist/theravada/lokanatha.md"
+    },
+    {
+      "rawlinson_name": "Sister Nivedita",
+      "section": "appendix",
+      "matched_slug": "sister-nivedita",
+      "matched_path": "advaita-vedanta/sister-nivedita.md"
+    },
+    {
+      "rawlinson_name": "William Walker Atkinson / Ramacharaka",
+      "section": "appendix",
+      "matched_slug": "william-walker-atkinson",
+      "matched_path": "new-age/william-walker-atkinson.md"
+    },
+    {
+      "rawlinson_name": "Swami Sivananda",
+      "section": "appendix",
+      "matched_slug": "swami-sivananda",
+      "matched_path": "advaita-vedanta/swami-sivananda.md"
+    },
+    {
+      "rawlinson_name": "Uppalavanna",
+      "section": "appendix",
+      "matched_slug": "uppalavanna",
+      "matched_path": "buddhist/theravada/uppalavanna.md"
+    }
+  ],
+  "unmatched": [],
+  "groups": [
+    {
+      "name": "Arya sangha",
+      "section": "directory"
+    },
+    {
+      "name": "Chris and Emma",
+      "section": "directory"
+    },
+    {
+      "name": "Devamata and Daya",
+      "section": "directory"
+    },
+    {
+      "name": "Devyashrams",
+      "section": "directory"
+    },
+    {
+      "name": "Ecumenical sangha",
+      "section": "directory"
+    },
+    {
+      "name": "Harada-Yasutani-Yamada lineage",
+      "section": "directory"
+    },
+    {
+      "name": "Hare Krishna gurus",
+      "section": "directory"
+    },
+    {
+      "name": "Sufi movement and Sufi order",
+      "section": "directory"
+    },
+    {
+      "name": "Tulkus",
+      "section": "directory"
+    },
+    {
+      "name": "Vipassana sangha",
+      "section": "directory"
+    }
+  ],
+  "updated_files": []
+}

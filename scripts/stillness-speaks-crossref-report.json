@@ -1,0 +1,324 @@
+{
+  "source": "https://www.stillnessspeaks.com/teachers/",
+  "generated": "2026-06-01",
+  "matched": [
+    {
+      "stillness_name": "Ramana Maharshi",
+      "slug": "ramana-maharshi",
+      "path": "advaita-vedanta/ramana-maharshi.md"
+    },
+    {
+      "stillness_name": "Bob Thurman",
+      "slug": "robert-thurman",
+      "path": "buddhist/tibetan/robert-thurman.md"
+    },
+    {
+      "stillness_name": "Rumi",
+      "slug": "rumi",
+      "path": "sufism/rumi.md"
+    },
+    {
+      "stillness_name": "David Loy",
+      "slug": "david-loy",
+      "path": "buddhist/zen/david-loy.md"
+    },
+    {
+      "stillness_name": "Nisargadatta Maharaj",
+      "slug": "nisargadatta-maharaj",
+      "path": "advaita-vedanta/nisargadatta-maharaj.md"
+    },
+    {
+      "stillness_name": "Gautama Buddha",
+      "slug": "siddhartha-gautama",
+      "path": "buddhist/theravada/siddhartha-gautama.md"
+    },
+    {
+      "stillness_name": "Stan Grof",
+      "slug": "stanislav-grof",
+      "path": "new-age/stanislav-grof.md"
+    },
+    {
+      "stillness_name": "Henry Shukman",
+      "slug": "henry-shukman",
+      "path": "buddhist/zen/henry-shukman.md"
+    },
+    {
+      "stillness_name": "Atmananda Krishna Menon",
+      "slug": "atmananda-krishna-menon",
+      "path": "advaita-vedanta/atmananda-krishna-menon.md"
+    },
+    {
+      "stillness_name": "H.H. Dalai Lama",
+      "slug": "dalai-lama",
+      "path": "buddhist/tibetan/dalai-lama.md"
+    },
+    {
+      "stillness_name": "Peter Russell",
+      "slug": "peter-russell",
+      "path": "contemporary-nondual/peter-russell.md"
+    },
+    {
+      "stillness_name": "Th\u00edch Nh\u1ea5t H\u1ea1nh",
+      "slug": "thich-nhat-hanh",
+      "path": "buddhist/zen/thich-nhat-hanh.md"
+    },
+    {
+      "stillness_name": "Swami Lakshmanjoo",
+      "slug": "swami-lakshmanjoo",
+      "path": "advaita-vedanta/swami-lakshmanjoo.md"
+    },
+    {
+      "stillness_name": "Joan Halifax",
+      "slug": "joan-halifax",
+      "path": "buddhist/zen/joan-halifax.md"
+    },
+    {
+      "stillness_name": "Papaji",
+      "slug": "hwl-poonja",
+      "path": "advaita-vedanta/hwl-poonja.md"
+    },
+    {
+      "stillness_name": "Ryoun Yamada",
+      "slug": "masamichi-yamada",
+      "path": "buddhist/zen/masamichi-yamada.md"
+    },
+    {
+      "stillness_name": "Eckhart Tolle",
+      "slug": "eckhart-tolle",
+      "path": "contemporary-nondual/eckhart-tolle.md"
+    },
+    {
+      "stillness_name": "Adyashanti",
+      "slug": "adyashanti",
+      "path": "contemporary-nondual/adyashanti.md"
+    },
+    {
+      "stillness_name": "Wei Wu Wei",
+      "slug": "wei-wu-wei",
+      "path": "taoism/wei-wu-wei.md"
+    },
+    {
+      "stillness_name": "Paul Hedderman",
+      "slug": "paul-hedderman",
+      "path": "contemporary-nondual/paul-hedderman.md"
+    },
+    {
+      "stillness_name": "Alan Watts",
+      "slug": "alan-watts",
+      "path": "spiritual-influencers/alan-watts.md"
+    },
+    {
+      "stillness_name": "Gangaji",
+      "slug": "gangaji",
+      "path": "advaita-vedanta/gangaji.md"
+    },
+    {
+      "stillness_name": "Pamela Wilson",
+      "slug": "pamela-wilson",
+      "path": "contemporary-nondual/pamela-wilson.md"
+    },
+    {
+      "stillness_name": "Greg Goode",
+      "slug": "greg-goode",
+      "path": "contemporary-nondual/greg-goode.md"
+    },
+    {
+      "stillness_name": "Steven Harrison",
+      "slug": "steven-harrison",
+      "path": "contemporary-nondual/steven-harrison.md"
+    },
+    {
+      "stillness_name": "Francis Lucille",
+      "slug": "francis-lucille",
+      "path": "advaita-vedanta/francis-lucille.md"
+    },
+    {
+      "stillness_name": "Robert Adams",
+      "slug": "robert-adams",
+      "path": "contemporary-nondual/robert-adams.md"
+    },
+    {
+      "stillness_name": "Ellen Emmet",
+      "slug": "ellen-emmet",
+      "path": "contemporary-nondual/ellen-emmet.md"
+    },
+    {
+      "stillness_name": "Peter Dziuban",
+      "slug": "peter-dziuban",
+      "path": "contemporary-nondual/peter-dziuban.md"
+    },
+    {
+      "stillness_name": "Rupert Spira",
+      "slug": "rupert-spira",
+      "path": "advaita-vedanta/rupert-spira.md"
+    },
+    {
+      "stillness_name": "Mooji",
+      "slug": "mooji",
+      "path": "advaita-vedanta/mooji.md"
+    },
+    {
+      "stillness_name": "Jean Klein",
+      "slug": "jean-klein",
+      "path": "advaita-vedanta/jean-klein.md"
+    },
+    {
+      "stillness_name": "Elias Amidon",
+      "slug": "elias-amidon",
+      "path": "sufism/elias-amidon.md"
+    },
+    {
+      "stillness_name": "Kazuaki Tanahashi",
+      "slug": "kazuaki-tanahashi",
+      "path": "buddhist/zen/kazuaki-tanahashi.md"
+    },
+    {
+      "stillness_name": "Jeff Foster",
+      "slug": "jeff-foster",
+      "path": "contemporary-nondual/jeff-foster.md"
+    },
+    {
+      "stillness_name": "Richard Rohr",
+      "slug": "richard-rohr",
+      "path": "christian-mysticism/richard-rohr.md"
+    },
+    {
+      "stillness_name": "Amoda Maa",
+      "slug": "amoda-maa",
+      "path": "contemporary-nondual/amoda-maa.md"
+    },
+    {
+      "stillness_name": "John D. Dunne",
+      "slug": "john-d-dunne",
+      "path": "buddhist/mahayana/john-d-dunne.md"
+    },
+    {
+      "stillness_name": "Shinzen Young",
+      "slug": "shinzen-young",
+      "path": "buddhist/theravada/shinzen-young.md"
+    },
+    {
+      "stillness_name": "Joan Tollifson",
+      "slug": "joan-tollifson",
+      "path": "contemporary-nondual/joan-tollifson.md"
+    },
+    {
+      "stillness_name": "Robert Rabbin",
+      "slug": "robert-rabbin",
+      "path": "contemporary-nondual/robert-rabbin.md"
+    },
+    {
+      "stillness_name": "Richard Davidson",
+      "slug": "richard-davidson",
+      "path": "spiritual-influencers/richard-davidson.md"
+    },
+    {
+      "stillness_name": "Scott Kiloby",
+      "slug": "scott-kiloby",
+      "path": "contemporary-nondual/scott-kiloby.md"
+    },
+    {
+      "stillness_name": "David Eagleman",
+      "slug": "david-eagleman",
+      "path": "spiritual-influencers/david-eagleman.md"
+    },
+    {
+      "stillness_name": "Llewellyn Vaughan-Lee",
+      "slug": "llewellyn-vaughan-lee",
+      "path": "sufism/llewellyn-vaughan-lee.md"
+    },
+    {
+      "stillness_name": "Evan Thompson",
+      "slug": "evan-thompson",
+      "path": "buddhist/mahayana/evan-thompson.md"
+    },
+    {
+      "stillness_name": "Hakuun Yasutani",
+      "slug": "hakuun-yasutani",
+      "path": "buddhist/zen/hakuun-yasutani.md"
+    },
+    {
+      "stillness_name": "A. H. Almaas",
+      "slug": "hameed-ali",
+      "path": "contemporary-nondual/hameed-ali.md"
+    },
+    {
+      "stillness_name": "Stanley Sobottka",
+      "slug": "stanley-sobottka",
+      "path": "other-traditions/stanley-sobottka.md"
+    }
+  ],
+  "created": [],
+  "missing": [],
+  "aliases_added": [
+    {
+      "slug": "robert-thurman",
+      "aliases": [
+        "Bob Thurman"
+      ]
+    },
+    {
+      "slug": "siddhartha-gautama",
+      "aliases": [
+        "Gautama Buddha",
+        "Shakyamuni Buddha"
+      ]
+    },
+    {
+      "slug": "stanislav-grof",
+      "aliases": [
+        "Stan Grof"
+      ]
+    },
+    {
+      "slug": "dalai-lama",
+      "aliases": [
+        "Dalai Lama",
+        "Tenzin Gyatso"
+      ]
+    },
+    {
+      "slug": "thich-nhat-hanh",
+      "aliases": [
+        "Thich Nhat Hanh"
+      ]
+    },
+    {
+      "slug": "hwl-poonja",
+      "aliases": [
+        "H.W.L. Poonja",
+        "Poonjaji"
+      ]
+    },
+    {
+      "slug": "masamichi-yamada",
+      "aliases": [
+        "Masamichi Yamada",
+        "Ryoun Yamada",
+        "Ryoun Roshi"
+      ]
+    },
+    {
+      "slug": "john-d-dunne",
+      "aliases": [
+        "John Dunne"
+      ]
+    },
+    {
+      "slug": "hameed-ali",
+      "aliases": [
+        "Hameed Ali",
+        "Almaas"
+      ]
+    }
+  ],
+  "tagged": [],
+  "summary": {
+    "stillness_teachers": 49,
+    "matched": 49,
+    "created": 0,
+    "missing": 0,
+    "profiles_tagged": 0,
+    "aliases_updated": 9
+  }
+}

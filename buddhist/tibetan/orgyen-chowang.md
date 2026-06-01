@@ -1,0 +1,49 @@
+---
+id: orgyen-chowang
+name: Orgyen Chowang
+photo_url: ""
+born: null
+died: null
+status: living
+nationality: Tibetan
+birth_place: 
+current_location: California, USA
+primary_tradition: Buddhism
+sub_tradition: Tibetan / Vajrayana / Dzogchen
+school: 
+lineage_chain: []
+teacher: 
+dharma_transmission: true
+core_teachings:
+  - Pristine Mind meditation
+  - Unconditional happiness
+  - Dzogchen at Larung Gar
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Dzogchen
+  - Rigpa
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://pristinemind.org/"
+online_teachings: true
+tags:
+  - dzogchen
+  - tibetan
+  - vajrayana
+  - dzogchen-teachers-list
+era: contemporary
+nondual_emphasis: high
+docusaurus_category: buddhist/tibetan
+profile_completeness: full
+last_updated: "2026-06-01"
+sources:
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+---
+
+# Orgyen Chowang
+
+Orgyen Chowang Rinpoche, a meditation master based in the San Francisco Bay Area, is renowned for teachings on unconditional happiness. A disciple of Jigmed Phuntsok Rinpoche, he spent nine formative years at Larung Gar in Tibet. In 1996 he began teaching in the United States and established the Pristine Mind Foundation in 2011.
+
+Featured on the [List of Living Dzogchen Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Dzogchen Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).

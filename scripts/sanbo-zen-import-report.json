@@ -1,0 +1,458 @@
+{
+  "teachers": [
+    {
+      "name": "Masamichi Yamada",
+      "slug": "masamichi-yamada",
+      "rank": "Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/masamichi-yamada.webp",
+      "image_source": "https://sanbo-zen-international.org/images/master-ryoun.webp"
+    },
+    {
+      "name": "Othmar Franthal",
+      "slug": "othmar-franthal",
+      "rank": "Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/othmar-franthal.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/04_othmar_franthal_s.webp"
+    },
+    {
+      "name": "Bruce Harris",
+      "slug": "bruce-harris",
+      "rank": "Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/bruce-harris.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/05_Harris_org.webp"
+    },
+    {
+      "name": "Gundula Meyer",
+      "slug": "gundula-meyer",
+      "rank": "Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/gundula-meyer.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/06_Gundura-MEYER.webp"
+    },
+    {
+      "name": "Migaku Sato",
+      "slug": "migaku-sato",
+      "rank": "Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/migaku-sato.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/07_SATO.webp"
+    },
+    {
+      "name": "Carmen Afable",
+      "slug": "carmen-afable",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/carmen-afable.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/11_AFFABLE_799x799.webp"
+    },
+    {
+      "name": "Teresa (Nenates) Albert",
+      "slug": "teresa-albert",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/teresa-albert.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/12_ALBERT_127x127.webp"
+    },
+    {
+      "name": "Reinhard Busmann",
+      "slug": "reinhard-busmann",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/reinhard-busmann.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/13_BUSMANN.webp"
+    },
+    {
+      "name": "Valerie Forstman",
+      "slug": "valerie-forstman",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/valerie-forstman.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/14_FORSTMAN_275x275.webp"
+    },
+    {
+      "name": "Brian Chisholm",
+      "slug": "brian-chisholm",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/brian-chisholm.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/15_fUl2LLgA.webp"
+    },
+    {
+      "name": "Ruben Habito",
+      "slug": "ruben-habito",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/ruben-habito.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/16_gHz6RkEE.webp"
+    },
+    {
+      "name": "Minoru Maruta",
+      "slug": "minoru-maruta",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/minoru-maruta.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/17_LRlgtMUE.webp"
+    },
+    {
+      "name": "Gregory Mayers",
+      "slug": "gregory-mayers",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/gregory-mayers.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/18_tf2E-oLs.webp"
+    },
+    {
+      "name": "Marlis Müting",
+      "slug": "marlis-m-ting",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/marlis-m-ting.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/19_O3VHC83h.webp"
+    },
+    {
+      "name": "Sonia Punzalan",
+      "slug": "sonia-punzalan",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/sonia-punzalan.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/20_zf5ZPrbg.webp"
+    },
+    {
+      "name": "Kathleen Reiley",
+      "slug": "kathleen-reiley",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/kathleen-reiley.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/21_PRjAIHq2.webp"
+    },
+    {
+      "name": "Joan Rieck",
+      "slug": "joan-rieck",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/joan-rieck.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/22_8PtAdbSw.webp"
+    },
+    {
+      "name": "Paul Shepherd",
+      "slug": "paul-shepherd",
+      "rank": "Associate Zen Masters",
+      "photo": "/img/teachers/sanbo-zen/paul-shepherd.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/23_M0rRwdwc.webp"
+    },
+    {
+      "name": "Gudrun Alt",
+      "slug": "gudrun-alt",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/gudrun-alt.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/26_j8CxNRik.webp"
+    },
+    {
+      "name": "Yoshiko Aoki",
+      "slug": "yoshiko-aoki",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/yoshiko-aoki.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/27_UausLnSY.webp"
+    },
+    {
+      "name": "Elda Balagot",
+      "slug": "elda-balagot",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/elda-balagot.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/28_T4jkPLdw.webp"
+    },
+    {
+      "name": "Gilbert Bender",
+      "slug": "gilbert-bender",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/gilbert-bender.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/29_60plX88r.webp"
+    },
+    {
+      "name": "Wah Keong Boey",
+      "slug": "wah-keong-boey",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/wah-keong-boey.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/30_P4YVF2-U.webp"
+    },
+    {
+      "name": "Efren Borromeo",
+      "slug": "efren-borromeo",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/efren-borromeo.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/31_cbRLLEqM.webp"
+    },
+    {
+      "name": "LiYea Yang Bretz",
+      "slug": "liyea-yang-bretz",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/liyea-yang-bretz.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/32_K-MmX0kQ.webp"
+    },
+    {
+      "name": "Sandy Chubb",
+      "slug": "sandy-chubb",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/sandy-chubb.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/33_jhM1oVlc.webp"
+    },
+    {
+      "name": "Patrick Gallagher",
+      "slug": "patrick-gallagher",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/patrick-gallagher.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/34_ocCvkPGU.webp"
+    },
+    {
+      "name": "Lydia Gaurano",
+      "slug": "lydia-gaurano",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/lydia-gaurano.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/35_DA_sg8gH.webp"
+    },
+    {
+      "name": "Jonathan Gaynor",
+      "slug": "jonathan-gaynor",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/jonathan-gaynor.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/36_vTCnkxw.webp"
+    },
+    {
+      "name": "Lore Gerlach",
+      "slug": "lore-gerlach",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/lore-gerlach.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/37_ffcude7c.webp"
+    },
+    {
+      "name": "Arno Hess",
+      "slug": "arno-hess",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/arno-hess.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/38_ZgCYPHcA.webp"
+    },
+    {
+      "name": "Dagmar Höhr",
+      "slug": "dagmar-h-hr",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/dagmar-h-hr.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/39_q1yeRbb8.webp"
+    },
+    {
+      "name": "Rainer Holdt",
+      "slug": "rainer-holdt",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/rainer-holdt.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/40_slghRvLA.webp"
+    },
+    {
+      "name": "Mervyn M. Lander",
+      "slug": "mervyn-lander",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/mervyn-lander.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/41_ZgF83uGw.webp"
+    },
+    {
+      "name": "Cecilie M. Lander",
+      "slug": "cecilie-lander",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/cecilie-lander.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/42_dBuqRxWE.webp"
+    },
+    {
+      "name": "Vivien Loong",
+      "slug": "vivien-loong",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/vivien-loong.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/43_bKTdVpXU.webp"
+    },
+    {
+      "name": "David R. Loy",
+      "slug": "david-loy",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/david-loy.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/44_ziI3EfWo.webp"
+    },
+    {
+      "name": "Anton (Toni) Maier",
+      "slug": "anton-maier",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/anton-maier.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/45_ZjidTOGM.webp"
+    },
+    {
+      "name": "Angeles Martinez-Paredes",
+      "slug": "angeles-martinez-paredes",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/angeles-martinez-paredes.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/00_non.webp"
+    },
+    {
+      "name": "Berta Meneses",
+      "slug": "berta-meneses",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/berta-meneses.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/47_mxVm9DbU.webp"
+    },
+    {
+      "name": "Carmen Monske",
+      "slug": "carmen-monske",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/carmen-monske.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/48_ZqD-VS9Y.webp"
+    },
+    {
+      "name": "Hannelore Müller",
+      "slug": "hannelore-m-ller",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/hannelore-m-ller.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/49_vKEfFM_P.webp"
+    },
+    {
+      "name": "Tsuneo Oda",
+      "slug": "tsuneo-oda",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/tsuneo-oda.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/50_H9EOpjak.webp"
+    },
+    {
+      "name": "Ursula Okle",
+      "slug": "ursula-okle",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/ursula-okle.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/51_W9DuVPVs.webp"
+    },
+    {
+      "name": "Rune Olsson",
+      "slug": "rune-olsson",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/rune-olsson.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/52_4ZTJPuNA.webp"
+    },
+    {
+      "name": "Dragan Petrovic",
+      "slug": "dragan-petrovic",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/dragan-petrovic.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/53_9fbitHTo.webp"
+    },
+    {
+      "name": "Pièrre Philippon",
+      "slug": "pierre-philippon",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/pierre-philippon.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/54_V7AZqT7s.webp"
+    },
+    {
+      "name": "Kathleen Pruit",
+      "slug": "kathleen-pruit",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/kathleen-pruit.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/55_Ulw8efbM.webp"
+    },
+    {
+      "name": "Maria Reis-Habito",
+      "slug": "maria-reis-habito",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/maria-reis-habito.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/56_kvWf-jwU.webp"
+    },
+    {
+      "name": "Stefan Sachs",
+      "slug": "stefan-sachs",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/stefan-sachs.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/57_pMbvg6YI.webp"
+    },
+    {
+      "name": "Hans Scherzer",
+      "slug": "hans-scherzer",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/hans-scherzer.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/SCHERZER-Hans.webp"
+    },
+    {
+      "name": "Gerhard Schütte",
+      "slug": "gerhard-sch-tte",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/gerhard-sch-tte.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/58_UKFKy5WM.webp"
+    },
+    {
+      "name": "Carolyn Seburn",
+      "slug": "carolyn-seburn",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/carolyn-seburn.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/59_4u9dm39r.webp"
+    },
+    {
+      "name": "Katharina Shepherd-Kobel",
+      "slug": "katharina-shepherd-kobel",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/katharina-shepherd-kobel.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/60_I9UYG134.webp"
+    },
+    {
+      "name": "Helena Snela",
+      "slug": "helena-snela",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/helena-snela.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/61_Cl8Enx0Q.webp"
+    },
+    {
+      "name": "Eva Sperner",
+      "slug": "eva-sperner",
+      "rank": "Zen Teachers",
+      "photo": "/img/teachers/sanbo-zen/eva-sperner.webp",
+      "image_source": "https://sanbo-zen-international.org/images/teachers-photo/62_BjcBLFzo.webp"
+    }
+  ],
+  "created": [
+    "masamichi-yamada",
+    "othmar-franthal",
+    "bruce-harris",
+    "gundula-meyer",
+    "migaku-sato",
+    "carmen-afable",
+    "teresa-albert",
+    "reinhard-busmann",
+    "valerie-forstman",
+    "brian-chisholm",
+    "ruben-habito",
+    "minoru-maruta",
+    "gregory-mayers",
+    "marlis-m-ting",
+    "sonia-punzalan",
+    "kathleen-reiley",
+    "joan-rieck",
+    "paul-shepherd",
+    "gudrun-alt",
+    "yoshiko-aoki",
+    "elda-balagot",
+    "gilbert-bender",
+    "wah-keong-boey",
+    "efren-borromeo",
+    "liyea-yang-bretz",
+    "sandy-chubb",
+    "patrick-gallagher",
+    "lydia-gaurano",
+    "jonathan-gaynor",
+    "lore-gerlach",
+    "arno-hess",
+    "dagmar-h-hr",
+    "rainer-holdt",
+    "mervyn-lander",
+    "cecilie-lander",
+    "vivien-loong",
+    "david-loy",
+    "anton-maier",
+    "angeles-martinez-paredes",
+    "berta-meneses",
+    "carmen-monske",
+    "hannelore-m-ller",
+    "tsuneo-oda",
+    "ursula-okle",
+    "rune-olsson",
+    "dragan-petrovic",
+    "pierre-philippon",
+    "kathleen-pruit",
+    "maria-reis-habito",
+    "stefan-sachs",
+    "hans-scherzer",
+    "gerhard-sch-tte",
+    "carolyn-seburn",
+    "katharina-shepherd-kobel",
+    "helena-snela",
+    "eva-sperner"
+  ],
+  "updated": [
+    "henry-shukman"
+  ],
+  "skipped": []
+}

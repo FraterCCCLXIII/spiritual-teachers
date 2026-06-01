@@ -1,0 +1,668 @@
+{
+  "created": [
+    {
+      "id": "mary-oliver",
+      "path": "spiritual-influencers/mary-oliver.md"
+    },
+    {
+      "id": "resmaa-menakem",
+      "path": "spiritual-influencers/resmaa-menakem.md"
+    },
+    {
+      "id": "howard-ray-carey",
+      "path": "spiritual-influencers/howard-ray-carey.md"
+    },
+    {
+      "id": "dushyanth-sridhar",
+      "path": "spiritual-influencers/dushyanth-sridhar.md"
+    },
+    {
+      "id": "chaganti-koteswara-rao",
+      "path": "spiritual-influencers/chaganti-koteswara-rao.md"
+    },
+    {
+      "id": "velukkudi-krishnan",
+      "path": "spiritual-influencers/velukkudi-krishnan.md"
+    },
+    {
+      "id": "joe-dispenza",
+      "path": "new-age/joe-dispenza.md"
+    },
+    {
+      "id": "sri-sri-ravi-shankar",
+      "path": "new-age/sri-sri-ravi-shankar.md"
+    },
+    {
+      "id": "tony-nader",
+      "path": "new-age/tony-nader.md"
+    },
+    {
+      "id": "gregg-braden",
+      "path": "new-age/gregg-braden.md"
+    },
+    {
+      "id": "rupert-sheldrake",
+      "path": "new-age/rupert-sheldrake.md"
+    },
+    {
+      "id": "bruce-lipton",
+      "path": "new-age/bruce-lipton.md"
+    },
+    {
+      "id": "andrew-weil",
+      "path": "new-age/andrew-weil.md"
+    },
+    {
+      "id": "brian-weiss",
+      "path": "new-age/brian-weiss.md"
+    },
+    {
+      "id": "eben-alexander",
+      "path": "new-age/eben-alexander.md"
+    },
+    {
+      "id": "stanislav-grof",
+      "path": "new-age/stanislav-grof.md"
+    },
+    {
+      "id": "vadim-zeland",
+      "path": "new-age/vadim-zeland.md"
+    },
+    {
+      "id": "raymond-moody",
+      "path": "new-age/raymond-moody.md"
+    },
+    {
+      "id": "caroline-myss",
+      "path": "new-age/caroline-myss.md"
+    },
+    {
+      "id": "anita-moorjani",
+      "path": "new-age/anita-moorjani.md"
+    },
+    {
+      "id": "richard-rudd",
+      "path": "new-age/richard-rudd.md"
+    },
+    {
+      "id": "dan-millman",
+      "path": "new-age/dan-millman.md"
+    },
+    {
+      "id": "don-miguel-ruiz",
+      "path": "new-age/don-miguel-ruiz.md"
+    },
+    {
+      "id": "rhonda-byrne",
+      "path": "new-age/rhonda-byrne.md"
+    },
+    {
+      "id": "neale-donald-walsch",
+      "path": "new-age/neale-donald-walsch.md"
+    },
+    {
+      "id": "marianne-williamson",
+      "path": "new-age/marianne-williamson.md"
+    },
+    {
+      "id": "esther-hicks",
+      "path": "new-age/esther-hicks.md"
+    },
+    {
+      "id": "wayne-dyer",
+      "path": "new-age/wayne-dyer.md"
+    },
+    {
+      "id": "neville-goddard",
+      "path": "new-age/neville-goddard.md"
+    },
+    {
+      "id": "barbara-marx-hubbard",
+      "path": "new-age/barbara-marx-hubbard.md"
+    },
+    {
+      "id": "teal-swan",
+      "path": "new-age/teal-swan.md"
+    },
+    {
+      "id": "gary-zukav",
+      "path": "new-age/gary-zukav.md"
+    },
+    {
+      "id": "starhawk",
+      "path": "new-age/starhawk.md"
+    },
+    {
+      "id": "julia-cameron",
+      "path": "new-age/julia-cameron.md"
+    },
+    {
+      "id": "maharishi-mahesh-yogi",
+      "path": "new-age/maharishi-mahesh-yogi.md"
+    },
+    {
+      "id": "elizabeth-clare-prophet",
+      "path": "new-age/elizabeth-clare-prophet.md"
+    },
+    {
+      "id": "lee-carroll",
+      "path": "new-age/lee-carroll.md"
+    },
+    {
+      "id": "j-z-knight",
+      "path": "new-age/j-z-knight.md"
+    },
+    {
+      "id": "james-arthur-ray",
+      "path": "new-age/james-arthur-ray.md"
+    },
+    {
+      "id": "ilchi-lee",
+      "path": "new-age/ilchi-lee.md"
+    },
+    {
+      "id": "linda-goodman",
+      "path": "new-age/linda-goodman.md"
+    },
+    {
+      "id": "laurie-cabot",
+      "path": "new-age/laurie-cabot.md"
+    },
+    {
+      "id": "jose-arguelles",
+      "path": "new-age/jose-arguelles.md"
+    },
+    {
+      "id": "grigori-grabovoi",
+      "path": "new-age/grigori-grabovoi.md"
+    },
+    {
+      "id": "marc-gafni",
+      "path": "new-age/marc-gafni.md"
+    },
+    {
+      "id": "kamlesh-patel",
+      "path": "new-age/kamlesh-patel.md"
+    },
+    {
+      "id": "prem-rawat",
+      "path": "new-age/prem-rawat.md"
+    },
+    {
+      "id": "gabrielle-bernstein",
+      "path": "new-age/gabrielle-bernstein.md"
+    },
+    {
+      "id": "marshall-vian-summers",
+      "path": "new-age/marshall-vian-summers.md"
+    },
+    {
+      "id": "amma",
+      "path": "new-age/amma.md"
+    },
+    {
+      "id": "iyanla-vanzant",
+      "path": "new-age/iyanla-vanzant.md"
+    },
+    {
+      "id": "vera-stanley-alder",
+      "path": "new-age/vera-stanley-alder.md"
+    },
+    {
+      "id": "benjamin-creme",
+      "path": "new-age/benjamin-creme.md"
+    },
+    {
+      "id": "peter-deunov",
+      "path": "new-age/peter-deunov.md"
+    },
+    {
+      "id": "flower-newhouse",
+      "path": "new-age/flower-newhouse.md"
+    },
+    {
+      "id": "maurice-nicoll",
+      "path": "new-age/maurice-nicoll.md"
+    },
+    {
+      "id": "om-swami",
+      "path": "new-age/om-swami.md"
+    },
+    {
+      "id": "baskaran-pillai",
+      "path": "new-age/baskaran-pillai.md"
+    },
+    {
+      "id": "avdhoot-shivanand",
+      "path": "new-age/avdhoot-shivanand.md"
+    },
+    {
+      "id": "eileen-caddy",
+      "path": "new-age/eileen-caddy.md"
+    },
+    {
+      "id": "peter-caddy",
+      "path": "new-age/peter-caddy.md"
+    },
+    {
+      "id": "dorothy-maclean",
+      "path": "new-age/dorothy-maclean.md"
+    },
+    {
+      "id": "kalki-bhagawan",
+      "path": "new-age/kalki-bhagawan.md"
+    },
+    {
+      "id": "mark-l-prophet",
+      "path": "new-age/mark-l-prophet.md"
+    },
+    {
+      "id": "jeff-divine",
+      "path": "new-age/jeff-divine.md"
+    },
+    {
+      "id": "shaleia-divine",
+      "path": "new-age/shaleia-divine.md"
+    },
+    {
+      "id": "zinovia-dushkova",
+      "path": "new-age/zinovia-dushkova.md"
+    },
+    {
+      "id": "djwhal-khul",
+      "path": "new-age/djwhal-khul.md"
+    },
+    {
+      "id": "edna-wheeler-ballard",
+      "path": "new-age/edna-wheeler-ballard.md"
+    },
+    {
+      "id": "rolling-thunder",
+      "path": "new-age/rolling-thunder.md"
+    },
+    {
+      "id": "brooke-medicine-eagle",
+      "path": "new-age/brooke-medicine-eagle.md"
+    },
+    {
+      "id": "cheiro",
+      "path": "new-age/cheiro.md"
+    },
+    {
+      "id": "kripalu-maharaj",
+      "path": "new-age/kripalu-maharaj.md"
+    },
+    {
+      "id": "geraldine-innocente",
+      "path": "new-age/geraldine-innocente.md"
+    },
+    {
+      "id": "jomanda",
+      "path": "new-age/jomanda.md"
+    },
+    {
+      "id": "dorothy-martin",
+      "path": "new-age/dorothy-martin.md"
+    },
+    {
+      "id": "ernest-norman",
+      "path": "new-age/ernest-norman.md"
+    },
+    {
+      "id": "sheena-govan",
+      "path": "new-age/sheena-govan.md"
+    },
+    {
+      "id": "nina-graboi",
+      "path": "new-age/nina-graboi.md"
+    },
+    {
+      "id": "william-phillips-hall",
+      "path": "new-age/william-phillips-hall.md"
+    },
+    {
+      "id": "amy-carlson",
+      "path": "new-age/amy-carlson.md"
+    },
+    {
+      "id": "tomislav-vlasic",
+      "path": "new-age/tomislav-vlasic.md"
+    }
+  ],
+  "tagged": [
+    {
+      "id": "james-finley",
+      "path": "other-traditions/gangaji-adyashanti-intersection.md"
+    },
+    {
+      "id": "sadhguru",
+      "path": "advaita-vedanta/sadhguru.md"
+    },
+    {
+      "id": "adyashanti",
+      "path": "contemporary-nondual/adyashanti.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "byron-katie",
+      "path": "contemporary-nondual/tara-singh.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "deepak-chopra",
+      "path": "contemporary-nondual/deepak-chopra.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "eckhart-tolle",
+      "path": "contemporary-nondual/eckhart-tolle.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "gangaji",
+      "path": "advaita-vedanta/gangaji.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "mooji",
+      "path": "advaita-vedanta/mooji.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "rupert-spira",
+      "path": "advaita-vedanta/rupert-spira.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "bentinho-massaro",
+      "path": "contemporary-nondual/bentinho-massaro.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "ken-wilber",
+      "path": "contemporary-nondual/ken-wilber.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "richard-rohr",
+      "path": "christian-mysticism/richard-rohr.md",
+      "via": "TAG_EXISTING"
+    },
+    {
+      "id": "mirabai-starr",
+      "path": "other-traditions/mirabai-starr.md",
+      "via": "TAG_EXISTING"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "pope-francis",
+      "reason": "already exists"
+    },
+    {
+      "id": "jane-goodall",
+      "reason": "already exists"
+    },
+    {
+      "id": "david-lynch",
+      "reason": "already exists"
+    },
+    {
+      "id": "gwyneth-paltrow",
+      "reason": "already exists"
+    },
+    {
+      "id": "jordan-b-peterson",
+      "reason": "already exists"
+    },
+    {
+      "id": "oprah-winfrey",
+      "reason": "already exists"
+    },
+    {
+      "id": "paulo-coelho",
+      "reason": "already exists"
+    },
+    {
+      "id": "wim-hof",
+      "reason": "already exists"
+    },
+    {
+      "id": "uri-geller",
+      "reason": "already exists"
+    },
+    {
+      "id": "gabor-mate",
+      "reason": "already exists"
+    },
+    {
+      "id": "esther-perel",
+      "reason": "already exists"
+    },
+    {
+      "id": "graham-hancock",
+      "reason": "already exists"
+    },
+    {
+      "id": "arianna-huffington",
+      "reason": "already exists"
+    },
+    {
+      "id": "jay-shetty",
+      "reason": "already exists"
+    },
+    {
+      "id": "alan-moore",
+      "reason": "already exists"
+    },
+    {
+      "id": "mel-robbins",
+      "reason": "already exists"
+    },
+    {
+      "id": "rainn-wilson",
+      "reason": "already exists"
+    },
+    {
+      "id": "ryan-holiday",
+      "reason": "already exists"
+    },
+    {
+      "id": "greta-thunberg",
+      "reason": "already exists"
+    },
+    {
+      "id": "mark-manson",
+      "reason": "already exists"
+    },
+    {
+      "id": "michael-pollan",
+      "reason": "already exists"
+    },
+    {
+      "id": "vandana-shiva",
+      "reason": "already exists"
+    },
+    {
+      "id": "robin-sharma",
+      "reason": "already exists"
+    },
+    {
+      "id": "ruby-wax",
+      "reason": "already exists"
+    },
+    {
+      "id": "rowan-williams",
+      "reason": "already exists"
+    },
+    {
+      "id": "daniel-goleman",
+      "reason": "already exists"
+    },
+    {
+      "id": "martin-seligman",
+      "reason": "already exists"
+    },
+    {
+      "id": "richard-bach",
+      "reason": "already exists"
+    },
+    {
+      "id": "edith-eger",
+      "reason": "already exists"
+    },
+    {
+      "id": "karen-armstrong",
+      "reason": "already exists"
+    },
+    {
+      "id": "george-noory",
+      "reason": "already exists"
+    },
+    {
+      "id": "alex-grey",
+      "reason": "already exists"
+    },
+    {
+      "id": "bartholomew-i",
+      "reason": "already exists"
+    },
+    {
+      "id": "seyyed-hossein-nasr",
+      "reason": "already exists"
+    },
+    {
+      "id": "vishen-lakhiani",
+      "reason": "already exists"
+    },
+    {
+      "id": "vex-king",
+      "reason": "already exists"
+    },
+    {
+      "id": "susan-cain",
+      "reason": "already exists"
+    },
+    {
+      "id": "pico-iyer",
+      "reason": "already exists"
+    },
+    {
+      "id": "david-wolpe",
+      "reason": "already exists"
+    },
+    {
+      "id": "charles-eisenstein",
+      "reason": "already exists"
+    },
+    {
+      "id": "fritjof-capra",
+      "reason": "already exists"
+    },
+    {
+      "id": "james-hollis",
+      "reason": "already exists"
+    },
+    {
+      "id": "ronald-hutton",
+      "reason": "already exists"
+    },
+    {
+      "id": "jack-canfield",
+      "reason": "already exists"
+    },
+    {
+      "id": "elaine-pagels",
+      "reason": "already exists"
+    },
+    {
+      "id": "gary-lachman",
+      "reason": "already exists"
+    },
+    {
+      "id": "bessel-van-der-kolk",
+      "reason": "already exists"
+    },
+    {
+      "id": "daniel-j-siegel",
+      "reason": "already exists"
+    },
+    {
+      "id": "acharya-prashant",
+      "reason": "already exists"
+    },
+    {
+      "id": "gaur-gopal-das",
+      "reason": "already exists"
+    },
+    {
+      "id": "mark-epstein",
+      "reason": "already exists"
+    },
+    {
+      "id": "steve-taylor",
+      "reason": "already exists"
+    },
+    {
+      "id": "alice-walker",
+      "reason": "already exists"
+    },
+    {
+      "id": "thomas-moore",
+      "reason": "already exists"
+    },
+    {
+      "id": "rob-bell",
+      "reason": "already exists"
+    },
+    {
+      "id": "stephen-cope",
+      "reason": "already exists"
+    },
+    {
+      "id": "phileena-nikole",
+      "reason": "already exists"
+    },
+    {
+      "id": "rupi-kaur",
+      "reason": "already exists"
+    },
+    {
+      "id": "kahlil-gibran",
+      "reason": "already exists"
+    },
+    {
+      "id": "alan-watts",
+      "reason": "already exists"
+    },
+    {
+      "id": "brian-mclaren",
+      "reason": "already exists"
+    },
+    {
+      "id": "barbara-holmes",
+      "reason": "already exists"
+    },
+    {
+      "id": "matthew-fox",
+      "reason": "already exists"
+    },
+    {
+      "id": "parker-palmer",
+      "reason": "already exists"
+    },
+    {
+      "id": "thelma-hall",
+      "reason": "already exists"
+    },
+    {
+      "id": "evelyn-underhill",
+      "reason": "already exists"
+    },
+    {
+      "id": "howard-thurman",
+      "reason": "already exists"
+    }
+  ],
+  "errors": []
+}

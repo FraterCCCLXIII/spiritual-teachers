@@ -1,0 +1,5479 @@
+{
+  "wikipedia": {
+    "created": [
+      {
+        "id": "10th-dalai-lama",
+        "name": "10th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "10th-jebtsundamba-khutuktu",
+        "name": "10th Jebtsundamba Khutuktu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "10th-karmapa-choying-dorje",
+        "name": "10th Karmapa, Ch\u00f6ying Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "11th-dalai-lama",
+        "name": "11th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "11th-karmapa-yeshe-dorje",
+        "name": "11th Karmapa, Yeshe Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "12th-dalai-lama",
+        "name": "12th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "12th-karmapa-changchub-dorje",
+        "name": "12th Karmapa, Changchub Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "13th-dalai-lama",
+        "name": "13th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "13th-karmapa-dudul-dorje",
+        "name": "13th Karmapa, Dudul Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "14th-karmapa-theckchok-dorje",
+        "name": "14th Karmapa, Theckchok Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "15th-karmapa-khakyab-dorje",
+        "name": "15th Karmapa, Khakyab Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "16th-karmapa-rangjung-rigpe-dorje",
+        "name": "16th Karmapa, Rangjung Rigpe Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "19th-kushok-bakula-rinpoche",
+        "name": "19th Kushok Bakula Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "1st-dalai-lama",
+        "name": "1st Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "1st-karmapa-dusum-khyenpa",
+        "name": "1st Karmapa, D\u00fcsum Khyenpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "20th-kushok-bakula-rinpoche",
+        "name": "20th Kushok Bakula Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "2nd-dalai-lama",
+        "name": "2nd Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "2nd-dzogchen-rinpoche",
+        "name": "2nd Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "2nd-karmapa-karma-pakshi",
+        "name": "2nd Karmapa, Karma Pakshi",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "3rd-dalai-lama",
+        "name": "3rd Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "3rd-karmapa-rangjung-dorje",
+        "name": "3rd Karmapa, Rangjung Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "3rd-taktra-rinpoche",
+        "name": "3rd Taktra Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "4th-dalai-lama",
+        "name": "4th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "4th-karmapa-rolpe-dorje",
+        "name": "4th Karmapa, Rolpe Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "5th-dalai-lama",
+        "name": "5th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "5th-karmapa-deshin-shekpa",
+        "name": "5th Karmapa, Deshin Shekpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "6th-dalai-lama",
+        "name": "6th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "6th-karmapa-thongwa-donden",
+        "name": "6th Karmapa, Thongwa D\u00f6nden",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "70-000-character-petition",
+        "name": "70,000 Character Petition",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "7th-dalai-lama",
+        "name": "7th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "7th-karmapa-chodrak-gyatso",
+        "name": "7th Karmapa, Ch\u00f6drak Gyatso",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "8th-arjia-rinpoche",
+        "name": "8th Arjia Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "8th-dalai-lama",
+        "name": "8th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "8th-karmapa-mikyo-dorje",
+        "name": "8th Karmapa, Miky\u00f6 Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "9th-dalai-lama",
+        "name": "9th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "9th-jebtsundamba-khutughtu",
+        "name": "9th Jebtsundamba Khutughtu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "9th-karmapa-wangchuk-dorje",
+        "name": "9th Karmapa, Wangchuk Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "a-c-bhaktivedanta-swami-prabhupada",
+        "name": "A. C. Bhaktivedanta Swami Prabhupada",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "a-g-mohan",
+        "name": "A. G. Mohan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "a-h-almaas",
+        "name": "A. H. Almaas",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "a-n-d-haksar",
+        "name": "A. N. D. Haksar",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "a-r-natarajan",
+        "name": "A. R. Natarajan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "abdul-hakkim-azhari",
+        "name": "Abdul Hakkim Azhari",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "abhayakaragupta",
+        "name": "Abhayakaragupta",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "acharavadee-wongsakon",
+        "name": "Acharavadee Wongsakon",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "adelheid-langmann",
+        "name": "Adelheid Langmann",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "adi-shankara",
+        "name": "Adi Shankara",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "advaita-bodha-deepika",
+        "name": "Advaita Bodha Deepika",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "advaitanand-ji",
+        "name": "Advaitanand Ji",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ajahn-sucitto",
+        "name": "Ajahn Sucitto",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "ajahn-thate",
+        "name": "Ajahn Thate",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "ajaib-singh",
+        "name": "Ajaib Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ajaib-singh-brar",
+        "name": "Ajaib Singh Brar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ajativada",
+        "name": "Aj\u0101tiv\u0101da",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "akhileshwaranand-giri",
+        "name": "Akhileshwaranand Giri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "akong-rinpoche",
+        "name": "Akong Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "alak-jigme-thinley-lhundup-rinpoche",
+        "name": "Alak Jigme Thinley Lhundup Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "alex-anatole",
+        "name": "Alex Anatole",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "alexander-berzin",
+        "name": "Alexander Berzin (scholar)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "alfred-bloom",
+        "name": "Alfred Bloom (Buddhist)",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "alfred-sorensen",
+        "name": "Alfred Sorensen",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "allan-lokos",
+        "name": "Allan Lokos",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "amit-ray",
+        "name": "Amit Ray",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "amrit-desai",
+        "name": "Amrit Desai",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "amrita-rawat",
+        "name": "Amrita Rawat",
+        "folder": "new-age"
+      },
+      {
+        "id": "an-open-heart",
+        "name": "An Open Heart (book)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "anand-swarup",
+        "name": "Anand Swarup",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "anandashram-swami",
+        "name": "Anandashram Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "anasuya-devi",
+        "name": "Anasuya Dev\u012b",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ancient-wisdom-modern-world",
+        "name": "Ancient Wisdom, Modern World",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "aniruddhacharya",
+        "name": "Aniruddhacharya",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "anirvan",
+        "name": "Anirvan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "anuj-sharma",
+        "name": "Anuj Sharma (singer)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "anukulchandra-chakravarty",
+        "name": "Anukulchandra Chakravarty",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "aqil-das",
+        "name": "Aqil Das",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "archika-sudhanshu",
+        "name": "Archika Sudhanshu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "aria-das",
+        "name": "Aria Das",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "arkad-chubanov",
+        "name": "Arkad Chubanov",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "army-institute-of-management-and-technology-greater-noida",
+        "name": "Army Institute of Management and Technology, Greater Noida",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "arthur-osborne",
+        "name": "Arthur Osborne (writer)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "arunachala",
+        "name": "Arunachala",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "arunachalesvara-temple",
+        "name": "Arunachalesvara Temple",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ashok-mittal",
+        "name": "Ashok Mittal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ashtavakra-gita",
+        "name": "Ashtavakra Gita",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ashwani-kumar-sharma",
+        "name": "Ashwani Kumar Sharma (Punjab politician)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rml-hospital",
+        "name": "Atal Bihari Vajpayee Institute of Medical Sciences and Dr. RML Hospital",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "atisa",
+        "name": "Ati\u015ba",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ayang-rinpoche",
+        "name": "Ayang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ayee-jananyacharya",
+        "name": "Ayee Jananyacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ayu-khandro",
+        "name": "Ayu Khandro",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ayya-sudhamma-bhikkhuni",
+        "name": "Ayya Sudhamma Bhikkhuni",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "b-k-s-iyengar",
+        "name": "B. K. S. Iyengar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bk-shivani",
+        "name": "BK Shivani",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "baba-balia",
+        "name": "Baba Balia",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "baba-faqir-chand",
+        "name": "Baba Faqir Chand",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "baba-guru-nanak-university",
+        "name": "Baba Guru Nanak University",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "baba-hari-dass",
+        "name": "Baba Hari Dass",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "baldev-singh-dhillon",
+        "name": "Baldev Singh Dhillon",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "baljit-singh",
+        "name": "Baljit Singh (Sant Mat)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "balumama",
+        "name": "Balumama",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bangaru-adigalar",
+        "name": "Bangaru Adigalar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "barry-kerzin",
+        "name": "Barry Kerzin",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "barry-long",
+        "name": "Barry Long",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "bebe-nanaki-university-college-mithra",
+        "name": "Bebe Nanaki University College Mithra",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "beryl-bender-birch",
+        "name": "Beryl Bender Birch",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "beyond-our-differences",
+        "name": "Beyond Our Differences",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "beyond-religion-ethics-for-a-whole-world",
+        "name": "Beyond Religion: Ethics for a Whole World",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "bhadreshdas-swami",
+        "name": "Bhadreshdas Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhagat-pipa",
+        "name": "Bhagat Pipa",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhagwan-mahaveer-college-of-engineering-and-management",
+        "name": "Bhagwan Mahaveer College of Engineering and Management",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhai-bala",
+        "name": "Bhai Bala",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhai-mardana",
+        "name": "Bhai Mardana",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhai-parmanand-institute-of-business-studies",
+        "name": "Bhai Parmanand Institute of Business Studies",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhairav",
+        "name": "Bhairav (tantrik)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhairavi-brahmani",
+        "name": "Bhairavi Brahmani",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhaiyyu-maharaj",
+        "name": "Bhaiyyu Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhakti-hridaya-bon",
+        "name": "Bhakti Hridaya Bon",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhaktisiddhanta-sarasvati",
+        "name": "Bhaktisiddhanta Sarasvati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhaktivinoda-thakur",
+        "name": "Bhaktivinoda Thakur",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bharat-agnihotri",
+        "name": "Bharat Agnihotri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhava-brihaspati",
+        "name": "Bhava Brihaspati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhura-singh-ghuman",
+        "name": "Bhura Singh Ghuman",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bhaviveka",
+        "name": "Bh\u0101viveka",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "bibliography-of-prem-rawat-and-related-organizations",
+        "name": "Bibliography of Prem Rawat and related organizations",
+        "folder": "new-age"
+      },
+      {
+        "id": "bidia-dandaron",
+        "name": "Bidia Dandaron",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "bikram-choudhury",
+        "name": "Bikram Choudhury",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "black-crown",
+        "name": "Black Crown",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "bogd-khan",
+        "name": "Bogd Khan",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "bokar-tulku-rinpoche",
+        "name": "Bokar Tulku Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "brahmajna-ma",
+        "name": "Brahmajna Ma",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "bushra-bibi",
+        "name": "Bushra Bibi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "buton-rinchen-drub",
+        "name": "Buton Rinchen Drub",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "comm-it-career-academy",
+        "name": "COMM-IT Career Academy",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "caitriona-reed",
+        "name": "Caitriona Reed",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "chaar-sahibzaade",
+        "name": "Chaar Sahibzaade",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "chaar-sahibzaade-rise-of-banda-singh-bahadur",
+        "name": "Chaar Sahibzaade: Rise of Banda Singh Bahadur",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "chadrel-rinpoche",
+        "name": "Chadrel Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chagdud-tulku-rinpoche",
+        "name": "Chagdud Tulku Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chaitanya-mahaprabhu",
+        "name": "Chaitanya Mahaprabhu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "chakradhar-swami",
+        "name": "Chakradhar Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "chandra-khonnokyoong",
+        "name": "Chandra Khonnokyoong",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "chandragomin",
+        "name": "Chandragomin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chandraswami",
+        "name": "Chandraswami",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "changkya-rolpe-dorje",
+        "name": "Changkya R\u00f6lp\u00e9 Dorj\u00e9",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "changling-rinpoche-xv",
+        "name": "Changling Rinpoche XV",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "charan-singh",
+        "name": "Charan Singh (spiritual leader)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "chatral-sangye-dorje",
+        "name": "Chatral Sangye Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chattampi-swamikal",
+        "name": "Chattampi Swamikal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "chetsang-rinpoche",
+        "name": "Chetsang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chidananda-saraswati",
+        "name": "Chidananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "chime-rinpoche",
+        "name": "Chime Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chime-tulku",
+        "name": "Chime Tulku",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chime-rigdzin",
+        "name": "Chim\u00e9 Rigdzin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chinmayananda-saraswati",
+        "name": "Chinmayananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "choekyi-gyaltsen-10th-panchen-lama",
+        "name": "Choekyi Gyaltsen, 10th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "choseng-trungpa",
+        "name": "Choseng Trungpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "choynzon-dorzho-iroltuyev",
+        "name": "Choynzon-Dorzho Iroltuyev",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "christian-de-la-huerta",
+        "name": "Christian de la Huerta",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "chungtsang-rinpoche",
+        "name": "Chungtsang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "choje-lama-gelongma-palmo",
+        "name": "Ch\u00f6je Lama Gelongma Palmo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chokyi-gyeltshen",
+        "name": "Ch\u00f6kyi Gyeltshen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "chokyi-nyima-rinpoche",
+        "name": "Ch\u00f6kyi Nyima Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "clark-strand",
+        "name": "Clark Strand",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "claude-anshin-thomas",
+        "name": "Claude AnShin Thomas",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "claude-nowell",
+        "name": "Claude Nowell",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "clyde-t-francisco",
+        "name": "Clyde T. Francisco",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "common-ground-project",
+        "name": "Common Ground Project",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "crazy-shagdar",
+        "name": "Crazy Shagdar",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "d-k-bandyopadhyay",
+        "name": "D. K. Bandyopadhyay",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "d-p-singh",
+        "name": "D. P. Singh (writer)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "da-lam-tserenchimed",
+        "name": "Da Lam Tserenchimed",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dabral-baba",
+        "name": "Dabral Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dada-bhagwan",
+        "name": "Dada Bhagwan",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dada-vaswani",
+        "name": "Dada Vaswani",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dadi-gulzar",
+        "name": "Dadi Gulzar",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dadi-janki",
+        "name": "Dadi Janki",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dadi-prakashmani",
+        "name": "Dadi Prakashmani",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dadi-ratan-mohini",
+        "name": "Dadi Ratan Mohini",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dadu-dayal",
+        "name": "Dadu Dayal",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dagpo-rinpoche",
+        "name": "Dagpo Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dagpo-tashi-namgyal",
+        "name": "Dagpo Tashi Namgyal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dakshinamurti-stotra",
+        "name": "Dakshinamurti Stotra",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dalai-lama",
+        "name": "Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dalai-lama-center-for-peace-and-education",
+        "name": "Dalai Lama Center for Peace and Education",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dalai-lamas-escape-from-china",
+        "name": "Dalai Lama's escape from China",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "damba-ayusheev",
+        "name": "Damba Ayusheev",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dambyn-chagdarjav",
+        "name": "Dambyn Chagdarjav",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dandamis",
+        "name": "Dandamis",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "daniel-ingram",
+        "name": "Daniel Ingram (author)",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "darshan-singh",
+        "name": "Darshan Singh (spiritual master)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dashi-dorzho-itigilov",
+        "name": "Dashi-Dorzho Itigilov",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "datun-sahib",
+        "name": "Datun Sahib",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "david-godman",
+        "name": "David Godman",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "david-youngren",
+        "name": "David Youngren",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dawa-gyaltsen",
+        "name": "Dawa Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dayananda-saraswati",
+        "name": "Dayananda Saraswati (Arsha Vidya)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "deepak-dhawan",
+        "name": "Deepak Dhawan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "deepakbhai-desai",
+        "name": "Deepakbhai Desai",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "delhi-institute-of-heritage-research-management",
+        "name": "Delhi Institute of Heritage Research & Management",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "delhi-institute-of-technology-management",
+        "name": "Delhi Institute of Technology & Management",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "delhi-school-of-professional-studies-and-research",
+        "name": "Delhi School of Professional Studies and Research",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "denma-locho-rinpoche",
+        "name": "Denma Locho Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dennis-lewis",
+        "name": "Dennis Lewis",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "dennis-merzel",
+        "name": "Dennis Merzel",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "dev-ashish",
+        "name": "Dev Ashish",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "devi-chitralekha",
+        "name": "Devi Chitralekha",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "devi-krishnapriya",
+        "name": "Devi Krishnapriya",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "devi-sahab",
+        "name": "Devi Sahab",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "devraha-baba",
+        "name": "Devraha Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dezhung-rinpoche",
+        "name": "Dezhung Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dhardo-rimpoche",
+        "name": "Dhardo Rimpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dharma-mittra",
+        "name": "Dharma Mittra",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "dharmapala-raksita",
+        "name": "Dharmapala Raksita",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dhyanyogi-madhusudandas",
+        "name": "Dhyanyogi Madhusudandas",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "diki-tsering",
+        "name": "Diki Tsering",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "diluwa-khutugtu-jamsrangjab",
+        "name": "Diluwa Khutugtu Jamsrangjab",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "divine-light-mission",
+        "name": "Divine Light Mission",
+        "folder": "new-age"
+      },
+      {
+        "id": "doboom-tulku",
+        "name": "Doboom Tulku",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dodrupchen-jigme-trinle-ozer",
+        "name": "Dodrupchen Jigme Trinle Ozer",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dogsomyn-bodoo",
+        "name": "Dogsomyn Bodoo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dolpopa-sherab-gyaltsen",
+        "name": "Dolpopa Sherab Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "domo-geshe-rinpoche",
+        "name": "Domo Geshe Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dongre-maharaj",
+        "name": "Dongre Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "doron-libshtein",
+        "name": "Doron Libshtein",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "drakpa-changchub",
+        "name": "Drakpa Changchub",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "drakpa-jungne",
+        "name": "Drakpa Jungne",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "drikungpa",
+        "name": "Drikungpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "drogon-chogyal-phagpa",
+        "name": "Drog\u00f6n Ch\u00f6gyal Phagpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dromton",
+        "name": "Dromt\u00f6n",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dudjom-jigdral-yeshe-dorje",
+        "name": "Dudjom Jigdral Yeshe Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dudjom-lingpa",
+        "name": "Dudjom Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dulduityn-danzanravjaa",
+        "name": "Dulduityn Danzanravjaa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "duldzin-dragpa-gyaltsen",
+        "name": "Duldzin Dragpa Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dzigar-kongtrul-rinpoche",
+        "name": "Dzigar Kongtrul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dzogchen-ponlop-rinpoche",
+        "name": "Dzogchen Ponlop Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dzogchen-ranyak-patrul-rinpoche",
+        "name": "Dzogchen Ranyak Patrul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dzogchen-rinpoche",
+        "name": "Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "dzongsar-khyentse-chokyi-lodro",
+        "name": "Dzongsar Khyentse Ch\u00f6kyi Lodr\u00f6",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ekkirala-krishnamacharya",
+        "name": "Ekkirala Krishnamacharya",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "eknath-easwaran",
+        "name": "Eknath Easwaran",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "elan-vital",
+        "name": "Elan Vital (organization)",
+        "folder": "new-age"
+      },
+      {
+        "id": "elio-guarisco",
+        "name": "Elio Guarisco",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "elisabeth-kubler-ross",
+        "name": "Elisabeth K\u00fcbler-Ross",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "emma-curtis-hopkins",
+        "name": "Emma Curtis Hopkins",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "emma-watson",
+        "name": "Emma Watson",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ensapa-lobsang-dondrup-3rd-panchen-lama",
+        "name": "Ensapa Lobsang D\u00f6ndrup, 3rd Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "erdne-ombadykow",
+        "name": "Erdne Ombadykow",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ernest-holmes",
+        "name": "Ernest Holmes",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ernest-wood",
+        "name": "Ernest Wood",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ethan-nichtern",
+        "name": "Ethan Nichtern",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "fairfield-institute-of-management-and-technology",
+        "name": "Fairfield Institute of Management and Technology",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "fariha-al-jerrahi",
+        "name": "Fariha al Jerrahi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "fenwicke-holmes",
+        "name": "Fenwicke Holmes",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "fossil-fuel-non-proliferation-treaty-initiative",
+        "name": "Fossil Fuel Non-Proliferation Treaty Initiative",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "foundation-for-universal-responsibility-of-his-holiness-the-dalai-lama",
+        "name": "Foundation for Universal Responsibility of His Holiness the Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "frank-jude-boccio",
+        "name": "Frank Jude Boccio",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "frank-ostaseski",
+        "name": "Frank Ostaseski",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "frederick-lenz",
+        "name": "Frederick Lenz",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "freedom-in-exile",
+        "name": "Freedom in Exile",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gagan-mein-thaal",
+        "name": "Gagan mein thaal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gambhirnath",
+        "name": "Gambhirnath",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ganapati-muni",
+        "name": "Ganapati Muni",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ganden-phodrang",
+        "name": "Ganden Phodrang",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ganden-tripa",
+        "name": "Ganden Tripa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ganesh-baba",
+        "name": "Ganesh Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gangadhara-vajapeyi",
+        "name": "Gangadhara Vajapeyi",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gangchen-tulku-rinpoche",
+        "name": "Gangchen Tulku Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gangshar-wangpo",
+        "name": "Gangshar Wangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "garab-dorje",
+        "name": "Garab Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "garchen-rinpoche",
+        "name": "Garchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gary-gach",
+        "name": "Gary Gach",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "gaurav-gogoi",
+        "name": "Gaurav Gogoi",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gautam-sharma-vyathit",
+        "name": "Gautam Sharma \"Vyathit\"",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gedhun-choekyi-nyima",
+        "name": "Gedhun Choekyi Nyima",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geeta-iyengar",
+        "name": "Geeta Iyengar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gelek-rimpoche",
+        "name": "Gelek Rimpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gendun-rinchen",
+        "name": "Gend\u00fcn Rinchen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geoffrey-claussen",
+        "name": "Geoffrey Claussen",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "george-harrison",
+        "name": "George Harrison",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "geshe",
+        "name": "Geshe",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-acharya-thubten-loden",
+        "name": "Geshe Acharya Thubten Loden",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-gyeltsen",
+        "name": "Geshe Gyeltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-lama-konchog",
+        "name": "Geshe Lama Konchog",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-lhakdor",
+        "name": "Geshe Lhakdor",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-lhundrup-rigsel",
+        "name": "Geshe Lhundrup Rigsel",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-rabten",
+        "name": "Geshe Rabten",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "geshe-sonam-thargye",
+        "name": "Geshe Sonam Thargye",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "getse-mahapandita",
+        "name": "Getse Mahapandita",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ghanakanta-bora",
+        "name": "Ghanakanta Bora",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ghostnet",
+        "name": "GhostNet",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gobind-pura",
+        "name": "Gobind Pura",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gobind-sagar",
+        "name": "Gobind Sagar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gomchen-pema-chewang-tamang",
+        "name": "Gomchen Pema Chewang Tamang",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gongma-drakpa-gyaltsen",
+        "name": "Gongma Drakpa Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gopi-krishna",
+        "name": "Gopi Krishna (yogi)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gora-kumbhar",
+        "name": "Gora Kumbhar",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "gorakhnath",
+        "name": "Gorakhnath",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gorampa",
+        "name": "Gorampa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "goshir-gyaltsab",
+        "name": "Goshir Gyaltsab",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "govindapada",
+        "name": "Govindapada",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gregorian-bivolaru",
+        "name": "Gregorian Bivolaru",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "guneet-monga",
+        "name": "Guneet Monga",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurcharan-das-mehta",
+        "name": "Gurcharan Das Mehta",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "gurdip-singh-randhawa",
+        "name": "Gurdip Singh Randhawa",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurdwara-chowa-sahib",
+        "name": "Gurdwara Chowa Sahib",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurdwara-darbar-sahib-kartarpur",
+        "name": "Gurdwara Darbar Sahib Kartarpur",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurdwara-gobind-ghat",
+        "name": "Gurdwara Gobind Ghat",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurdwara-janam-asthan",
+        "name": "Gurdwara Janam Asthan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurdwara-nanak-piao",
+        "name": "Gurdwara Nanak Piao",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurdwara-panja-sahib",
+        "name": "Gurdwara Panja Sahib",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurinder-singh",
+        "name": "Gurinder Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "gurtej-sandhu",
+        "name": "Gurtej Sandhu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "guru-amar-das",
+        "name": "Guru Amar Das",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-angad",
+        "name": "Guru Angad",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-arjan",
+        "name": "Guru Arjan",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh",
+        "name": "Guru Gobind Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-bhawan",
+        "name": "Guru Gobind Singh Bhawan",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-childrens-foundation",
+        "name": "Guru Gobind Singh Children's Foundation",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-hospital-patna-city",
+        "name": "Guru Gobind Singh Hospital, Patna City",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-indraprastha-university",
+        "name": "Guru Gobind Singh Indraprastha University",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-khalsa-college",
+        "name": "Guru Gobind Singh Khalsa College",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-marg",
+        "name": "Guru Gobind Singh Marg",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-medical-college",
+        "name": "Guru Gobind Singh Medical College",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-polytechnic-nasik",
+        "name": "Guru Gobind Singh Polytechnic, Nasik",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-refinery",
+        "name": "Guru Gobind Singh Refinery",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-stadium",
+        "name": "Guru Gobind Singh Stadium",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-stadium-nanded",
+        "name": "Guru Gobind Singh Stadium, Nanded",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-gobind-singh-super-thermal-power-plant",
+        "name": "Guru Gobind Singh Super Thermal Power Plant",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-granth-sahib",
+        "name": "Guru Granth Sahib",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-har-krishan",
+        "name": "Guru Har Krishan",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-har-rai",
+        "name": "Guru Har Rai",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-hargobind",
+        "name": "Guru Hargobind",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak",
+        "name": "Guru Nanak",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-college-ground",
+        "name": "Guru Nanak College Ground",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-dev-engineering-college-bidar",
+        "name": "Guru Nanak Dev Engineering College, Bidar",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-dev-engineering-college-ludhiana",
+        "name": "Guru Nanak Dev Engineering College, Ludhiana",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-dev-thermal-plant",
+        "name": "Guru Nanak Dev Thermal Plant",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-dev-university",
+        "name": "Guru Nanak Dev University",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-gurpurab",
+        "name": "Guru Nanak Gurpurab",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-home-for-handicapped-children",
+        "name": "Guru Nanak Home for Handicapped Children",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-khalsa-college-of-arts-science-commerce",
+        "name": "Guru Nanak Khalsa College of Arts, Science & Commerce",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-nishkam-sevak-jatha",
+        "name": "Guru Nanak Nishkam Sevak Jatha",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-nanak-sikh-academy",
+        "name": "Guru Nanak Sikh Academy",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-ram-das",
+        "name": "Guru Ram Das",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guru-tegh-bahadur",
+        "name": "Guru Tegh Bahadur",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "guruchand-thakur",
+        "name": "Guruchand Thakur",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gurumayi-chidvilasananda",
+        "name": "Gurumayi Chidvilasananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "gyaincain-norbu",
+        "name": "Gyaincain Norbu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gyalo-thondup",
+        "name": "Gyalo Thondup",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gyaltsab-je",
+        "name": "Gyaltsab Je",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "gyomay-kubose",
+        "name": "Gyomay Kubose",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "haidakhan-babaji",
+        "name": "Haidakhan Babaji",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "hans-maharaj",
+        "name": "Hans Maharaj",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "hardev-singh",
+        "name": "Hardev Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "harichand-thakur",
+        "name": "Harichand Thakur",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "hariharananda-giri",
+        "name": "Hariharananda Giri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "harish-puri",
+        "name": "Harish Puri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "harivyas-devacharya",
+        "name": "Harivyas Devacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "harmeet-singh",
+        "name": "Harmeet Singh (militant)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "hasan-abdal",
+        "name": "Hasan Abdal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "herambasuta",
+        "name": "Herambasuta",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "herbert-sutcliffe",
+        "name": "Herbert Sutcliffe (alternative health advocate)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "herbert-v-gunther",
+        "name": "Herbert V. G\u00fcnther",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "hilda-charlton",
+        "name": "Hilda Charlton",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "himalayan-siddhaa-akshar",
+        "name": "Himalayan Siddhaa Akshar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "hita-harivansh",
+        "name": "Hita Harivansh",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "how-to-see-yourself-as-you-really-are",
+        "name": "How to See Yourself as You Really Are",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "i-am-that-i-am",
+        "name": "I Am that I Am",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ixth-minling-khenchen-rinpoche",
+        "name": "IXth Minling Khenchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ideal-institute-of-management-and-technology",
+        "name": "Ideal Institute of Management and Technology",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ignaz-trebitsch-lincoln",
+        "name": "Ignaz Trebitsch-Lincoln",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "igor-kufayev",
+        "name": "Igor Kufayev",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ilan-amit",
+        "name": "Ilan Amit",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "indira-gandhi-delhi-technical-university-for-women",
+        "name": "Indira Gandhi Delhi Technical University for Women",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "inner-world",
+        "name": "Inner World",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "institute-of-information-technology-and-management",
+        "name": "Institute of Information Technology and Management",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "institute-of-vocational-studies",
+        "name": "Institute of Vocational Studies",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "iqbal-singh",
+        "name": "Iqbal Singh (spiritual leader)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ira-f-stone",
+        "name": "Ira F. Stone",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "irfaan-ali",
+        "name": "Irfaan Ali",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "j-c-f-grumbine",
+        "name": "J. C. F. Grumbine",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "j-s-grewal",
+        "name": "J. S. Grewal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ja-lama",
+        "name": "Ja Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jagat-guru-nanak-dev-punjab-state-open-university",
+        "name": "Jagat Guru Nanak Dev Punjab State Open University",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "jagat-singh",
+        "name": "Jagat Singh (Sant)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "jaimal-singh",
+        "name": "Jaimal Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "jalkhanz-khutagt-sodnomyn-damdinbazar",
+        "name": "Jalkhanz Khutagt Sodnomyn Damdinbazar",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamgon-kongtrul",
+        "name": "Jamgon Kongtrul",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamgon-ju-mipham-gyatso",
+        "name": "Jamg\u00f6n Ju Mipham Gyatso",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jampel-lodoy",
+        "name": "Jampel Lodoy",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamphel-yeshe-gyaltsen",
+        "name": "Jamphel Yeshe Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamyang-donyo-gyaltsen",
+        "name": "Jamyang Donyo Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamyang-khyentse-wangpo",
+        "name": "Jamyang Khyentse Wangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamyang-rinchen-gyaltsen",
+        "name": "Jamyang Rinchen Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jamyang-shakya-gyaltsen",
+        "name": "Jamyang Shakya Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "janamsakhis",
+        "name": "Janamsakhis",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "jangsem-sherap-zangpo",
+        "name": "Jangsem Sherap Zangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "japji-sahib",
+        "name": "Japji Sahib",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "jasbir-singh-gill",
+        "name": "Jasbir Singh Gill",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "jasdeep-singh-gill",
+        "name": "Jasdeep Singh Gill (patron)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "jayshree-talwalkar",
+        "name": "Jayshree Talwalkar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "je-khenpo",
+        "name": "Je Khenpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "je-tsongkhapa",
+        "name": "Je Tsongkhapa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jebtsundamba-khutuktu",
+        "name": "Jebtsundamba Khutuktu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jetsun-dragpa-gyaltsen",
+        "name": "Jetsun Dragpa Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jetsun-lobsang-tenzin",
+        "name": "Jetsun Lobsang Tenzin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jetsun-pema",
+        "name": "Jetsun Pema (born 1940)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jetsunma-ahkon-lhamo",
+        "name": "Jetsunma Ahkon Lhamo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jigdal-dagchen-sakya",
+        "name": "Jigdal Dagchen Sakya",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jigdrel-changchub-dorje-6th-dzogchen-rinpoche",
+        "name": "Jigdrel Changchub Dorje, 6th Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jigme-chhoeda",
+        "name": "Jigme Chhoeda",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jigme-lingpa",
+        "name": "Jigme Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jigme-phuntsok",
+        "name": "Jigme Phuntsok",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jigten-sumgon",
+        "name": "Jigten Sumg\u00f6n",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jikme-losel-wangpo-7th-dzogchen-rinpoche",
+        "name": "Jikme Losel Wangpo, 7th Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jinpa-sonam",
+        "name": "Jinpa Sonam",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "jnanasutra",
+        "name": "Jnanasutra",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "joan-halifax",
+        "name": "Joan Halifax",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "joel-s-goldsmith",
+        "name": "Joel S. Goldsmith",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "john-crook",
+        "name": "John Crook (ethologist)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "john-friend",
+        "name": "John Friend (yogi)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "john-starr-cooke",
+        "name": "John Starr Cooke",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "john-welwood",
+        "name": "John Welwood",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "jongkol-kittikachorn",
+        "name": "Jongkol Kittikachorn",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "joseph-murphy",
+        "name": "Joseph Murphy (writer)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "joshua-newton",
+        "name": "Joshua Newton (writer)",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "judith-simmer-brown",
+        "name": "Judith Simmer-Brown",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "k-k-aggarwal",
+        "name": "K. K. Aggarwal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "k-pattabhi-jois",
+        "name": "K. Pattabhi Jois",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kabir",
+        "name": "Kabir",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "kailasa-candra-dasa",
+        "name": "Kailasa Candra Dasa",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "kalangi-nathar",
+        "name": "Kalangi Nathar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kalanos",
+        "name": "Kalanos",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "kalu-rinpoche",
+        "name": "Kalu Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kamby-lama-of-tuva",
+        "name": "Kamby Lama of Tuva",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kamta-prasad-sinha",
+        "name": "Kamta Prasad Sinha",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "kanchipurna",
+        "name": "Kanchipurna",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kanthapuram-a-p-aboobacker-musliyar",
+        "name": "Kanthapuram A. P. Aboobacker Musliyar",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "karma-chagme",
+        "name": "Karma Chagme",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "karma-lingpa",
+        "name": "Karma Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "karma-rinpoche",
+        "name": "Karma Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "karma-thinley-rinpoche",
+        "name": "Karma Thinley Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "karmapa",
+        "name": "Karmapa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "karmapa-ogyen-trinley-dorje",
+        "name": "Karmapa Ogyen Trinley Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "karunakara-guru",
+        "name": "Karunakara Guru",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "katok-tsewang-norbu",
+        "name": "Katok Tsewang Norbu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kavisekhara-dr-umar-alisha",
+        "name": "Kavisekhara Dr Umar Alisha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kelsang-gyatso",
+        "name": "Kelsang Gyatso",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kelsang-wangmo",
+        "name": "Kelsang Wangmo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ken-mcleod",
+        "name": "Ken McLeod",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kenneth-k-tanaka",
+        "name": "Kenneth K. Tanaka",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "kenryu-takashi-tsuji",
+        "name": "Kenryu Takashi Tsuji",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "keshav-kashmiri",
+        "name": "Keshav Kashmiri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "keshavananda-brahmachari",
+        "name": "Keshavananda Brahmachari",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "keshub-chandra-sen",
+        "name": "Keshub Chandra Sen",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "khambo-lama",
+        "name": "Khambo Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khamtrul-rinpoche",
+        "name": "Khamtrul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khandro-rinpoche",
+        "name": "Khandro Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khatsun-namkha-lekpa-gyaltsen",
+        "name": "Khatsun Namkha Lekpa Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khedrup-gelek-pelzang-1st-panchen-lama",
+        "name": "Khedrup Gelek Pelzang, 1st Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khenchen-palden-sherab-rinpoche",
+        "name": "Khenchen Palden Sherab Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khenpo-karthar-rinpoche",
+        "name": "Khenpo Karthar Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khenpo-kyosang-rinpoche",
+        "name": "Khenpo Kyosang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khenpo-ngawang-pelzang",
+        "name": "Khenpo Ngawang Pelzang",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khenpo-shenga",
+        "name": "Khenpo Shenga",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khenpo-tsultrim-gyamtso-rinpoche",
+        "name": "Khenpo Tsultrim Gyamtso Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khensur-lungri-namgyel",
+        "name": "Khensur Lungri Namgyel",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khentrul-jamphel-lodro-rinpoche",
+        "name": "Khentrul Jamphel Lodr\u00f6 Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khentrul-lodro-thaye-rinpoche",
+        "name": "Khentrul Lodro Thaye Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khunu-lama-tenzin-gyaltsen",
+        "name": "Khunu Lama Tenzin Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khunu-rinpoche",
+        "name": "Khunu Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khyentse-norbu",
+        "name": "Khyentse Norbu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khyongla-rato",
+        "name": "Khyongla Rato",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khon-konchok-gyalpo",
+        "name": "Kh\u00f6n K\u00f6nchok Gyalpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "khon-clan-of-sakya",
+        "name": "Kh\u00f6n clan of Sakya",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kidar-sharma",
+        "name": "Kidar Sharma",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kilhadev",
+        "name": "Kilhadev",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kirpal-singh",
+        "name": "Kirpal Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "kirupanandha-variyar",
+        "name": "Kirupanandha Variyar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "koshalendraprasad-pande",
+        "name": "Koshalendraprasad Pande",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kripalvananda",
+        "name": "Kripalvananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "krishnadas-payahari",
+        "name": "Krishnadas Payahari",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "krishnananda-agamavagisha",
+        "name": "Krishnananda Agamavagisha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "krishnananda-saraswati",
+        "name": "Krishnananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kriyananda",
+        "name": "Kriyananda",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "kuldip-kular",
+        "name": "Kuldip Kular",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "kunga-lekpa",
+        "name": "Kunga Lekpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kunga-rinpoche",
+        "name": "Kunga Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kunkhyen-pema-karpo",
+        "name": "Kunkhyen Pema Karpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kurt-kankan-spellmeyer",
+        "name": "Kurt Kankan Spellmeyer",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "kushok-bakula-rinpoche",
+        "name": "Kushok Bakula Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kwetsang-rinpoche",
+        "name": "Kwetsang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kyabgon-phakchok-rinpoche",
+        "name": "Kyabg\u00f6n Phakchok Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kyabje-choden-rinpoche",
+        "name": "Kyabje Choden Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "kyabje-rinpoche",
+        "name": "Kyabje Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "l-s-cousins",
+        "name": "L. S. Cousins",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "lahiri-mahasaya",
+        "name": "Lahiri Mahasaya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lakulisha",
+        "name": "Lakulisha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lama",
+        "name": "Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lama-dampa-sonam-gyaltsen",
+        "name": "Lama Dampa Sonam Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lama-gyurme",
+        "name": "Lama Gyurme",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lama-jampa-thaye",
+        "name": "Lama Jampa Thaye",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lama-jigme-rinpoche",
+        "name": "Lama Jigme Rinpoche (Kagyu)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lati-rinpoche",
+        "name": "Lati Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lawapa",
+        "name": "Lawapa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "laxminath-gosain",
+        "name": "Laxminath Gosain (Babajee)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lee-lozowick",
+        "name": "Lee Lozowick",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "lex-hixon",
+        "name": "Lex Hixon",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "lhalu-family",
+        "name": "Lhalu family",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lhundub-sopa",
+        "name": "Lhundub Sopa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ling-rinpoche",
+        "name": "Ling Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lingayas-lalita-devi-institute-of-management-sciences",
+        "name": "Lingaya's Lalita Devi Institute of Management & Sciences",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lion-throne",
+        "name": "Lion Throne",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-chokyi-gyaltsen-4th-panchen-lama",
+        "name": "Lobsang Ch\u00f6kyi Gyaltsen, 4th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-gyatso",
+        "name": "Lobsang Gyatso (monk)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-monlam",
+        "name": "Lobsang Monlam",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-nyima-pal-sangpo",
+        "name": "Lobsang Nyima Pal Sangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-palden-yeshe-6th-panchen-lama",
+        "name": "Lobsang Palden Yeshe, 6th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-pelden-tenpe-dronme",
+        "name": "Lobsang Pelden Tenpe Dronme",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-tengye-geshe",
+        "name": "Lobsang Tengye Geshe",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-tenzin",
+        "name": "Lobsang Tenzin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lobsang-yeshe-5th-panchen-lama",
+        "name": "Lobsang Yeshe, 5th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "loden-sherab-dagyab",
+        "name": "Loden Sherab Dagyab",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lodi-gyari",
+        "name": "Lodi Gyari",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lodro-chokyi-nyima",
+        "name": "Lodr\u00f6 Ch\u00f6kyi Nyima",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lokenath-brahmachari",
+        "name": "Lokenath Brahmachari",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lopon-tsechu",
+        "name": "Lopon Tsechu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lopon-tenzin-namdak",
+        "name": "Lop\u00f6n Tenzin Namdak",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lord-of-the-universe",
+        "name": "Lord of the Universe",
+        "folder": "new-age"
+      },
+      {
+        "id": "losang-samten",
+        "name": "Losang Samten",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lotro-gyaltsen",
+        "name": "Lotro Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "lowell-thomas-jr",
+        "name": "Lowell Thomas Jr.",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "luang-por-dattajivo",
+        "name": "Luang Por Dattajivo",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "luang-por-dhammajayo",
+        "name": "Luang Por Dhammajayo",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "lubsan-sharab-tepkin",
+        "name": "Lubsan Sharab Tepkin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "luipada",
+        "name": "Luipada",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "luisah-teish",
+        "name": "Luisah Teish",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "mabja-jangchub-tsondru",
+        "name": "Mabja Jangchub Ts\u00f6ndr\u00fc",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "machig-labdron",
+        "name": "Machig Labdr\u00f6n",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "madhava-ashish",
+        "name": "Madhava Ashish",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "madhvacharya",
+        "name": "Madhvacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mahant-pratap-puri",
+        "name": "Mahant Pratap Puri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mahant-swami-maharaj",
+        "name": "Mahant Swami Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mahapurna",
+        "name": "Mahapurna",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "maharaj-sahab",
+        "name": "Maharaj Sahab",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "maharaja-surajmal-institute-of-technology",
+        "name": "Maharaja Surajmal Institute of Technology",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "maharishi-shiv-brat-lal",
+        "name": "Maharishi Shiv Brat Lal",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "maharshi-mehi-paramhans",
+        "name": "Maharshi Mehi Paramhans",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "mahavatar-babaji",
+        "name": "Mahavatar Babaji",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mahima-prakash-vartak",
+        "name": "Mahima Prakash Vartak",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "makkhali-gosala",
+        "name": "Makkhali Gosala",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "makund-behari-lal",
+        "name": "Makund Behari Lal",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "management-education-research-institute",
+        "name": "Management Education & Research Institute",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "manavala-mamunigal",
+        "name": "Manavala Mamunigal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "manavasi-ramaswami-iyer",
+        "name": "Manavasi Ramaswami Iyer",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mandi-gobindgarh",
+        "name": "Mandi Gobindgarh",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mandarava",
+        "name": "Mand\u0101rav\u0101",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "manjushrikirti",
+        "name": "Manjushrikirti",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "mannargudi-raju-sastri",
+        "name": "Mannargudi Raju Sastri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mark-griffin",
+        "name": "Mark Griffin (spiritual teacher)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "marpa-lotsawa",
+        "name": "Marpa Lotsawa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "martin-lings",
+        "name": "Martin Lings",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "martin-verhoeven",
+        "name": "Martin Verhoeven",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "marvin-harada",
+        "name": "Marvin Harada",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "mastana-balochistani",
+        "name": "Mastana Balochistani",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "master-c-v-v",
+        "name": "Master C. V. V.",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "matsyendranatha",
+        "name": "Matsyendranatha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "matthew-flickstein",
+        "name": "Matthew Flickstein",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "maurice-frydman",
+        "name": "Maurice Frydman",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "manjusrimitra",
+        "name": "Ma\u00f1ju\u015br\u012bmitra",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "men-tsee-khang",
+        "name": "Men-Tsee-Khang",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "menko-bormanzhinov",
+        "name": "Menko Bormanzhinov",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "meykandar",
+        "name": "Meykandar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "michael-l-brown",
+        "name": "Michael L. Brown",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "michael-roach",
+        "name": "Michael Roach",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "millennium-73",
+        "name": "Millennium '73",
+        "folder": "new-age"
+      },
+      {
+        "id": "mindrolling-trichen",
+        "name": "Mindrolling Trichen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "mingyur-namkhe-dorje-4th-dzogchen-rinpoche",
+        "name": "Mingyur Namkh\u00e9 Dorje, 4th Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "mipham-chokyi-lodro",
+        "name": "Mipham Chokyi Lodro",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "mirra-alfassa",
+        "name": "Mirra Alfassa",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "modern-yoga-gurus",
+        "name": "Modern yoga gurus",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mohan-joshi",
+        "name": "Mohan Joshi (spiritual leader)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "mohanananda-brahmachari",
+        "name": "Mohanananda Brahmachari",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mohiddin-badsha-ii",
+        "name": "Mohiddin Badsha II",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "morari-bapu",
+        "name": "Morari Bapu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mouni-sadhu",
+        "name": "Mouni Sadhu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mountain-path",
+        "name": "Mountain Path",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mufaddal-saifuddin",
+        "name": "Mufaddal Saifuddin",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "muktananda",
+        "name": "Muktananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mukundananda",
+        "name": "Mukundananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "muni-narayana-prasad",
+        "name": "Muni Narayana Prasad",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "my-spiritual-autobiography",
+        "name": "My Spiritual Autobiography",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "njsa-government-college",
+        "name": "NJSA Government College",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nabha-dass",
+        "name": "Nabha Dass",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nalla-thomas",
+        "name": "Nalla Thomas",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "namcho-mingyur-dorje",
+        "name": "Namch\u00f6 Mingyur Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "namgyal-lhamo-taklha",
+        "name": "Namgyal Lhamo Taklha",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "namgyal-monastery",
+        "name": "Namgyal Monastery",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "namgyal-rinpoche",
+        "name": "Namgyal Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "namkhai-nyingpo",
+        "name": "Namkhai Nyingpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nanak-shah-fakir",
+        "name": "Nanak Shah Fakir",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nanded-airport",
+        "name": "Nanded Airport",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nankana-sahib",
+        "name": "Nankana Sahib",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nankana-sahib-district",
+        "name": "Nankana Sahib District",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "narayana-guru",
+        "name": "Narayana Guru",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "naren-chandra-das",
+        "name": "Naren Chandra Das",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nataraja-guru",
+        "name": "Nataraja Guru",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "national-centre-for-disease-control",
+        "name": "National Centre for Disease Control",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "navi-rawat",
+        "name": "Navi Rawat",
+        "folder": "new-age"
+      },
+      {
+        "id": "nawang-tashi-rapten",
+        "name": "Nawang Tashi Rapten",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nayakanahatti-thipperudra-swamy",
+        "name": "Nayakanahatti Thipperudra Swamy",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nenang-pawo",
+        "name": "Nenang Pawo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "neten-chokling",
+        "name": "Neten Chokling",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngagi-wangpo",
+        "name": "Ngagi Wangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngawang-jigdral-rinpoche",
+        "name": "Ngawang Jigdral Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngawang-namgyal",
+        "name": "Ngawang Namgyal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngawang-samten",
+        "name": "Ngawang Samten",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngawang-tashi-bapu",
+        "name": "Ngawang Tashi Bapu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngawang-wangyal",
+        "name": "Ngawang Wangyal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ngok-loden-sherab",
+        "name": "Ngok Loden Sherab",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nicholas-vreeland",
+        "name": "Nicholas Vreeland",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nick-ribush",
+        "name": "Nick Ribush",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nigamananda-paramahansa",
+        "name": "Nigamananda Paramahansa",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "niguma",
+        "name": "Niguma",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nimbarka",
+        "name": "Nimbarka",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "niralamba-swami",
+        "name": "Niralamba Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "nirmala-srivastava",
+        "name": "Nirmala Srivastava",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "niruben-amin",
+        "name": "Niruben Amin",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "nissim-amon",
+        "name": "Nissim Amon",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "nithyananda",
+        "name": "Nithyananda",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "nome",
+        "name": "Nome (spiritual teacher)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "north-american-indigenous-elder",
+        "name": "North American Indigenous elder",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "nyala-pema-dundul",
+        "name": "Nyala Pema D\u00fcndul",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nyangrel-nyima-ozer",
+        "name": "Nyangrel Nyima \u00d6zer",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nyawon-kunga-pal",
+        "name": "Nyawon Kunga Pal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nyoshul-khenpo-rinpoche",
+        "name": "Nyoshul Khenpo Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ogyen-trinley-dorje",
+        "name": "Ogyen Trinley Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ole-nydahl",
+        "name": "Ole Nydahl",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "omguru",
+        "name": "Omguru",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "orgyen-chokgyur-lingpa",
+        "name": "Orgyen Chokgyur Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "orgyen-kusum-lingpa",
+        "name": "Orgyen Kusum Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "orgyen-lingpa",
+        "name": "Orgyen Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "orgyen-tobgyal",
+        "name": "Orgyen Tobgyal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "outline-of-prem-rawat",
+        "name": "Outline of Prem Rawat",
+        "folder": "new-age"
+      },
+      {
+        "id": "pabongkhapa-dechen-nyingpo",
+        "name": "Pabongkhapa D\u00e9chen Nyingpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "padma-samten",
+        "name": "Padma Samten",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "padmasambhava",
+        "name": "Padmasambhava",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pagbalha-geleg-namgyai",
+        "name": "Pagbalha Geleg Namgyai",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pakudha-kaccayana",
+        "name": "Pakudha Kaccayana",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "palden-tenpai-nyima-7th-panchen-lama",
+        "name": "Palden Tenpai Nyima, 7th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "paltul-rinpoche",
+        "name": "Paltul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pamela-ayo-yetunde",
+        "name": "Pamela Ayo Yetunde",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "panchanan-bhattacharya",
+        "name": "Panchanan Bhattacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "panchen-lama",
+        "name": "Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "panchen-sonam-dragpa",
+        "name": "Panchen Sonam Dragpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pandurang-shastri-athavale",
+        "name": "Pandurang Shastri Athavale",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "pani-manidhan",
+        "name": "Pani Manidhan",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pannalal-jain",
+        "name": "Pannalal Jain",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "panth-maharaj",
+        "name": "Panth Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "paramahamsa-madhavdas",
+        "name": "Paramahamsa Madhavdas",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "paramjit-kaur-gulshan",
+        "name": "Paramjit Kaur Gulshan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "paravoor-sreedharan-thanthrikal",
+        "name": "Paravoor Sreedharan Thanthrikal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "parthasarathi-rajagopalachari",
+        "name": "Parthasarathi Rajagopalachari",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "pasang-dawa-lama",
+        "name": "Pasang Dawa Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "patrick-gaffney",
+        "name": "Patrick Gaffney (Buddhist)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "patrul-rinpoche",
+        "name": "Patrul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "patsab-nyima-drakpa",
+        "name": "Patsab Nyima Drakpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pattinathar",
+        "name": "Pattinathar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "paul-bremond",
+        "name": "Paul Bremond",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "pavhari-baba",
+        "name": "Pavhari Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "pawo-tsuglag-threngwa",
+        "name": "Pawo Tsuglag Threngwa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pelden-gyeltshen",
+        "name": "Pelden Gyeltshen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pema-lingpa",
+        "name": "Pema Lingpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "pema-rigdzin-1st-dzogchen-rinpoche",
+        "name": "Pema Rigdzin, 1st Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "penor-rinpoche",
+        "name": "Penor Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "perur-santhalinga-swamigal",
+        "name": "Perur Santhalinga Swamigal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "peter-f-barth",
+        "name": "Peter F. Barth",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "phagmo-drupa-dorje-gyalpo",
+        "name": "Phagmo Drupa Dorje Gyalpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "phajo-drugom-zhigpo",
+        "name": "Phajo Drugom Zhigpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "phra-dhammavisuddhikavi",
+        "name": "Phra Dhammavisuddhikavi",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "phra-phimontham",
+        "name": "Phra Phimontham",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "pierre-bernard",
+        "name": "Pierre Bernard (yogi)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "pilot-baba",
+        "name": "Pilot Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "pir-hameeduddin-sialvi",
+        "name": "Pir Hameeduddin Sialvi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "prab-gill",
+        "name": "Prab Gill",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "prabhat-ranjan-sarkar",
+        "name": "Prabhat Ranjan Sarkar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "prabhu-jagadbandhu",
+        "name": "Prabhu Jagadbandhu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "prajnanapada",
+        "name": "Prajnanapada",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "pramod-moutho",
+        "name": "Pramod Moutho",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "pramukh-swami-maharaj",
+        "name": "Pramukh Swami Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "preetha-krishna",
+        "name": "Preetha Krishna",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "prem-saran-satsangi",
+        "name": "Prem Saran Satsangi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "premanand-govind-sharan",
+        "name": "Premanand Govind Sharan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "prithi-chand",
+        "name": "Prithi Chand",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "pujya-mota",
+        "name": "Pujya Mota",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "puran-puri",
+        "name": "Puran Puri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "purana-kassapa",
+        "name": "Purana Kassapa",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "purushottamacharya",
+        "name": "Purushottamacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "r-k-mittal",
+        "name": "R. K. Mittal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "radha-soami-satsang-beas",
+        "name": "Radha Soami Satsang Beas",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "rajesh-bhola",
+        "name": "Rajesh Bhola",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "rajinder-singh",
+        "name": "Rajinder Singh (spiritual master)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "rajiv-mehrotra",
+        "name": "Rajiv Mehrotra",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rajneesh",
+        "name": "Rajneesh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "rakeshprasad",
+        "name": "Rakeshprasad",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ram-chandra",
+        "name": "Ram Chandra (Babuji)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ram-charan",
+        "name": "Ram Charan (guru)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ram-thakur",
+        "name": "Ram Thakur",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ramakrishna",
+        "name": "Ramakrishna",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "ramanuja",
+        "name": "Ramanuja",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ramdas-kathiababa",
+        "name": "Ramdas Kathiababa",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ramdev",
+        "name": "Ramdev",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ranjit-maharaj",
+        "name": "Ranjit Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "ranjitha",
+        "name": "Ranjitha",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ratna-vajra-rinpoche",
+        "name": "Ratna Vajra Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ratnakarasanti",
+        "name": "Ratn\u0101kara\u015b\u0101nti",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "ravi-shankar",
+        "name": "Ravi Shankar (spiritual leader)",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "ravidas",
+        "name": "Ravidas",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "rechung-dorje-drakpa",
+        "name": "Rechung Dorje Drakpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "reginald-ray",
+        "name": "Reginald Ray",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rennie-davis",
+        "name": "Rennie Davis",
+        "folder": "new-age"
+      },
+      {
+        "id": "reshad-feild",
+        "name": "Reshad Feild",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "reting-rinpoche",
+        "name": "Reting Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "richard-barron",
+        "name": "Richard Barron",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rigdzin-godem",
+        "name": "Rigdzin G\u00f6dem",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rigdzin-kumaradza",
+        "name": "Rigdzin Kumaradza",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rinchen-chok-of-ma",
+        "name": "Rinchen Chok of Ma",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rinchen-gyaltsen",
+        "name": "Rinchen Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rinchen-zangpo",
+        "name": "Rinchen Zangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rinpoche",
+        "name": "Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rizong-rinpoche",
+        "name": "Rizong Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "robert-adams",
+        "name": "Robert Adams (spiritual teacher)",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "robert-baker-aitken",
+        "name": "Robert Baker Aitken",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "robert-collier",
+        "name": "Robert Collier (author)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "ron-geaves",
+        "name": "Ron Geaves",
+        "folder": "new-age"
+      },
+      {
+        "id": "ronald-podrow",
+        "name": "Ronald Podrow",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "rongzom-chokyi-zangpo",
+        "name": "Rongzom Ch\u00f6kyi Zangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "rudi",
+        "name": "Rudi (spiritual teacher)",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sachen-kunga-nyingpo",
+        "name": "Sachen Kunga Nyingpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sacred-journeys",
+        "name": "Sacred Journeys",
+        "folder": "new-age"
+      },
+      {
+        "id": "sadananda-das",
+        "name": "Sadananda Das",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sadguru-brahmeshanand-acharya-swami",
+        "name": "Sadguru Brahmeshanand Acharya Swami",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "safdarjung-hospital",
+        "name": "Safdarjung Hospital",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sai-baba-of-shirdi",
+        "name": "Sai Baba of Shirdi",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sakya-chokden",
+        "name": "Sakya Chokden",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sakya-pandita",
+        "name": "Sakya Pandita",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sakya-trizin",
+        "name": "Sakya Trizin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sakya-trizin-ngawang-kunga",
+        "name": "Sakya Trizin Ngawang Kunga",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sakyong-mipham",
+        "name": "Sakyong Mipham",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "salig-ram",
+        "name": "Salig Ram",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sally-kempton",
+        "name": "Sally Kempton",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "samarth-yogi-arwind",
+        "name": "Samarth Yogi Arwind",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "samdhong-rinpoche",
+        "name": "Samdhong Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "samding-dorje-phagmo",
+        "name": "Samding Dorje Phagmo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "samuel-l-lewis",
+        "name": "Samuel L. Lewis",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "sandipani",
+        "name": "Sandipani",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sangharakshita",
+        "name": "Sangharakshita",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sanjaya-belatthiputta",
+        "name": "Sanjaya Belatthiputta",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sansanee-sthirasuta",
+        "name": "Sansanee Sthirasuta",
+        "folder": "buddhist/theravada"
+      },
+      {
+        "id": "sarah-harding",
+        "name": "Sarah Harding (lama)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sarathi-baba",
+        "name": "Sarathi Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sarvepalli-radhakrishnan",
+        "name": "Sarvepalli Radhakrishnan",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "satguru-hari-singh",
+        "name": "Satguru Hari Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "satguru-ram-singh",
+        "name": "Satguru Ram Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "satguru-uday-singh",
+        "name": "Satguru Uday Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sathya-sai-baba",
+        "name": "Sathya Sai Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "satinder-satti",
+        "name": "Satinder Satti",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "satish-chandra-vidyabhusan",
+        "name": "Satish Chandra Vidyabhusan",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "satpal-maharaj",
+        "name": "Satpal Maharaj",
+        "folder": "new-age"
+      },
+      {
+        "id": "satyananda-giri",
+        "name": "Satyananda Giri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "satyananda-saraswati",
+        "name": "Satyananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sawan-singh",
+        "name": "Sawan Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "second-beru-khyentse",
+        "name": "Second Beru Khyentse",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "seetharaman-sundaram",
+        "name": "Seetharaman Sundaram",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "self-enquiry",
+        "name": "Self-enquiry (Ramana Maharshi)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sermey-khensur-lobsang-tharchin",
+        "name": "Sermey Khensur Lobsang Tharchin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sershul-triwa-rinpoche",
+        "name": "Sershul Triwa Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "seshadri-swamigal",
+        "name": "Seshadri Swamigal",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "shabkar-tsokdruk-rangdrol",
+        "name": "Shabkar Tsokdruk Rangdrol",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shadow-network",
+        "name": "Shadow Network",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shamarpa",
+        "name": "Shamarpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shamsuddin-azeemi",
+        "name": "Shamsuddin Azeemi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "shashi-dhoj-tulachan",
+        "name": "Shashi Dhoj Tulachan",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shechen-gyaltsab",
+        "name": "Shechen Gyaltsab",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shenpen-hookham",
+        "name": "Shenpen Hookham",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shenphen-rinpoche",
+        "name": "Shenphen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sherab-sangpo",
+        "name": "Sherab Sangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sherab-zangpo",
+        "name": "Sherab Zangpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shirin-dorje-pohang",
+        "name": "Shirin Dorje Pohang",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "shiv-dayal-singh",
+        "name": "Shiv Dayal Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "shiv-narayan-agnihotri",
+        "name": "Shiv Narayan Agnihotri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "shivabalayogi",
+        "name": "Shivabalayogi",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "shivamurthy-murugha-sharanaru",
+        "name": "Shivamurthy Murugha Sharanaru",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "shivarahasya-purana",
+        "name": "Shivarahasya Purana",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "shree-guru-gobind-singh-tricentenary-university",
+        "name": "Shree Guru Gobind Singh Tricentenary University",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "shri-guru-gobind-singhji-institute-of-engineering-and-technology",
+        "name": "Shri Guru Gobind Singhji Institute of Engineering and Technology",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "shuddhananda-bharati",
+        "name": "Shuddhananda Bharati",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "shukseb-jetsun-chonyi-zangmo",
+        "name": "Shukseb Jetsun Ch\u00f6nyi Zangmo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "siddharameshwar",
+        "name": "Siddharameshwar",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "sikh-gurus",
+        "name": "Sikh gurus",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sirio-carrapa",
+        "name": "Sirio Carrapa",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sitaramdas-omkarnath",
+        "name": "Sitaramdas Omkarnath",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sithamalli-sri-subramanya-shastrigal-yateendral",
+        "name": "Sithamalli Sri Subramanya Shastrigal Yateendral",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "siva-shankar-baba",
+        "name": "Siva Shankar Baba",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "sivananda-saraswati",
+        "name": "Sivananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sivanandha",
+        "name": "Sivanandha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sivaya-subramuniyaswami",
+        "name": "Sivaya Subramuniyaswami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "soham-swami",
+        "name": "Soham Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sonam-drakpa",
+        "name": "Sonam Drakpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sonam-rinchen",
+        "name": "Sonam Rinchen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sonam-tsemo",
+        "name": "Sonam Tsemo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sonia-mann",
+        "name": "Sonia Mann",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "soul-rush",
+        "name": "Soul Rush",
+        "folder": "new-age"
+      },
+      {
+        "id": "sri-chinmoy",
+        "name": "Sri Chinmoy",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-guru-gobind-singh-college-of-commerce",
+        "name": "Sri Guru Gobind Singh College of Commerce",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-guru-nanak-dev-khalsa-college",
+        "name": "Sri Guru Nanak Dev Khalsa College",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-m",
+        "name": "Sri M",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-ramana-ashram",
+        "name": "Sri Ramana Ashram",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-sabhapati-swami",
+        "name": "Sri Sabhapati Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-shilpi-siddanthi-siddalinga-swami",
+        "name": "Sri Shilpi Siddanthi Siddalinga Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-singha",
+        "name": "Sri Singha",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "srinivasacharya",
+        "name": "Srinivasacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "srivatsa-ramaswami",
+        "name": "Srivatsa Ramaswami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "stanley-lombardo",
+        "name": "Stanley Lombardo",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "steven-seagal",
+        "name": "Steven Seagal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sting",
+        "name": "Sting (musician)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "subhadeep-chatterjee",
+        "name": "Subhadeep Chatterjee",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "subhuti",
+        "name": "Subh\u016bti",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "succession-of-the-14th-dalai-lama",
+        "name": "Succession of the 14th Dalai Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sucharita-tyagi",
+        "name": "Sucharita Tyagi",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sukhasiddhi",
+        "name": "Sukhasiddhi",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "sukhbir-singh-sandhu",
+        "name": "Sukhbir Singh Sandhu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "surjit-patar",
+        "name": "Surjit Patar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "surya-das",
+        "name": "Surya Das",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "suzanne-mathis-mcqueen",
+        "name": "Suzanne Mathis McQueen",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-abhedananda",
+        "name": "Swami Abhedananda",
+        "folder": "contemporary-nondual"
+      },
+      {
+        "id": "swami-avdheshanand-giri",
+        "name": "Swami Avdheshanand Giri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-balanand",
+        "name": "Swami Balanand",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-bhaskarananda-saraswati",
+        "name": "Swami Bhaskarananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-gururethnam",
+        "name": "Swami Gururethnam",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-harshananda",
+        "name": "Swami Harshananda",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-keshwanand-satyarthi",
+        "name": "Swami Keshwanand Satyarthi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-kuvalayananda",
+        "name": "Swami Kuvalayananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-narayanananda",
+        "name": "Swami Narayanananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-pranavananda",
+        "name": "Swami Pranavananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-premananda",
+        "name": "Swami Premananda (guru)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-rama",
+        "name": "Swami Rama",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-ramanagiri",
+        "name": "Swami Ramanagiri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-rudrananda",
+        "name": "Swami Rudrananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-sarvapriyananda",
+        "name": "Swami Sarvapriyananda",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-satchidananda-saraswati",
+        "name": "Swami Satchidananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-satyabhakta",
+        "name": "Swami Satyabhakta",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-satyamitranand",
+        "name": "Swami Satyamitranand",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-sri-yukteswar-giri",
+        "name": "Swami Sri Yukteswar Giri",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-swarupanand",
+        "name": "Swami Swarupanand",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-swarupdas",
+        "name": "Swami Swarupdas",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swami-vidya-prakashananda-giri",
+        "name": "Swami Vidya Prakashananda Giri",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swami-vishudhananda",
+        "name": "Swami Vishudhananda",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "swaminarayan",
+        "name": "Swaminarayan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swaran-singh",
+        "name": "Swaran Singh",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "swaroopanand-saraswati",
+        "name": "Swaroopanand Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sonam-choklang-2nd-panchen-lama",
+        "name": "S\u00f6nam Choklang, 2nd Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "t-k-v-desikachar",
+        "name": "T. K. V. Desikachar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "taapsee-pannu",
+        "name": "Taapsee Pannu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "tai-situ-changchub-gyaltsen",
+        "name": "Tai Situ Changchub Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tai-situ-rinpoche",
+        "name": "Tai Situ Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tai-situpa",
+        "name": "Tai Situpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "taklung-ma-rinpoche",
+        "name": "Taklung Ma Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "taklung-thangpa-tashi-pal",
+        "name": "Taklung Thangpa Tashi Pal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "taklung-tsetrul-rinpoche",
+        "name": "Taklung Tsetrul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "taktser-rinpoche",
+        "name": "Taktser Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tania",
+        "name": "Tania (actress)",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "tapihritsa",
+        "name": "Tapihritsa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "taranatha",
+        "name": "Taranatha",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tare-lhamo",
+        "name": "Tare Lhamo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tarthang-tulku",
+        "name": "Tarthang Tulku",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tashi-tsering",
+        "name": "Tashi Tsering (Australian Geshe)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tatsag",
+        "name": "Tatsag",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tau-malachi",
+        "name": "Tau Malachi",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "teachings-of-prem-rawat",
+        "name": "Teachings of Prem Rawat",
+        "folder": "new-age"
+      },
+      {
+        "id": "techniques-of-knowledge",
+        "name": "Techniques of Knowledge",
+        "folder": "new-age"
+      },
+      {
+        "id": "tecnia-institute-of-advanced-studies",
+        "name": "Tecnia Institute of Advanced Studies",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "tejomayananda",
+        "name": "Tejomayananda",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "tenga-rinpoche",
+        "name": "Tenga Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenpai-wangchuk-8th-panchen-lama",
+        "name": "Tenpai Wangchuk, 8th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-delek-rinpoche",
+        "name": "Tenzin Delek Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-doendrup",
+        "name": "Tenzin Doendrup",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-jigme",
+        "name": "Tenzin Jigme",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-palmo",
+        "name": "Tenzin Palmo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-phuntsok-rinpoche",
+        "name": "Tenzin Phuntsok Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-priyadarshi",
+        "name": "Tenzin Priyadarshi",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tenzin-osel-hita",
+        "name": "Tenzin \u00d6sel Hita",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "terma",
+        "name": "Terma (religion)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "terton",
+        "name": "Tert\u00f6n",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "terton-sogyal",
+        "name": "Tert\u00f6n Sogyal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thakar-singh",
+        "name": "Thakar Singh",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "thang-tong-gyalpo",
+        "name": "Thang Tong Gyalpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tharchin-rinpoche",
+        "name": "Tharchin Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thinley-norbu",
+        "name": "Thinley Norbu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "third-bardor-tulku-rinpoche",
+        "name": "Third Bardor Tulku Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thomas-hubl",
+        "name": "Thomas H\u00fcbl",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "thrangu-rinpoche",
+        "name": "Thrangu Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-chodron",
+        "name": "Thubten Chodron",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-choekyi-nyima-9th-panchen-lama",
+        "name": "Thubten Choekyi Nyima, 9th Panchen Lama",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-chokyi-dorje-5th-dzogchen-rinpoche",
+        "name": "Thubten Ch\u00f6kyi Dorje, 5th Dzogchen Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-gyatso",
+        "name": "Thubten Gyatso (Australian monk)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-jigme-norbu",
+        "name": "Thubten Jigme Norbu",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-yeshe",
+        "name": "Thubten Yeshe",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thubten-zopa-rinpoche",
+        "name": "Thubten Zopa Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thupten-jinpa",
+        "name": "Thupten Jinpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "thupten-phelgye",
+        "name": "Thupten Phelgye",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tiphupa",
+        "name": "Tiphupa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tirumalai-krishnamacharya",
+        "name": "Tirumalai Krishnamacharya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "togdan-rinpoche",
+        "name": "Togdan Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tolly-burkan",
+        "name": "Tolly Burkan",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "trailanga",
+        "name": "Trailanga",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "traleg-kyabgon-rinpoche",
+        "name": "Traleg Kyabgon Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "trijang-chocktrul-rinpoche",
+        "name": "Trijang Chocktrul Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "trijang-lobsang-yeshe-tenzin-gyatso",
+        "name": "Trijang Lobsang Yeshe Tenzin Gyatso",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "trinley-thaye-dorje",
+        "name": "Trinley Thaye Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tripura-rahasya",
+        "name": "Tripura Rahasya",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "trulshik-rinpoche",
+        "name": "Trulshik Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "trungpa-tulkus",
+        "name": "Trungpa t\u00fclkus",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "trungram-gyalwa-rinpoche",
+        "name": "Trungram Gyalwa Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsangnyon-heruka",
+        "name": "Tsangny\u00f6n Heruka",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsangpa-gyare",
+        "name": "Tsangpa Gyare",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsele-natsok-rangdrol",
+        "name": "Tsele Natsok Rangdr\u00f6l",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsem-tulku-rinpoche",
+        "name": "Tsem Tulku Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsenzhab-serkong-rinpoche",
+        "name": "Tsenzhab Serkong Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsering-dolma",
+        "name": "Tsering Dolma",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsikey-chokling-rinpoche",
+        "name": "Tsikey Chokling Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tsultrim-allione",
+        "name": "Tsultrim Allione",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tukaram",
+        "name": "Tukaram",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "tulku-dakpa",
+        "name": "Tulku Dakpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "tulku-dragpa-gyaltsen",
+        "name": "Tulku Dragpa Gyaltsen",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "university-school-of-biotechnology",
+        "name": "University School of Biotechnology",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "university-school-of-information-communication-and-technology",
+        "name": "University School of Information, Communication and Technology",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "university-school-of-law-and-legal-studies",
+        "name": "University School of Law and Legal Studies",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vairotsana",
+        "name": "Vairotsana",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "vallabha",
+        "name": "Vallabha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vardhman-mahavir-medical-college",
+        "name": "Vardhman Mahavir Medical College",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vedanta-desika",
+        "name": "Vedanta Desika",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "velaiyar",
+        "name": "Velaiyar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vethathiri-maharishi",
+        "name": "Vethathiri Maharishi",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vic-briggs",
+        "name": "Vic Briggs",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vidyamala-burch",
+        "name": "Vidyamala Burch",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "vimalamitra",
+        "name": "Vimalamitra",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "virajanand-dandeesha",
+        "name": "Virajanand Dandeesha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "virupa",
+        "name": "Vir\u016bpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "vishnudevananda-saraswati",
+        "name": "Vishnudevananda Saraswati",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "vishwananda",
+        "name": "Vishwananda",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "vivekananda-institute-of-professional-studies",
+        "name": "Vivekananda Institute of Professional Studies",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "voice-for-the-voiceless",
+        "name": "Voice for the Voiceless (book)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "vuppuluri-ganapathi-sastry",
+        "name": "Vuppuluri Ganapathi Sastry",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "wahiduddin-khan",
+        "name": "Wahiduddin Khan",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "waking-down-in-mutuality",
+        "name": "Waking Down in Mutuality",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "wangchen-tenzin",
+        "name": "Wangchen Tenzin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "wangdrak-rinpoche",
+        "name": "Wangdrak Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "wangdu-nyingpo",
+        "name": "Wangdu Nyingpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "waryam-singh-sandhu",
+        "name": "Waryam Singh Sandhu",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "wayne-teasdale",
+        "name": "Wayne Teasdale",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "who-is-guru-maharaj-ji",
+        "name": "Who Is Guru Maharaj Ji?",
+        "folder": "new-age"
+      },
+      {
+        "id": "william-breeze",
+        "name": "William Breeze",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "wu-kwang",
+        "name": "Wu Kwang",
+        "folder": "buddhist/zen"
+      },
+      {
+        "id": "yakoyaner",
+        "name": "Yakoyaner",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "yangthang-rinpoche",
+        "name": "Yangthang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yashoda-mai",
+        "name": "Yashoda Mai",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "yechiel-perr",
+        "name": "Yechiel Perr",
+        "folder": "other-traditions"
+      },
+      {
+        "id": "yeshe-gyatso",
+        "name": "Yeshe Gyatso",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yeshe-lobsang-tenpai-gonpo",
+        "name": "Yeshe Lobsang Tenpai Gonpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yeshe-lodoi-rinpoche",
+        "name": "Yeshe Lodoi Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yeshe-losal",
+        "name": "Yeshe Losal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yeshe-ngodub",
+        "name": "Yeshe Ngodub",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yeshe-tsogyal",
+        "name": "Yeshe Tsogyal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yeshe-o",
+        "name": "Yeshe-\u00d6",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yoddha",
+        "name": "Yoddha (1992 film)",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yoga-vasishtha",
+        "name": "Yoga Vasishtha",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "yogendra",
+        "name": "Yogendra",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "yogi-bhajan",
+        "name": "Yogi Bhajan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "yudra-nyingpo",
+        "name": "Yudra Nyingpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yumo-mikyo-dorje",
+        "name": "Yumo Mikyo Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yungton-dorjepel",
+        "name": "Yungt\u00f6n Dorjepel",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yuthog-yontan-gonpo",
+        "name": "Yuthog Yontan Gonpo",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "yuthok-yontan-gonpo-the-younger",
+        "name": "Yuthok Yontan Gonpo the Younger",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zanabazar",
+        "name": "Zanabazar",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zangpo-pal",
+        "name": "Zangpo Pal",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zaya-pandita",
+        "name": "Zaya Pandita",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zhabdrung-rinpoche",
+        "name": "Zhabdrung Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zhang-yudrakpa-tsondru-drakpa",
+        "name": "Zhang Yudrakpa Ts\u00f6ndru Drakpa",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zhangton-tashi-dorje",
+        "name": "Zhangton Tashi Dorje",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zina-rachevsky",
+        "name": "Zina Rachevsky",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zong-rinpoche",
+        "name": "Zong Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "zurmang-gharwang-rinpoche",
+        "name": "Zurmang Gharwang Rinpoche",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "nanavira-thera",
+        "name": "\u00d1\u0101\u1e47av\u012bra Thera",
+        "folder": "buddhist/mahayana"
+      },
+      {
+        "id": "osel-tendzin",
+        "name": "\u00d6sel Tendzin",
+        "folder": "buddhist/tibetan"
+      },
+      {
+        "id": "unyon-kunga-zangpo",
+        "name": "\u00dcny\u00f6n K\u00fcnga Zangpo",
+        "folder": "buddhist/tibetan"
+      }
+    ],
+    "tagged": [
+      {
+        "id": "dalai-lama-14",
+        "name": "14th Dalai Lama"
+      },
+      {
+        "id": "acharya-prashant",
+        "name": "Acharya Prashant"
+      },
+      {
+        "id": "adyashanti",
+        "name": "Adyashanti"
+      },
+      {
+        "id": "ajahn-chah",
+        "name": "Ajahn Chah"
+      },
+      {
+        "id": "alan-watts",
+        "name": "Alan Watts"
+      },
+      {
+        "id": "anandamayi-ma",
+        "name": "Anandamayi Ma"
+      },
+      {
+        "id": "andrew-cohen",
+        "name": "Andrew Cohen (spiritual teacher)"
+      },
+      {
+        "id": "angel-kyodo-williams",
+        "name": "Angel Kyodo williams"
+      },
+      {
+        "id": "anita-moorjani",
+        "name": "Anita Moorjani"
+      },
+      {
+        "id": "avdhoot-shivanand",
+        "name": "Avdhoot Shivanand"
+      },
+      {
+        "id": "baskaran-pillai",
+        "name": "Baskaran Pillai"
+      },
+      {
+        "id": "benjamin-creme",
+        "name": "Benjamin Creme"
+      },
+      {
+        "id": "brad-warner",
+        "name": "Brad Warner"
+      },
+      {
+        "id": "byron-katie",
+        "name": "Byron Katie"
+      },
+      {
+        "id": "caroline-myss",
+        "name": "Caroline Myss"
+      },
+      {
+        "id": "chaganti-koteswara-rao",
+        "name": "Chaganti Koteswara Rao"
+      },
+      {
+        "id": "david-deida",
+        "name": "David Deida"
+      },
+      {
+        "id": "douglas-harding",
+        "name": "Douglas Harding"
+      },
+      {
+        "id": "dushyanth-sridhar",
+        "name": "Dushyanth Sridhar"
+      },
+      {
+        "id": "eckhart-tolle",
+        "name": "Eckhart Tolle"
+      },
+      {
+        "id": "esther-hicks",
+        "name": "Esther Hicks"
+      },
+      {
+        "id": "franklin-merrell-wolff",
+        "name": "Franklin Merrell-Wolff"
+      },
+      {
+        "id": "gampopa",
+        "name": "Gampopa"
+      },
+      {
+        "id": "gangaji",
+        "name": "Gangaji"
+      },
+      {
+        "id": "gary-zukav",
+        "name": "Gary Zukav"
+      },
+      {
+        "id": "iyanla-vanzant",
+        "name": "Iyanla Vanzant"
+      },
+      {
+        "id": "jean-klein",
+        "name": "Jean Klein (spiritual teacher)"
+      },
+      {
+        "id": "jeff-foster",
+        "name": "Jeff Foster (spiritual teacher)"
+      },
+      {
+        "id": "j-krishnamurti",
+        "name": "Jiddu Krishnamurti"
+      },
+      {
+        "id": "judith-roitman",
+        "name": "Judith Roitman"
+      },
+      {
+        "id": "kalki-bhagawan",
+        "name": "Kalki Bhagawan"
+      },
+      {
+        "id": "kamlesh-patel",
+        "name": "Kamlesh Patel (Daaji)"
+      },
+      {
+        "id": "llewellyn-vaughan-lee",
+        "name": "Llewellyn Vaughan-Lee"
+      },
+      {
+        "id": "longchenpa",
+        "name": "Longchenpa"
+      },
+      {
+        "id": "maharishi-mahesh-yogi",
+        "name": "Maharishi Mahesh Yogi"
+      },
+      {
+        "id": "marshall-vian-summers",
+        "name": "Marshall Vian Summers"
+      },
+      {
+        "id": "mata-amritanandamayi",
+        "name": "Mata Amritanandamayi"
+      },
+      {
+        "id": "maurice-nicoll",
+        "name": "Maurice Nicoll"
+      },
+      {
+        "id": "meher-baba",
+        "name": "Meher Baba"
+      },
+      {
+        "id": "milarepa",
+        "name": "Milarepa"
+      },
+      {
+        "id": "nagarjuna",
+        "name": "Nagarjuna"
+      },
+      {
+        "id": "naropa",
+        "name": "Naropa"
+      },
+      {
+        "id": "neem-karoli-baba",
+        "name": "Neem Karoli Baba"
+      },
+      {
+        "id": "neville-goddard",
+        "name": "Neville Goddard"
+      },
+      {
+        "id": "nisargadatta-maharaj",
+        "name": "Nisargadatta Maharaj"
+      },
+      {
+        "id": "om-swami",
+        "name": "Om Swami"
+      },
+      {
+        "id": "paramahansa-yogananda",
+        "name": "Paramahansa Yogananda"
+      },
+      {
+        "id": "paul-brunton",
+        "name": "Paul Brunton"
+      },
+      {
+        "id": "peace-pilgrim",
+        "name": "Peace Pilgrim"
+      },
+      {
+        "id": "pema-chodron",
+        "name": "Pema Ch\u00f6dr\u00f6n"
+      },
+      {
+        "id": "prem-rawat",
+        "name": "Prem Rawat"
+      },
+      {
+        "id": "ram-chandra",
+        "name": "Ram Chandra (Lalaji)"
+      },
+      {
+        "id": "ram-dass",
+        "name": "Ram Dass"
+      },
+      {
+        "id": "ramana-maharshi",
+        "name": "Ramana Maharshi"
+      },
+      {
+        "id": "ramesh-balsekar",
+        "name": "Ramesh Balsekar"
+      },
+      {
+        "id": "richard-rose",
+        "name": "Richard Rose (mystic)"
+      },
+      {
+        "id": "rupert-spira",
+        "name": "Rupert Spira"
+      },
+      {
+        "id": "sadhguru",
+        "name": "Sadhguru"
+      },
+      {
+        "id": "sogyal-rinpoche",
+        "name": "Sogyal Rinpoche"
+      },
+      {
+        "id": "sri-aurobindo",
+        "name": "Sri Aurobindo"
+      },
+      {
+        "id": "swami-vivekananda",
+        "name": "Swami Vivekananda"
+      },
+      {
+        "id": "tashi-tsering",
+        "name": "Tashi Tsering (Jamyang Buddhist Centre)"
+      },
+      {
+        "id": "teal-swan",
+        "name": "Teal Swan"
+      },
+      {
+        "id": "tenzin-wangyal-rinpoche",
+        "name": "Tenzin Wangyal Rinpoche"
+      },
+      {
+        "id": "thomas-merton",
+        "name": "Thomas Merton"
+      },
+      {
+        "id": "tilopa",
+        "name": "Tilopa"
+      },
+      {
+        "id": "tsoknyi-rinpoche",
+        "name": "Tsoknyi Rinpoche"
+      },
+      {
+        "id": "tulku-urgyen",
+        "name": "Tulku Urgyen Rinpoche"
+      },
+      {
+        "id": "velukkudi-krishnan",
+        "name": "Velukkudi Krishnan"
+      },
+      {
+        "id": "vernon-howard",
+        "name": "Vernon Howard"
+      },
+      {
+        "id": "wayne-dyer",
+        "name": "Wayne Dyer"
+      },
+      {
+        "id": "yongey-mingyur-rinpoche",
+        "name": "Yongey Mingyur Rinpoche"
+      }
+    ],
+    "skipped": [
+      {
+        "name": "Adi Da",
+        "reason": "slug exists: adi-da"
+      },
+      {
+        "name": "Ch\u00f6gyam Trungpa",
+        "reason": "slug exists: chogyam-trungpa"
+      },
+      {
+        "name": "David Loy",
+        "reason": "slug exists: david-loy"
+      },
+      {
+        "name": "Dilgo Khyentse",
+        "reason": "slug exists: dilgo-khyentse"
+      },
+      {
+        "name": "Flower A. Newhouse",
+        "reason": "exists by name"
+      },
+      {
+        "name": "H. W. L. Poonja",
+        "reason": "exists by name"
+      },
+      {
+        "name": "John Tarrant (Zen Buddhist)",
+        "reason": "slug exists: john-tarrant"
+      },
+      {
+        "name": "Namkhai Norbu",
+        "reason": "slug exists: namkhai-norbu"
+      },
+      {
+        "name": "U. G. Krishnamurti",
+        "reason": "exists by name"
+      }
+    ],
+    "errors": []
+  },
+  "brian_stephens": {
+    "created": [
+      {
+        "id": "hafiz",
+        "name": "Hafiz",
+        "folder": "sufism"
+      },
+      {
+        "id": "hazrat-babajan",
+        "name": "Hazrat Babajan",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "jesus-christ",
+        "name": "Jesus Christ",
+        "folder": "christian-mysticism"
+      },
+      {
+        "id": "lord-krishna",
+        "name": "Krishna",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lakshmana-swamy",
+        "name": "Lakshmana Swamy",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mathru-sri-sarada",
+        "name": "Mathru Sri Sarada",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "mother-mary",
+        "name": "Mother Mary",
+        "folder": "christian-mysticism"
+      },
+      {
+        "id": "muruganar",
+        "name": "Muruganar",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "narayan-maharaj",
+        "name": "Narayan Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "lord-rama",
+        "name": "Rama",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "saint-anne",
+        "name": "Saint Anne",
+        "folder": "christian-mysticism"
+      },
+      {
+        "id": "tajuddin-baba",
+        "name": "Tajuddin Baba",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "trailanga-swami",
+        "name": "Trailanga Swami",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "upasni-maharaj",
+        "name": "Upasni Maharaj",
+        "folder": "advaita-vedanta"
+      },
+      {
+        "id": "sri-yukteswar",
+        "name": "Sri Yukteswar",
+        "folder": "advaita-vedanta"
+      }
+    ],
+    "tagged": [
+      {
+        "id": "mahavatar-babaji",
+        "name": "Babaji"
+      },
+      {
+        "id": "lahiri-mahasaya",
+        "name": "Lahiri Mahasaya"
+      },
+      {
+        "id": "mirra-alfassa",
+        "name": "Mirra Alfassa"
+      },
+      {
+        "id": "siddharameshwar",
+        "name": "Siddharameshwar"
+      }
+    ],
+    "skipped": [
+      {
+        "name": "Anandamayi Ma",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Aurobindo",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Buddha",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Dalai Lama",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Eckhart Tolle",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Meher Baba",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Mother Meera",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Nisargadatta",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Papaji",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Paramahansa Yogananda",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Ramakrishna",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Ramana Maharshi",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Rumi",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Sai Baba of Shirdi",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Adi Shankara",
+        "reason": "already sourced"
+      },
+      {
+        "name": "Vivekananda",
+        "reason": "already sourced"
+      }
+    ],
+    "errors": []
+  }
+}
