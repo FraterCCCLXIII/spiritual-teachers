@@ -52,12 +52,12 @@ books:
   - title: "Traveling the Path of Compassion"
     year: 2013
 influenced_by: [Tai Situ Rinpoche, Goshir Gyaltsab Rinpoche, Kagyu lineage]
-tags: [buddhism, tibetan, vajrayana, kagyu, mahamudra, ecology, contemporary]
+tags: [buddhism, tibetan, vajrayana, kagyu, mahamudra, ecology, contemporary, mahamudra-teachers-list, user-curated-mahamudra, mahamudra_primary]
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
 profile_completeness: full
-last_updated: "2026-05-31"
+last_updated: "2026-06-01"
 sources:
   - "https://en.wikipedia.org/wiki/17th_Karmapa"
   - "https://www.kagyuoffice.org/"

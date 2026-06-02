@@ -32,6 +32,8 @@ tags:
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - western
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

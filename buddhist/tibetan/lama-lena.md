@@ -34,6 +34,11 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - user-curated-dzogchen
+  - nyingma
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

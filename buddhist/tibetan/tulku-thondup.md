@@ -25,7 +25,7 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://tulku.org"
 online_teachings: true
 tags:
   - dzogchen
@@ -33,6 +33,10 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - nyingma
+  - mahamudra_associated
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

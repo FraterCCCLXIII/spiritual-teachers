@@ -74,11 +74,15 @@ tags:
   - compassion
   - europe
   - contemporary
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - cross_tradition
+  - tibetan-teachers-roster
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
 profile_completeness: full
-last_updated: "2026-05-31"
+last_updated: "2026-06-01"
 sources:
   - "https://en.wikipedia.org/wiki/Matthieu_Ricard"
   - "https://www.matthieuricard.org/"

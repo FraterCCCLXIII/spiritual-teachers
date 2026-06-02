@@ -2,7 +2,7 @@
 id: khandro-rinpoche
 name: Khandro Rinpoche
 photo_url: ""
-born: null
+born: "1967"
 died: null
 status: living
 nationality: Indian Tibetan
@@ -26,7 +26,7 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://khandro.net"
 online_teachings: true
 tags:
   - dzogchen
@@ -34,6 +34,11 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-nepal
+  - user-curated-dzogchen
+  - nyingma
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_associated
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

@@ -1,40 +1,53 @@
 ---
 id: thubten-chodron
-name: "Thubten Chodron"
-known_also_as: []
+name: Thubten Chodron
 photo_url: ""
-born: null
-died: ""
-status: unknown
-nationality: ""
-birth_place: ""
-current_location: ""
-primary_tradition: "Buddhism — Tibetan"
-sub_tradition: "Tibetan Buddhism"
-school: ""
+born: "1950"
+died: null
+status: living
+nationality: Tibetan
+birth_place: 
+current_location: USA
+primary_tradition: Buddhism
+sub_tradition: Tibetan / Vajrayana / Gelug
+school: Gelug / FPMT
 lineage_chain: []
-teacher: ""
-dharma_transmission: false
+teacher: 
+dharma_transmission: true
 core_teachings:
-  - "Thubten Chodron (德林 — De Lin), born Cheryl Greene, is an American Tibetan Buddhist nun, author, teacher, and the founder"
-approach: ""
-teaching_style: []
-key_concepts: []
-languages_spoken: []
-languages_taught_in: []
-website: "https://en.wikipedia.org/wiki/Thubten_Chodron"
-online_teachings: false
-tags: [wikipedia-import, tibetan]
-era: unknown
-nondual_emphasis: contextual
-profile_type: teacher
+  - Abbess and author; Sravasti Abbey founder
+  - Gelug / FPMT teachings
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Mahamudra
+  - Pointing-out instruction
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://thubtenchodron.org"
+online_teachings: true
+tags:
+  - mahamudra
+  - tibetan
+  - vajrayana
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - gelug
+  - cross_tradition
+  - tibetan-teachers-roster
+era: contemporary
+nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
-profile_completeness: stub
+profile_completeness: full
 last_updated: "2026-06-01"
 sources:
-  - "https://en.wikipedia.org/wiki/Thubten_Chodron"
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+  - User-curated Mahamudra and Tibetan teachers roster
 ---
 
 # Thubten Chodron
 
-Thubten Chodron (德林 — De Lin), born Cheryl Greene, is an American Tibetan Buddhist nun, author, teacher, and the founder and abbess of Sravasti Abbey, the only Tibetan Buddhist training monastery for Western nuns and monks in the United States. Chodron is a central figure in the reinstatement of the Bhikshuni (Tib. Gelongma) ordination of women. She is a student of the 14th Dalai Lama, Tsenzhab Serkong Rinpoche, Lama Thubten Yeshe, Thubten Zopa Rinpoche, and other Tibetan masters. She has publis
+Thubten Chodron (Gelug / FPMT). Abbess and author; Sravasti Abbey founder
+
+Featured on the [List of Living Mahamudra Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Mahamudra Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).

@@ -34,6 +34,12 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - user-curated-dzogchen
+  - western
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - cross_tradition
+  - tibetan-teachers-roster
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

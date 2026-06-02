@@ -2,7 +2,7 @@
 id: keith-dowman
 name: Keith Dowman
 photo_url: ""
-born: null
+born: "1945"
 died: null
 status: living
 nationality: British
@@ -25,13 +25,15 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://keithdowman.net"
 online_teachings: true
 tags:
   - dzogchen
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - western
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

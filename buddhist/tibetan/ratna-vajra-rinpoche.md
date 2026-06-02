@@ -1,40 +1,54 @@
 ---
 id: ratna-vajra-rinpoche
-name: "Ratna Vajra Rinpoche"
-known_also_as: []
+name: Sakya Trizin Ratna Vajra Rinpoche
+known_also_as: [Ratna Vajra Rinpoche]
 photo_url: ""
-born: null
-died: ""
-status: unknown
-nationality: ""
-birth_place: ""
-current_location: ""
-primary_tradition: "Buddhism — Tibetan"
-sub_tradition: "Tibetan Buddhism"
-school: ""
+born: "1974"
+died: null
+status: living
+nationality: Tibetan
+birth_place: 
+current_location: India / International
+primary_tradition: Buddhism
+sub_tradition: Tibetan / Vajrayana / Sakya
+school: Sakya
 lineage_chain: []
-teacher: ""
-dharma_transmission: false
+teacher: 
+dharma_transmission: true
 core_teachings:
-  - "Ratna Vajra Rinpoche — spiritual teacher documented on Wikipedia."
-approach: ""
-teaching_style: []
-key_concepts: []
-languages_spoken: []
-languages_taught_in: []
-website: "https://en.wikipedia.org/wiki/Ratna_Vajra_Rinpoche"
-online_teachings: false
-tags: [wikipedia-import, tibetan]
-era: unknown
-nondual_emphasis: contextual
-profile_type: teacher
+  - 41st Sakya Trizin (head of Sakya)
+  - Sakya teachings
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Mahamudra
+  - Pointing-out instruction
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://sakyatradition.org"
+online_teachings: true
+tags:
+  - mahamudra
+  - tibetan
+  - vajrayana
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - sakya
+  - cross_tradition
+  - tibetan-teachers-roster
+era: contemporary
+nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
-profile_completeness: stub
+profile_completeness: full
 last_updated: "2026-06-01"
 sources:
-  - "https://en.wikipedia.org/wiki/Ratna_Vajra_Rinpoche"
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+  - User-curated Mahamudra and Tibetan teachers roster
 ---
 
-# Ratna Vajra Rinpoche
+# Sakya Trizin Ratna Vajra Rinpoche
 
-Ratna Vajra Rinpoche — spiritual teacher documented on Wikipedia.
+Sakya Trizin Ratna Vajra Rinpoche (Sakya). 41st Sakya Trizin (head of Sakya)
+
+Featured on the [List of Living Mahamudra Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Mahamudra Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).

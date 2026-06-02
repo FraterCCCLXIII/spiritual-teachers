@@ -1,13 +1,13 @@
 ---
 id: buddhist--theravada-index
 title: "Buddhism — Theravada"
-description: "39 teachers"
+description: "38 teachers"
 last_updated: "2026-06-01"
 ---
 
 # Buddhism — Theravada
 
-**39 teachers** &nbsp;|&nbsp; 🟢 22 living &nbsp;|&nbsp; ⚫ 17 historical
+**38 teachers** &nbsp;|&nbsp; 🟢 21 living &nbsp;|&nbsp; ⚫ 17 historical
 
 ---
 
@@ -66,10 +66,6 @@ last_updated: "2026-06-01"
 **Nationality:** American  
 **Website:** [https://jackkornfield.com/](https://jackkornfield.com/)  
 **Core teachings:** Insight meditation (Vipassana) in a Western psychological context; The integration of meditation and emotional healing  
-
-### [Jongkol Kittikachorn](./jongkol-kittikachorn.md)
-**Website:** [https://en.wikipedia.org/wiki/Jongkol_Kittikachorn](https://en.wikipedia.org/wiki/Jongkol_Kittikachorn)  
-**Core teachings:** Than Phu Ying Jongkol Kittikachorn (née Thanatrob; 14 January 1914 – 13 July 2012) was a prominent Thai first lady best   
 
 ### [Joseph Goldstein](./joseph-goldstein.md)
 **Born:** 1944  

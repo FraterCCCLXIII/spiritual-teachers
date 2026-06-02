@@ -80,6 +80,10 @@ tags:
   - science
   - wikipedia-import
   - region-nepal
+  - user-curated-dzogchen
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

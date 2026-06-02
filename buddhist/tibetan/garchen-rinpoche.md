@@ -2,7 +2,7 @@
 id: garchen-rinpoche
 name: Garchen
 photo_url: ""
-born: null
+born: "1936"
 died: null
 status: living
 nationality: Tibetan
@@ -34,6 +34,12 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-nepal
+  - user-curated-dzogchen
+  - kagyu
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - drikung
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

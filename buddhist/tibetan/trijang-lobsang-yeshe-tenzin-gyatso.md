@@ -1,40 +1,69 @@
 ---
 id: trijang-lobsang-yeshe-tenzin-gyatso
-name: "Trijang Lobsang Yeshe Tenzin Gyatso"
-known_also_as: []
-photo_url: ""
-born: null
-died: ""
-status: unknown
-nationality: ""
-birth_place: ""
-current_location: ""
-primary_tradition: "Buddhism — Tibetan"
-sub_tradition: "Tibetan Buddhism"
-school: ""
+name: Kyabje Trijang Rinpoche
+known_also_as: [Kyabje Trijang Dorje Chang, Trijang Lobsang Yeshe Tenzin Gyatso]
+photo_url: "https://www.rabten.eu/images/Trijang Dorje Chang.PNG"
+born: "1901"
+died: "1981"
+status: deceased
+nationality: Tibetan
+birth_place: 
+current_location: Tibet / India
+primary_tradition: Buddhism
+sub_tradition: Tibetan / Vajrayana / Gelug
+school: Gelug
 lineage_chain: []
-teacher: ""
-dharma_transmission: false
+teacher: 3rd Trijang Rinpoche; Junior Tutor of H.H. Dalai Lama
+dharma_transmission: true
 core_teachings:
-  - "The Third Trijang Rinpoche, Lobsang Yeshe Tenzin Gyatso (1901–1981) was a Gelugpa Lama and a direct disciple of Pabongkh"
-approach: ""
-teaching_style: []
-key_concepts: []
-languages_spoken: []
-languages_taught_in: []
-website: "https://en.wikipedia.org/wiki/Trijang_Lobsang_Yeshe_Tenzin_Gyatso"
-online_teachings: false
-tags: [wikipedia-import, tibetan]
-era: unknown
-nondual_emphasis: contextual
-profile_type: teacher
+  - At the time when Buddha was living his life as Prince Siddhartha in the palace of his father he made a request to tour his kingdom. On three occasions the king arranged visits for his son to various destinations in Magada, carefully preparing in advance every detail to make sure that his son would not encounter any unpleasant sights. Nevertheless on these three occasions Prince Siddhartha was confronted with sickness, old age and death. He asked his friend and charioteer, Channa, about the meaning of these unexpected sights and each time Channa replied with the appropriate answer, leading the Prince to a complete realisation of suffering. Filled with renunciation, the Prince secretly fled from the palace, leaving all his attendants and friends behind, with the exception of Channa and his horse who were the only ones allowed to accompany him.
+  - "After Buddha's enlightenment Channa became his disciple and attained the state of an Arhat. This closest friend of Buddha Shakyamuni continued to serve the Buddha's teachings in innumerable incarnations, repeatedly appearing as a key master for the pure continuation of the teachings."
+  - In India he emanated as the Arhat Madhughosha, as Master Vimala Shri, as Chandrakirti, as Shanta Rakshita, who founded Buddhism in Tibet and as Master Atisha, whose appearance in the year 1100 caused the faultless teachings of the Buddha to again be installed in Tibet.
+  - "Channa appeared in Tibet as the Kadampa Master Langri Tangpa and as the Sakya Master Jampel Dorje. As Je Tsongkhapa, known as the \"Jewel Ornament of the Sages of the Land of Snow\", he was the founder of the Gelug tradition or New Kadam lineage. The Eighth Karmapa Miky\u00f6 Dorje is known as one of his incarnations as well as the Nyingma Master Sur Ch\u00f6ying Rangdr\u00f6l. As the sixty-fourth successor of Je Tsongkhapa's throne he was known as Tri Jangchub Choephel, whose name in short form is Trijang and has remained with the line of the Trijang Rinpoches until this day."
+  - At the turn of this century he took birth as the 3rd Trijang Rinpoche, known as Kyabje Trijang Dorje Chang, the second tutor of His Holiness the 14th Dalai Lama. As it is well known, His Holiness Kyabje Trijang Dorje Chang was the foremost Tibetan Buddhist master of our time. Passing away in 1981 at the age of eighty-one, he followed in age as well as activities the exact example of the Enlightened Buddha. With his extraordinary method and capacity of teaching he fulfilled the purpose of countless beings through the teachings of the Buddha, particularly the lineage of Master Atisha and Je Tsongkhapa. All the great masters and followers of this tradition were brought up under his compassionate spiritual guidance. Most outstanding persons are amongst his disciples, like His Holiness the Dalai Lama, Yongzin Kyabje Ling Rinpoche, Kyabje Zong Rinpoche, and the founder of the Rabten monasteries, Kyabje Geshe Rabten Rinpoche.
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Gelug
+  - Lamrim
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://www.rabten.eu/TrijangDorjeChang_en.htm"
+online_teachings: true
+tags:
+  - gelug
+  - tibetan
+  - vajrayana
+  - rabten-transmission-list
+  - site-scrape
+  - gelug
+  - rabten
+  - rabten-transmission-list
+era: contemporary
+nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
-profile_completeness: stub
+profile_completeness: full
 last_updated: "2026-06-01"
 sources:
-  - "https://en.wikipedia.org/wiki/Trijang_Lobsang_Yeshe_Tenzin_Gyatso"
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+  - "https://www.rabten.eu/Transmission_en.htm"
+  - "https://www.rabten.eu/TrijangDorjeChang_en.htm"
+  - "https://www.rabten.eu/images/Trijang Dorje Chang.PNG"
 ---
 
-# Trijang Lobsang Yeshe Tenzin Gyatso
+# Kyabje Trijang Rinpoche
 
-The Third Trijang Rinpoche, Lobsang Yeshe Tenzin Gyatso (1901–1981) was a Gelugpa Lama and a direct disciple of Pabongkhapa Déchen Nyingpo. He succeeded Ling Rinpoche as the junior tutor of the 14th Dalai Lama when the Dalai Lama was nineteen years old. He was also a lama of many Gelug lamas who taught in the West including Zong Rinpoche, Geshe Rabten, Lama Yeshe, Kelsang Gyatso, and Lama Zopa Rinpoche. Trijang Rinpoche's oral teachings were recorded by Zimey Rinpoche in a book called the Yellow
+At the time when Buddha was living his life as Prince Siddhartha in the palace of his father he made a request to tour his kingdom. On three occasions the king arranged visits for his son to various destinations in Magada, carefully preparing in advance every detail to make sure that his son would not encounter any unpleasant sights. Nevertheless on these three occasions Prince Siddhartha was confronted with sickness, old age and death. He asked his friend and charioteer, Channa, about the meaning of these unexpected sights and each time Channa replied with the appropriate answer, leading the Prince to a complete realisation of suffering. Filled with renunciation, the Prince secretly fled from the palace, leaving all his attendants and friends behind, with the exception of Channa and his horse who were the only ones allowed to accompany him.
+
+After Buddha's enlightenment Channa became his disciple and attained the state of an Arhat. This closest friend of Buddha Shakyamuni continued to serve the Buddha's teachings in innumerable incarnations, repeatedly appearing as a key master for the pure continuation of the teachings.
+
+In India he emanated as the Arhat Madhughosha, as Master Vimala Shri, as Chandrakirti, as Shanta Rakshita, who founded Buddhism in Tibet and as Master Atisha, whose appearance in the year 1100 caused the faultless teachings of the Buddha to again be installed in Tibet.
+
+Channa appeared in Tibet as the Kadampa Master Langri Tangpa and as the Sakya Master Jampel Dorje. As Je Tsongkhapa, known as the "Jewel Ornament of the Sages of the Land of Snow", he was the founder of the Gelug tradition or New Kadam lineage. The Eighth Karmapa Mikyö Dorje is known as one of his incarnations as well as the Nyingma Master Sur Chöying Rangdröl. As the sixty-fourth successor of Je Tsongkhapa's throne he was known as Tri Jangchub Choephel, whose name in short form is Trijang and has remained with the line of the Trijang Rinpoches until this day.
+
+At the turn of this century he took birth as the 3rd Trijang Rinpoche, known as Kyabje Trijang Dorje Chang, the second tutor of His Holiness the 14th Dalai Lama. As it is well known, His Holiness Kyabje Trijang Dorje Chang was the foremost Tibetan Buddhist master of our time. Passing away in 1981 at the age of eighty-one, he followed in age as well as activities the exact example of the Enlightened Buddha. With his extraordinary method and capacity of teaching he fulfilled the purpose of countless beings through the teachings of the Buddha, particularly the lineage of Master Atisha and Je Tsongkhapa. All the great masters and followers of this tradition were brought up under his compassionate spiritual guidance. Most outstanding persons are amongst his disciples, like His Holiness the Dalai Lama, Yongzin Kyabje Ling Rinpoche, Kyabje Zong Rinpoche, and the founder of the Rabten monasteries, Kyabje Geshe Rabten Rinpoche.
+
+Featured on the [List of Living Gelug Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Gelug Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).
+
+Source: [Rabten Choeling transmission lineage](https://www.rabten.eu/Transmission_en.htm).

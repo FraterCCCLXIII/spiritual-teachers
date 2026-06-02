@@ -75,6 +75,13 @@ tags:
   - contemporary
   - wikipedia-import
   - region-nepal
+  - user-curated-dzogchen
+  - nyingma
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - kagyu
+  - cross_tradition
+  - tibetan-teachers-roster
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

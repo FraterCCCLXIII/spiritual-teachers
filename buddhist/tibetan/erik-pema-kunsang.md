@@ -2,7 +2,7 @@
 id: erik-pema-kunsang
 name: Erik Pema Kunsang
 photo_url: ""
-born: null
+born: "1951"
 died: null
 status: living
 nationality: Danish
@@ -26,7 +26,7 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://lotsawahouse.org"
 online_teachings: true
 tags:
   - dzogchen
@@ -34,6 +34,11 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - user-curated-dzogchen
+  - western
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

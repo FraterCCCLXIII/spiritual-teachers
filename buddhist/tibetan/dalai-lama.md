@@ -1,7 +1,7 @@
 ---
 id: dalai-lama
 name: Dalai Lama
-photo_url: ""
+photo_url: "https://fpmt.org/wp-content/uploads/teachers/hhdl-draft/20170103_HH_Dalai_Lama_IG5A0401-2_NP.jpg"
 born: "1935"
 died: null
 status: living
@@ -32,6 +32,14 @@ tags:
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - gelug
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - cross_tradition
+  - tibetan-teachers-roster
+  - fpmt-teachers-list
+  - site-scrape
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

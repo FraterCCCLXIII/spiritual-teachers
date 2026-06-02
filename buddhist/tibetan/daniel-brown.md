@@ -2,7 +2,7 @@
 id: daniel-brown
 name: Daniel Brown
 photo_url: ""
-born: null
+born: "1947"
 died: ""
 status: deceased
 nationality: American
@@ -33,6 +33,8 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - user-curated-dzogchen
+  - western
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

@@ -1,7 +1,7 @@
 ---
 id: index
 title: Spiritual Teachers — Master Index
-description: "Comprehensive database of 1778 spiritual teachers — nondual, Buddhist, Zen, Sufi, Christian Mysticism and more."
+description: "Comprehensive database of 1682 spiritual teachers — nondual, Buddhist, Zen, Sufi, Christian Mysticism and more."
 last_updated: "2026-06-01"
 ---
 
@@ -16,18 +16,46 @@ last_updated: "2026-06-01"
 
 ## Browse by Tradition
 
-- [Advaita Vedanta & Hindu Nondual](./advaita-vedanta/index.md) — **354** teachers (52 living)
-- [Buddhism — Theravada](./buddhist/theravada/index.md) — **39** teachers (13 living)
+- [Advaita Vedanta & Hindu Nondual](./advaita-vedanta/index.md) — **253** teachers (51 living)
+- [Buddhism — Theravada](./buddhist/theravada/index.md) — **38** teachers (13 living)
 - [Buddhism — Zen & Chan (Western)](./buddhist/zen/index.md) — **249** teachers (216 living)
-- [Buddhism — Tibetan & Vajrayana](./buddhist/tibetan/index.md) — **560** teachers (104 living)
+- [Buddhism — Tibetan & Vajrayana](./buddhist/tibetan/index.md) — **603** teachers (207 living)
 - [Buddhism — Mahayana](./buddhist/mahayana/index.md) — **26** teachers (3 living)
-- [Contemporary Nondual (Western)](./contemporary-nondual/index.md) — **137** teachers (130 living)
+- [Contemporary Nondual (Western)](./contemporary-nondual/index.md) — **136** teachers (129 living)
 - [Taoism](./taoism/index.md) — **6** teachers (2 living)
 - [Sufism](./sufism/index.md) — **14** teachers (6 living)
 - [Christian Mysticism](./christian-mysticism/index.md) — **16** teachers (3 living)
-- [Other Traditions](./other-traditions/index.md) — **198** teachers (54 living)
-- [New Age](./new-age/index.md) — **101** teachers (65 living)
+- [Other Traditions](./other-traditions/index.md) — **175** teachers (53 living)
+- [New Age](./new-age/index.md) — **88** teachers (52 living)
 - [Spiritual Influencers](./spiritual-influencers/index.md) — **78** teachers (68 living)
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
 
 ---
 

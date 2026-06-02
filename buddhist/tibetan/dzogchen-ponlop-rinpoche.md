@@ -32,6 +32,12 @@ tags:
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - kagyu
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - cross_tradition
+  - tibetan-teachers-roster
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

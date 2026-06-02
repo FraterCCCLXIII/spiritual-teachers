@@ -1,15 +1,13 @@
 ---
 id: buddhist--tibetan-index
 title: "Buddhism — Tibetan & Vajrayana"
-description: "559 teachers"
+description: "597 teachers"
 last_updated: "2026-06-01"
 ---
 
 # Buddhism — Tibetan & Vajrayana
 
-**559 teachers** &nbsp;|&nbsp; 🟢 481 living &nbsp;|&nbsp; ⚫ 78 historical
-
-**Curated lists:** [List of Well-Known Dzogchen Teachers](./dzogchen-teachers-list.md) — 102 teachers from [Mandalas Life](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/)
+**597 teachers** &nbsp;|&nbsp; 🟢 517 living &nbsp;|&nbsp; ⚫ 80 historical
 
 ---
 
@@ -30,15 +28,16 @@ last_updated: "2026-06-01"
 ### [34th Menri Trizin](./34th-menri-trizin.md)
 **Born:** 1972  
 **Nationality:** Tibetan  
+**Website:** [https://menri.org](https://menri.org)  
 **Core teachings:** Bön spiritual leadership; Menri Monastery abbotship  
-
-### [70,000 Character Petition](./70-000-character-petition.md)
-**Website:** [https://en.wikipedia.org/wiki/70%2C000_Character_Petition](https://en.wikipedia.org/wiki/70%2C000_Character_Petition)  
-**Core teachings:** 70,000 Character Petition — spiritual teacher documented on Wikipedia.  
 
 ### [A. N. D. Haksar](./a-n-d-haksar.md)
 **Website:** [https://en.wikipedia.org/wiki/A._N._D._Haksar](https://en.wikipedia.org/wiki/A._N._D._Haksar)  
 **Core teachings:** Aditya Narayan Dhairyasheel Haksar (born 3 December 1933) is a translator of Sanskrit classics into English. Born in Gwa  
+
+### [Aaron Stern](./aaron-stern.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Aaron Stern is a key faculty member at Namchak, playing a vital role in the development and stewardship of our Sangha Strand, which is integrated into all of our programs and our Sangha at large. The Three Jewels\u2014Buddha, Dharma, and Sangha\u2014are central to the Buddhist path. While all three are essential, at Namchak we emphasize the jewel of Sangha, cultivating spaces where people can come together, form meaningful connections, and engage in deep, harmonious practice. Aaron strongly supports this focus, providing guidance, practices, and frameworks for learning as a practice for personal and collective awakening. A musician, teacher, and internationally recognized consultant on learning, Aaron is the president and founder of the Academy for the Love of Learning\u00ae, an organization dedicated to reimagining learning as a lifelong journey of transformation. Aaron first envisioned the Academy during the early 1980s while serving as Dean of the American Conservatory of Music in Chicago, where he pioneered experiential learning programs that received national recognition. During this time, he connected with the legendary conductor and composer Leonard Bernstein, who was inspired by Aaron\u2019s vision of learning as a liberating force. Over the following decade, Bernstein and Aaron became close friends and collaborators: Aaron provided Bernstein with new insights into his own life journey, and Bernstein offered Aaron key support for his vision of an institute dedicated to awakening the natural love of learning in all people, fostering greater meaning, well-being, and collective awakening. In 1998, Aaron founded the Academy, which is located on a beautiful campus in Santa Fe, New Mexico. Here, Aaron works with Academy faculty and staff to design innovative curricula, learning experiences, initiatives, and projects that nurture each person\u2019s innate Learning Spirit, awaken deeper awareness, and inspire meaningful engagement with the world. Aaron also teaches and consults internationally and is a Fellow and Board Member of the Mind & Life Institute, co-founded by His Holiness the Dalai Lama, where he contributes to the global conversation on contemplative education and the intersection of science and wisdom traditions. Along with this wealth of experience, Aaron brings to Namchak his heart-centered wisdom and a commitment to profound transformation, supporting students and facilitators to cultivate engaged awareness, connection, and compassionate action. He has mentored Namchak facilitators and staff in the Academy\u2019s methodologies. and in partnership with Lama Tsomo, co-designed the Ancient Wisdom Engaged (AWE) program, in which he still serves as a guiding teacher for students as they integrate Tibetan Buddhist practices with Engaged Awareness in Action. He also co-teaches Namchak\u2019s Waking Up in Community retreat, offering insights into collective awakening, and shares his Clearing the Lens framework with the Namchak Sangha through various courses. Aaron is a Compassion in Action\u00ae Network faculty member, dedicated to nurturing the next generation of mindful leaders.  
 
 ### [Abhayakaragupta](./abhayakaragupta.md)
 **Website:** [https://en.wikipedia.org/wiki/Abhayakaragupta](https://en.wikipedia.org/wiki/Abhayakaragupta)  
@@ -61,21 +60,20 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Alexander_Berzin_%28scholar%29](https://en.wikipedia.org/wiki/Alexander_Berzin_%28scholar%29)  
 **Core teachings:** Alexander Berzin (scholar) — spiritual teacher documented on Wikipedia.  
 
-### [An Open Heart (book)](./an-open-heart.md)
-**Website:** [https://en.wikipedia.org/wiki/An_Open_Heart_%28book%29](https://en.wikipedia.org/wiki/An_Open_Heart_%28book%29)  
-**Core teachings:** An Open Heart (book) — spiritual teacher documented on Wikipedia.  
-
 ### [Anam Thubten](./anam-thubten.md)
+**Born:** 1958  
 **Nationality:** Tibetan  
 **Website:** [https://dharmata.org/](https://dharmata.org/)  
 **Core teachings:** Direct awareness meditation; No-self and emptiness  
 
-### [Ancient Wisdom, Modern World](./ancient-wisdom-modern-world.md)
-**Website:** [https://en.wikipedia.org/wiki/Ancient_Wisdom%2C_Modern_World](https://en.wikipedia.org/wiki/Ancient_Wisdom%2C_Modern_World)  
-**Core teachings:** Ancient Wisdom, Modern World — spiritual teacher documented on Wikipedia.  
+### [Andy Karr](./andy-karr.md)
+**Nationality:** Tibetan  
+**Website:** [https://nalandabodhi.org](https://nalandabodhi.org)  
+**Core teachings:** Senior Nalandabodhi teacher; Kagyu / Nyingma teachings  
 
 ### [Anyen Rinpoche](./anyen-rinpoche.md)
 **Nationality:** Tibetan  
+**Website:** [https://anyenrinpoche.com](https://anyenrinpoche.com)  
 **Core teachings:** Longchen Nyingthig lineage; Dzogchen yogic training  
 
 ### [Aria Das](./aria-das.md)
@@ -104,14 +102,6 @@ last_updated: "2026-06-01"
 **Website:** [https://www.alanwallace.org/](https://www.alanwallace.org/)  
 **Core teachings:** Shamatha and contemplative science; Buddhism and neuroscience dialogue  
 
-### [Beyond Our Differences](./beyond-our-differences.md)
-**Website:** [https://en.wikipedia.org/wiki/Beyond_Our_Differences](https://en.wikipedia.org/wiki/Beyond_Our_Differences)  
-**Core teachings:** Beyond Our Differences is a 2008 documentary film.  
-
-### [Beyond Religion: Ethics for a Whole World](./beyond-religion-ethics-for-a-whole-world.md)
-**Website:** [https://en.wikipedia.org/wiki/Beyond_Religion%3A_Ethics_for_a_Whole_World](https://en.wikipedia.org/wiki/Beyond_Religion%3A_Ethics_for_a_Whole_World)  
-**Core teachings:** Beyond Religion: Ethics for a Whole World is a 2011 book by the 14th Dalai Lama. It is about the use of secular ethics i  
-
 ### [Bhakha Tulku](./bhakha-tulku.md)
 **Born:** 1944  
 **Nationality:** Tibetan  
@@ -124,14 +114,6 @@ last_updated: "2026-06-01"
 ### [Bidia Dandaron](./bidia-dandaron.md)
 **Website:** [https://en.wikipedia.org/wiki/Bidia_Dandaron](https://en.wikipedia.org/wiki/Bidia_Dandaron)  
 **Core teachings:** Bidia Dandarovich Dandaron (Russian: Бидия Дандарович Дандарон; 1914–1974), religious name Chitta-Vajra (Russian: Читта-  
-
-### [Black Crown](./black-crown.md)
-**Website:** [https://en.wikipedia.org/wiki/Black_Crown](https://en.wikipedia.org/wiki/Black_Crown)  
-**Core teachings:** Black Crown — spiritual teacher documented on Wikipedia.  
-
-### [Bob Thurman](./robert-thurman.md)
-**Website:** [https://bobthurman.com/](https://bobthurman.com/)  
-**Core teachings:** First Westerner ordained by the Dalai Lama; leading American expert on Tibetan Buddhism.  
 
 ### [Bogd Khan](./bogd-khan.md)
 **Website:** [https://en.wikipedia.org/wiki/Bogd_Khan](https://en.wikipedia.org/wiki/Bogd_Khan)  
@@ -149,6 +131,12 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Chadrel_Rinpoche](https://en.wikipedia.org/wiki/Chadrel_Rinpoche)  
 **Core teachings:** Chadrel Rinpoche (Tibetan: བྱ་བྲལ་རིན་པོ་ཆེ་, Wylie: bya bral rin po che) was born in 1939 in Shigatse, Tibet. He was al  
 
+### [Chagdud Khadro](./chagdud-khadro.md)
+**Born:** 1949  
+**Nationality:** Tibetan  
+**Website:** [https://chagdudgonpa.org](https://chagdudgonpa.org)  
+**Core teachings:** Wife of Chagdud Tulku; leads Chagdud Gonpa centers; Nyingma teachings  
+
 ### [Chagdud Tulku Rinpoche](./chagdud-tulku-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Chagdud_Tulku_Rinpoche](https://en.wikipedia.org/wiki/Chagdud_Tulku_Rinpoche)  
 **Core teachings:** Chagdud Tulku (Tibetan: ལྕགས་མདུད་, Wylie: lcags mdud, 1930–2002) was a Tibetan teacher of the Nyingma school of Vajraya  
@@ -158,7 +146,9 @@ last_updated: "2026-06-01"
 **Core teachings:** Dudjom Lingpa lineage; Longsal Ling dharma center  
 
 ### [Chamtrul Rinpoche](./chamtrul-rinpoche.md)
+**Born:** 1971  
 **Nationality:** Tibetan  
+**Website:** [https://chamtrul.com](https://chamtrul.com)  
 **Core teachings:** Sutra, Tantra, and philosophy; Non-violence and inner peace  
 
 ### [Chandragomin](./chandragomin.md)
@@ -180,10 +170,6 @@ last_updated: "2026-06-01"
 ### [Chatral Sangye Dorje](./chatral-sangye-dorje.md)
 **Website:** [https://en.wikipedia.org/wiki/Chatral_Sangye_Dorje](https://en.wikipedia.org/wiki/Chatral_Sangye_Dorje)  
 **Core teachings:** Chatral Sangye Dorje Rinpoche (Tibetan: བྱ་བྲལ་སངས་རྒྱས་རྡོ་རྗེ་, Wylie: bya-bral sangs-rgyas rdo-rje, \"Enlightened Inde  
-
-### [Chetsang Rinpoche](./chetsang-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Chetsang_Rinpoche](https://en.wikipedia.org/wiki/Chetsang_Rinpoche)  
-**Core teachings:** Chetsang Rinpoche — spiritual teacher documented on Wikipedia.  
 
 ### [Chime Rinpoche](./chime-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Chime_Rinpoche](https://en.wikipedia.org/wiki/Chime_Rinpoche)  
@@ -223,12 +209,10 @@ last_updated: "2026-06-01"
 **Core teachings:** Chökyi Gyeltshen (Standard Tibetan: ཆོས་ཀྱི་རྒྱལ་མཚན, (Wylie: chos kyi rgyal mtshan)) (1402–1473)  was a Tibetan spiritu  
 
 ### [Chökyi Nyima Rinpoche](./chokyi-nyima-rinpoche.md)
+**Born:** 1951  
 **Nationality:** Tibetan  
+**Website:** [https://shedrub.org](https://shedrub.org)  
 **Core teachings:** Ka-Nying Shedrub Ling abbotship; Dzogchen and Mahamudra integration  
-
-### [Common Ground Project](./common-ground-project.md)
-**Website:** [https://en.wikipedia.org/wiki/Common_Ground_Project](https://en.wikipedia.org/wiki/Common_Ground_Project)  
-**Core teachings:** Common Ground Project — spiritual teacher documented on Wikipedia.  
 
 ### [Crazy Shagdar](./crazy-shagdar.md)
 **Website:** [https://en.wikipedia.org/wiki/Crazy_Shagdar](https://en.wikipedia.org/wiki/Crazy_Shagdar)  
@@ -252,21 +236,9 @@ last_updated: "2026-06-01"
 **Website:** [https://www.dalailama.com/](https://www.dalailama.com/)  
 **Core teachings:** Compassion and nonviolence; Madhyamaka and Dzogchen  
 
-### [Dalai Lama Center for Peace and Education](./dalai-lama-center-for-peace-and-education.md)
-**Website:** [https://en.wikipedia.org/wiki/Dalai_Lama_Center_for_Peace_and_Education](https://en.wikipedia.org/wiki/Dalai_Lama_Center_for_Peace_and_Education)  
-**Core teachings:** Dalai Lama Center for Peace and Education — spiritual teacher documented on Wikipedia.  
-
-### [Dalai Lama's escape from China](./dalai-lamas-escape-from-china.md)
-**Website:** [https://en.wikipedia.org/wiki/Dalai_Lama%27s_escape_from_China](https://en.wikipedia.org/wiki/Dalai_Lama%27s_escape_from_China)  
-**Core teachings:** Dalai Lama's escape from China — spiritual teacher documented on Wikipedia.  
-
 ### [Damba Ayusheev](./damba-ayusheev.md)
 **Website:** [https://en.wikipedia.org/wiki/Damba_Ayusheev](https://en.wikipedia.org/wiki/Damba_Ayusheev)  
 **Core teachings:** Damba Badmaevich Ayusheev (born 1 September 1962) is a Russian Vajrayana Buddhist monk who is the 24th and incumbent Pan  
-
-### [Dambyn Chagdarjav](./dambyn-chagdarjav.md)
-**Website:** [https://en.wikipedia.org/wiki/Dambyn_Chagdarjav](https://en.wikipedia.org/wiki/Dambyn_Chagdarjav)  
-**Core teachings:** Dambyn Chagdarjav (Mongolian: Дамбын Чагдаржав; 1880 – August 31, 1922) was a Mongolian revolutionary and one of the “fi  
 
 ### [Dashi-Dorzho Itigilov](./dashi-dorzho-itigilov.md)
 **Website:** [https://en.wikipedia.org/wiki/Dashi-Dorzho_Itigilov](https://en.wikipedia.org/wiki/Dashi-Dorzho_Itigilov)  
@@ -292,6 +264,10 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Dharmapala_Raksita](https://en.wikipedia.org/wiki/Dharmapala_Raksita)  
 **Core teachings:** Dharmapala Raksita — spiritual teacher documented on Wikipedia.  
 
+### [Dieter Kratzer](./dieter-kratzer--tara-mandala-center.md)
+**Website:** [https://fpmt.org/centers/germany/](https://fpmt.org/centers/germany/)  
+**Core teachings:** Dieter Kratzer. FPMT Resident Teacher at FPMT.  
+
 ### [Diki Tsering](./diki-tsering.md)
 **Website:** [https://en.wikipedia.org/wiki/Diki_Tsering](https://en.wikipedia.org/wiki/Diki_Tsering)  
 **Core teachings:** Diki Tsering — spiritual teacher documented on Wikipedia.  
@@ -308,10 +284,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Dodrupchen_Jigme_Trinle_Ozer](https://en.wikipedia.org/wiki/Dodrupchen_Jigme_Trinle_Ozer)  
 **Core teachings:** Dodrupchen Jikmé Trinlé Özer (Tibetan: རྡོ་གྲུབ་ཆེན་འཇིགས་མེད་ཕྲིན་ལས་འོད་ཟེར, Wylie: rdo grub chen ‘jigs med phrin las   
 
-### [Dogsomyn Bodoo](./dogsomyn-bodoo.md)
-**Website:** [https://en.wikipedia.org/wiki/Dogsomyn_Bodoo](https://en.wikipedia.org/wiki/Dogsomyn_Bodoo)  
-**Core teachings:** Dogsomyn Bodoo (1885–1922) was a prominent early 20th century Mongolian politician who was one of the founding members o  
-
 ### [Dolpopa Sherab Gyaltsen](./dolpopa-sherab-gyaltsen.md)
 **Website:** [https://en.wikipedia.org/wiki/Dolpopa_Sherab_Gyaltsen](https://en.wikipedia.org/wiki/Dolpopa_Sherab_Gyaltsen)  
 **Core teachings:** Dölpopa Shérap Gyeltsen (Tibetan: དོལ་པོ་པ་ཤེས་རབ་རྒྱལ་མཚན་, Wylie: dol po pa shes rab rgyal mtshan) (1292–1361), known   
@@ -319,6 +291,16 @@ last_updated: "2026-06-01"
 ### [Domo Geshe Rinpoche](./domo-geshe-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Domo_Geshe_Rinpoche](https://en.wikipedia.org/wiki/Domo_Geshe_Rinpoche)  
 **Core teachings:** Domo Geshe Rinpoche (1866-1936) is said to have been Shariputra, the Mahadsiddha Gayadhara, Dharmashri, Munijnana, Tönmi  
+
+### [Dorlop Choenyi Sangmo](./dorlop-choenyi-sangmo.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Dorlop Choenyi Sangmo is a Tibetan Buddhist nun and an esteemed Vajra Master (Dorje Lopön) in the Namchak lineage. With decades of rigorous training, including two intensive three-year retreats, she embodies deep spiritual commitment and expertise in Buddhist philosophy, ritual, and meditation. Born in a farming village in Shikatse, Central Tibet, Dorlop’s devotion to the Dharma emerged at an early age, despite familial and societal obstacles. As a child, she secretly studied dharma texts while working in the fields, nurturing an unshakable aspiration to take monastic vows. At 23, facing religious persecution, she courageously fled Tibet, enduring a harrowing 10-day journey on foot through the Himalayas to reach Nepal. Once in Nepal, she joined Tulku Sangak Rinpoche’s Turquoise Leaf Monastery, where her deep study and practice flourished. She later moved to Siliguri, India, to complete further studies and monastic training. Over time, she took on various roles, from monastery worker to chant leader and, eventually, a teacher, guiding up to three daily classes. Dorlop completed her first three-year retreat at 30, a transformative period of intensive meditation and practice. She later served as the Vajra Master for her second three-year retreat, an honor reflecting her mastery of the teachings and her ability to guide others through the profound depths of retreat practice. Following retreat training, she continued studying, teaching, and performing ceremonial duties at Turquoise Leaf Monastery and Namdroling Monastery for seven years. In 2023, she relocated to Montana to support establishing the Namchak Three-Year Retreat. Currently, Dorlop is focused on deepening her personal practice and learning English while residing in Missoula, Montana. She is dedicated to helping create a strong foundation for retreatants at the Namchak Retreat Ranch and continues to serve as a guiding presence in the sangha. Her journey—marked by unwavering perseverance, profound devotion, and a deep well of wisdom—inspires practitioners navigating the Buddhist path.  
+
+### [Dr. Reggie Ray](./reginald-ray.md)
+**Born:** 1941  
+**Nationality:** American  
+**Website:** [https://drreggierey.com](https://drreggierey.com)  
+**Core teachings:** Dharma Ocean founder; Mahamudra and somatic Vajrayana; Kagyu / Nyingma teachings  
 
 ### [Drakpa Changchub](./drakpa-changchub.md)
 **Website:** [https://en.wikipedia.org/wiki/Drakpa_Changchub](https://en.wikipedia.org/wiki/Drakpa_Changchub)  
@@ -328,9 +310,11 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Drakpa_Jungne](https://en.wikipedia.org/wiki/Drakpa_Jungne)  
 **Core teachings:** Drakpa Jungne — spiritual teacher documented on Wikipedia.  
 
-### [Drikungpa](./drikungpa.md)
-**Website:** [https://en.wikipedia.org/wiki/Drikungpa](https://en.wikipedia.org/wiki/Drikungpa)  
-**Core teachings:** The Drikungpa, or more formally the Drikung Kyabgön, is the head of the Drikung Kagyu, a sub-school of the Kagyu (བཀའ་བར  
+### [Drikung Kyabgon Chetsang Rinpoche](./chetsang-rinpoche.md)
+**Born:** 1938  
+**Nationality:** Tibetan  
+**Website:** [https://drikung.org](https://drikung.org)  
+**Core teachings:** Head of Drikung Kagyu; Drikung Kagyu teachings  
 
 ### [Drogön Chögyal Phagpa](./drogon-chogyal-phagpa.md)
 **Website:** [https://en.wikipedia.org/wiki/Drog%C3%B6n_Ch%C3%B6gyal_Phagpa](https://en.wikipedia.org/wiki/Drog%C3%B6n_Ch%C3%B6gyal_Phagpa)  
@@ -340,13 +324,14 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Dromt%C3%B6n](https://en.wikipedia.org/wiki/Dromt%C3%B6n)  
 **Core teachings:** Dromtön, Drom Tonpa or Dromtönpa Gyelwé Jungné (Tibetan: འབྲོམ་སྟོན་པ་རྒྱལ་བའི་འབྱུང་གནས་, 1004 or 1005–1064) was the ch  
 
+### [Drubwang Rinpoche (Khenchen Konchok Gyaltsen)](./khenchen-konchok-gyaltsen.md)
+**Nationality:** Tibetan  
+**Website:** [https://threeriverstibetancc.org](https://threeriverstibetancc.org)  
+**Core teachings:** Drikung master; Three Rivers Tibetan Culture Center; Drikung Kagyu teachings  
+
 ### [Drupon Thinley Ningpo](./drupon-thinley-ningpo.md)
 **Nationality:** Tibetan  
 **Core teachings:** Drikung Kagyu Mahamudra; Drupon retreat mastery  
-
-### [Dudjom Jigdral Yeshe Dorje](./dudjom-jigdral-yeshe-dorje.md)
-**Website:** [https://en.wikipedia.org/wiki/Dudjom_Jigdral_Yeshe_Dorje](https://en.wikipedia.org/wiki/Dudjom_Jigdral_Yeshe_Dorje)  
-**Core teachings:** Kyabje Dudjom Rinpoche Jigdral Yeshe Dorje (Tibetan: བདུད་འཇོམས་འཇིགས་བྲལ་ཡེ་ཤེས་རྡོ་རྗེ།, Wylie: bdud 'joms 'jigs bral   
 
 ### [Dudjom Lingpa](./dudjom-lingpa.md)
 **Website:** [https://en.wikipedia.org/wiki/Dudjom_Lingpa](https://en.wikipedia.org/wiki/Dudjom_Lingpa)  
@@ -369,6 +354,7 @@ last_updated: "2026-06-01"
 **Core teachings:** Dudjom Tersar drupchen; Vajrakilaya and Tröma Nakmo  
 
 ### [Dzigar Kongtrul Rinpoche](./dzigar-kongtrul-rinpoche.md)
+**Born:** 1964  
 **Nationality:** Tibetan  
 **Website:** [https://www.mangalashribhuti.org/](https://www.mangalashribhuti.org/)  
 **Core teachings:** Longchen Nyingtik lineage; Tsewa and compassionate warrior training  
@@ -402,25 +388,23 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Elio_Guarisco](https://en.wikipedia.org/wiki/Elio_Guarisco)  
 **Core teachings:** Elio Guarisco (August 5, 1954 - November 27, 2020) was an Italian writer, translator, Tibetan Buddhist scholar, and Dzog  
 
+### [Eliza Bishop](./eliza.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Eliza was introduced to yoga in 2002 while completing her academic degrees at Carnegie Mellon and Oxford Universities. Grateful for the relief from chronic back pain, Eliza grew to appreciate the insight yoga offers into the connections between physical, mental, and emotional patterns and its value as a tool for developing the mind. This made her ripe to begin her formal Buddhist path in 2007, which led her to study for years in India, Nepal, and Europe with numerous teachers, primarily His Holiness the Sakya Trinzin the 41 st, and Her Eminence Jetsun Kushok Chimey Luding Rinpoche. At present, she has done years of cumulative meditation retreat and is an authorized Kum Nye Facilitator via the Nyingma Institute. She is also an internationally certified Iyengar Yoga Instructor. Eliza is the copyeditor and proofreader for the Namchak Translation Committee, and she is grateful, beyond words, to be connected to Gochen Tulku Sangnak Rinpoche and his vast vision. As a Kum Nye facilitator, her focus is on the inner healing and greater well-being that naturally occurs by expanding one’s ability to be fully embodied and present. She says, “Kum Nye is like magic you put into your body that unfolds through time.”  
+
+### [Elizabeth Mattis Namgyel](./elizabeth-mattis-namgyel.md)
+**Website:** [https://elizabethnamgyel.com](https://elizabethnamgyel.com)  
+**Core teachings:** Author of The Power of an Open Question; teaches in Dzigar Kongtrul's lineage; Nyingma / Kagyu Western teacher Dzogchen transmission  
+
 ### [Erdne Ombadykow](./erdne-ombadykow.md)
 **Website:** [https://en.wikipedia.org/wiki/Erdne_Ombadykow](https://en.wikipedia.org/wiki/Erdne_Ombadykow)  
 **Core teachings:** Erdne Ombadykow — spiritual teacher documented on Wikipedia.  
 
 ### [Erik Pema Kunsang](./erik-pema-kunsang.md)
+**Born:** 1951  
 **Nationality:** Danish  
+**Website:** [https://lotsawahouse.org](https://lotsawahouse.org)  
 **Core teachings:** Nyingma text translation; Rangjung Yeshe publications  
-
-### [Fossil Fuel Non-Proliferation Treaty Initiative](./fossil-fuel-non-proliferation-treaty-initiative.md)
-**Website:** [https://en.wikipedia.org/wiki/Fossil_Fuel_Non-Proliferation_Treaty_Initiative](https://en.wikipedia.org/wiki/Fossil_Fuel_Non-Proliferation_Treaty_Initiative)  
-**Core teachings:** Fossil Fuel Non-Proliferation Treaty Initiative — spiritual teacher documented on Wikipedia.  
-
-### [Foundation for Universal Responsibility of His Holiness the Dalai Lama](./foundation-for-universal-responsibility-of-his-holiness-the-dalai-lama.md)
-**Website:** [https://en.wikipedia.org/wiki/Foundation_for_Universal_Responsibility_of_His_Holiness_the_Dalai_Lama](https://en.wikipedia.org/wiki/Foundation_for_Universal_Responsibility_of_His_Holiness_the_Dalai_Lama)  
-**Core teachings:** Foundation for Universal Responsibility of His Holiness the Dalai Lama — spiritual teacher documented on Wikipedia.  
-
-### [Freedom in Exile](./freedom-in-exile.md)
-**Website:** [https://en.wikipedia.org/wiki/Freedom_in_Exile](https://en.wikipedia.org/wiki/Freedom_in_Exile)  
-**Core teachings:** Freedom in Exile — spiritual teacher documented on Wikipedia.  
 
 ### [Ganden Phodrang](./ganden-phodrang.md)
 **Website:** [https://en.wikipedia.org/wiki/Ganden_Phodrang](https://en.wikipedia.org/wiki/Ganden_Phodrang)  
@@ -441,6 +425,7 @@ last_updated: "2026-06-01"
 ### [Gangteng Tulku](./gangteng-tulku.md)
 **Born:** 1955  
 **Nationality:** Bhutanese  
+**Website:** [https://yeshekhorlo.com](https://yeshekhorlo.com)  
 **Core teachings:** Pema Lingpa treasure lineage; Dzogchen transmission  
 
 ### [Garab Dorje](./garab-dorje.md)
@@ -452,6 +437,7 @@ last_updated: "2026-06-01"
 **Core teachings:** Dudjom New Treasure Lineage; Vajrakilaya and Tröma Nakmo  
 
 ### [Garchen](./garchen-rinpoche.md)
+**Born:** 1936  
 **Nationality:** Tibetan  
 **Website:** [https://www.garchen.net/](https://www.garchen.net/)  
 **Core teachings:** Drikung Kagyu devotion practice; Dzogchen Yangzab  
@@ -468,59 +454,272 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Gend%C3%BCn_Rinchen](https://en.wikipedia.org/wiki/Gend%C3%BCn_Rinchen)  
 **Core teachings:** Geshey Gendün Rinchen (Tibetan: དགེ་འདུན་རིན་ཆེན་, Wylie: dge vdun rin chen, 1926–1997) was the 69th Je Khenpo of Bhutan  
 
-### [Geshe](./geshe.md)
-**Website:** [https://en.wikipedia.org/wiki/Geshe](https://en.wikipedia.org/wiki/Geshe)  
-**Core teachings:** Geshe — spiritual teacher documented on Wikipedia.  
-
 ### [Geshe Acharya Thubten Loden](./geshe-acharya-thubten-loden.md)
 **Website:** [https://en.wikipedia.org/wiki/Geshe_Acharya_Thubten_Loden](https://en.wikipedia.org/wiki/Geshe_Acharya_Thubten_Loden)  
 **Core teachings:** Geshe Acharya Thubten Loden — spiritual teacher documented on Wikipedia.  
+
+### [Geshe Chodak](./chodak--khachoe-ghakyil-nunnery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kgn](https://fpmt.org/centers/nepal/#kgn)  
+**Core teachings:** Geshe Chodak. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Dakpa Jampa](./dakpa-jampa--ganden-tendar-ling.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/russia/](https://fpmt.org/centers/russia/)  
+**Core teachings:** Geshe Dakpa Jampa. FPMT Resident Teacher at FPMT.  
 
 ### [Geshe Dangsong Namgyal](./geshe-dangsong-namgyal.md)
 **Nationality:** Tibetan  
 **Website:** [https://kunsanggar.org/](https://kunsanggar.org/)  
 **Core teachings:** Pure Bön Dzogchen; Kunsang Gar teachings  
 
+### [Geshe Drakpa Tsundue](./drakpa-tsundue--kalachakra-centre.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/france/](https://fpmt.org/centers/france/)  
+**Core teachings:** Geshe Drakpa Tsundue. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Gelek Chodha](./gelek-chodha--kadampa-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/usa/#kdc](https://fpmt.org/centers/usa/#kdc)  
+**Core teachings:** Geshe Gelek Chodha. FPMT Resident Teacher at FPMT.  
+
 ### [Geshe Gyeltsen](./geshe-gyeltsen.md)
 **Website:** [https://en.wikipedia.org/wiki/Geshe_Gyeltsen](https://en.wikipedia.org/wiki/Geshe_Gyeltsen)  
 **Core teachings:** Geshe Gyeltsen — spiritual teacher documented on Wikipedia.  
+
+### [Geshe Jampa Gelek](./jampa-gelek--istituto-lama-tzong-khapa.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/italy/](https://fpmt.org/centers/italy/)  
+**Core teachings:** Geshe Jampa Gelek. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Jampa Rigzin](./jampa-rigzin--kopan-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kop](https://fpmt.org/centers/nepal/#kop)  
+**Core teachings:** Geshe Jampa Rigzin. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Jampa Sonam](./jampa-sonam--jinsui-farlin.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/taiwan/](https://fpmt.org/centers/taiwan/)  
+**Core teachings:** Geshe Jampa Sonam. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Jampa Tharchin](./jampa-tharchin--chandrakirti-centre.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/new-zealand/](https://fpmt.org/centers/new-zealand/)  
+**Core teachings:** Geshe Jampa Tharchin. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Jampa Tsondu](./jampa-tsondu--losang-dragpa-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/malaysia/](https://fpmt.org/centers/malaysia/)  
+**Core teachings:** Geshe Jampa Tsondu. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Jamphel Gyaltsen](./jamphel-gyaltsen--nalanda-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/france/](https://fpmt.org/centers/france/)  
+**Core teachings:** Geshe Jamphel Gyaltsen. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Jinpa](./jinpa--khachoe-ghakyil-nunnery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kgn](https://fpmt.org/centers/nepal/#kgn)  
+**Core teachings:** Geshe Jinpa. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Konchog Kyab](./konchog-kyab--centro-tara-bianca.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/italy/](https://fpmt.org/centers/italy/)  
+**Core teachings:** Geshe Konchog Kyab. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Kunchen](./kunchen--centro-yamantaka.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/colombia/](https://fpmt.org/centers/colombia/)  
+**Core teachings:** Geshe Kunchen. FPMT Resident Teacher at FPMT.  
 
 ### [Geshe Lama Konchog](./geshe-lama-konchog.md)
 **Website:** [https://en.wikipedia.org/wiki/Geshe_Lama_Konchog](https://en.wikipedia.org/wiki/Geshe_Lama_Konchog)  
 **Core teachings:** Geshe Lama Konchog — spiritual teacher documented on Wikipedia.  
 
+### [Geshe Lamsang](./lamsang--nagarjuna-valencia.md)
+**Nationality:** Tibetan  
+**Website:** [http://www.nagarjunavalencia.com](http://www.nagarjunavalencia.com)  
+**Core teachings:** Geshe Lamsang. FPMT Resident Teacher at FPMT.  
+
 ### [Geshe Lhakdor](./geshe-lhakdor.md)
-**Website:** [https://en.wikipedia.org/wiki/Geshe_Lhakdor](https://en.wikipedia.org/wiki/Geshe_Lhakdor)  
-**Core teachings:** Geshe Lhakdor — spiritual teacher documented on Wikipedia.  
+**Born:** 1956  
+**Nationality:** Tibetan  
+**Website:** [https://lamayeshe.com](https://lamayeshe.com)  
+**Core teachings:** Director of Library of Tibetan Works and Archives; Gelug teachings  
 
 ### [Geshe Lhundrup Rigsel](./geshe-lhundrup-rigsel.md)
 **Website:** [https://en.wikipedia.org/wiki/Geshe_Lhundrup_Rigsel](https://en.wikipedia.org/wiki/Geshe_Lhundrup_Rigsel)  
 **Core teachings:** Geshe Lhundrup Rigsel — spiritual teacher documented on Wikipedia.  
 
-### [Geshe Rabten](./geshe-rabten.md)
-**Website:** [https://en.wikipedia.org/wiki/Geshe_Rabten](https://en.wikipedia.org/wiki/Geshe_Rabten)  
-**Core teachings:** Geshe Rabten — spiritual teacher documented on Wikipedia.  
+### [Geshe Lhundrup Samten](./lhundrup-samten--thubten-shedrup-ling-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#tsl](https://fpmt.org/centers/nepal/#tsl)  
+**Core teachings:** Geshe Lhundrup Samten. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Lobsang Doga](./lobsang-doga--tara-institute.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/australia/#tin](https://fpmt.org/centers/australia/#tin)  
+**Core teachings:** Geshe Lobsang Doga. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Lobsang Dorjee](./lobsang-dorjee--tara-institute.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/australia/#tin](https://fpmt.org/centers/australia/#tin)  
+**Core teachings:** Geshe Lobsang Dorjee. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Lobsang Nyendrak](./lobsang-nyendrak--kopan-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kop](https://fpmt.org/centers/nepal/#kop)  
+**Core teachings:** Geshe Lobsang Nyendrak. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Losang Jamphel](./losang-jamphel--nagarjuna-barcelona.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/spain/](https://fpmt.org/centers/spain/)  
+**Core teachings:** Geshe Losang Jamphel. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Losang Jamphel](./losang-jamphel--nalanda-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/france/#nmy](https://fpmt.org/centers/france/#nmy)  
+**Core teachings:** Geshe Losang Jamphel. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Lungtok](./lungtok--kopan-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kop](https://fpmt.org/centers/nepal/#kop)  
+**Core teachings:** Geshe Lungtok. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Ngawang Dakpa](./ngawang-dakpa--tse-chen-ling.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/usa/#tcl](https://fpmt.org/centers/usa/#tcl)  
+**Core teachings:** Geshe Ngawang Dakpa. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Ngawang Samten](./ngawang-samten--vajrayana-institute.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/australia/#vyi](https://fpmt.org/centers/australia/#vyi)  
+**Core teachings:** Geshe Ngawang Samten. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Ngawang Tenley](./ngawang-tenley--kurukulla-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/usa/#kkc](https://fpmt.org/centers/usa/#kkc)  
+**Core teachings:** Geshe Ngawang Tenley. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Palden Phuntsok](./palden-phuntsok--khachoe-ghakyil-nunnery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kgn](https://fpmt.org/centers/nepal/#kgn)  
+**Core teachings:** Geshe Palden Phuntsok. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Palden Sangpo](./palden-sangpo--kadampa-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/usa/#kdc](https://fpmt.org/centers/usa/#kdc)  
+**Core teachings:** Geshe Palden Sangpo. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Phuntsok Tsultrim](./phuntsok-tsultrim--chenrezig-institute.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/australia/](https://fpmt.org/centers/australia/)  
+**Core teachings:** Geshe Phuntsok Tsultrim. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Rinchen Wangyal](./rinchen-wangyal--jamyang-buddhist-centre-leeds.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/england/](https://fpmt.org/centers/england/)  
+**Core teachings:** Geshe Rinchen Wangyal. FPMT Resident Teacher at FPMT.  
 
 ### [Geshe Sonam](./geshe-ngawang-sonam.md)
 **Nationality:** Tibetan  
 **Core teachings:** Geshe Lharampa philosophical training; Dalai Lama Office translation  
 
+### [Geshe Sonam Gyaltsen](./sonam-gyaltsen--maitreya-instituut-loenen-and-amsterdam.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/teachers/resident/](https://fpmt.org/teachers/resident/)  
+**Core teachings:** Geshe Sonam Gyaltsen. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Sonam Ngodrup](./sonam-ngodrup--lama-yeshe-ling.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/canada/](https://fpmt.org/centers/canada/)  
+**Core teachings:** Geshe Sonam Ngodrup. FPMT Resident Teacher at FPMT.  
+
 ### [Geshe Sonam Thargye](./geshe-sonam-thargye.md)
 **Website:** [https://en.wikipedia.org/wiki/Geshe_Sonam_Thargye](https://en.wikipedia.org/wiki/Geshe_Sonam_Thargye)  
 **Core teachings:** Geshe Sonam Thargye — spiritual teacher documented on Wikipedia.  
 
+### [Geshe Tashi Tsering](./geshe-tashi-tsering.md)
+**Born:** 1958  
+**Nationality:** Tibetan  
+**Website:** [https://geshetashitsering.org](https://geshetashitsering.org)  
+**Core teachings:** Jam Yang Buddhist Centre; Foundation of Buddhist Thought; Gelug teachings  
+
+### [Geshe Tenzin Deyang](./tenzin-deyang--chokyi-gyaltsen-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/malaysia/](https://fpmt.org/centers/malaysia/)  
+**Core teachings:** Geshe Tenzin Deyang. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tenzin Loden](./tenzin-loden--institut-vajra-yogini.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/france/#ivy](https://fpmt.org/centers/france/#ivy)  
+**Core teachings:** Geshe Tenzin Loden. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tenzin Namdak](./tenzin-namdak--jamyang-london-buddhist-centre-geshe-rin.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/england/](https://fpmt.org/centers/england/)  
+**Core teachings:** Geshe Tenzin Namdak. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tenzin Namdak](./tenzin-namdak--jamyang-london-buddhist-centre.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/england/](https://fpmt.org/centers/england/)  
+**Core teachings:** Geshe Tenzin Namdak. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tenzin Nyima](./tenzin-nyima--tsum-monastery-mu-gompa-and-rachen-nunne.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#kgn](https://fpmt.org/centers/nepal/#kgn)  
+**Core teachings:** Geshe Tenzin Nyima. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tenzin Tenphel](./tenzin-tenphel--istituto-lama-tzong-khapa.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/italy/#iltk](https://fpmt.org/centers/italy/#iltk)  
+**Core teachings:** Geshe Tenzin Tenphel. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tenzin Tsultrim](./tenzin-tsultrim--shakyamuni-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/taiwan/](https://fpmt.org/centers/taiwan/)  
+**Core teachings:** Geshe Tenzin Tsultrim. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Thubten Rapten](./thubten-rapten--atisha-center.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/australia/#vic](https://fpmt.org/centers/australia/#vic)  
+**Core teachings:** Geshe Thubten Rapten. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Thupten Wangchen](./thupten-wangchen--dorje-chang-institute.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/new-zealand/](https://fpmt.org/centers/new-zealand/)  
+**Core teachings:** Geshe Thupten Wangchen. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Tsundu](./tsundu--thubten-shedrup-ling-monastery.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/nepal/#tsl](https://fpmt.org/centers/nepal/#tsl)  
+**Core teachings:** Geshe Tsundu. FPMT Resident Teacher at FPMT.  
+
+### [Geshe Yeshe Rinchen](./yeshe-rinchen--o-sel-ling-retreat-centre.md)
+**Nationality:** Tibetan  
+**Website:** [https://oseling.com/](https://oseling.com/)  
+**Core teachings:** Geshe Yeshe Rinchen. FPMT Resident Teacher at FPMT.  
+
 ### [Geshe YongDong](./geshe-yongdong.md)
 **Born:** 1969  
 **Nationality:** Tibetan  
+**Website:** [https://sherabchammaling.org](https://sherabchammaling.org)  
 **Core teachings:** Sherab Chamma Ling Bön center; Bön meditation and healing  
 
 ### [Getse Mahapandita](./getse-mahapandita.md)
 **Website:** [https://en.wikipedia.org/wiki/Getse_Mahapandita](https://en.wikipedia.org/wiki/Getse_Mahapandita)  
 **Core teachings:** Getse Mahapandita — spiritual teacher documented on Wikipedia.  
 
-### [GhostNet](./ghostnet.md)
-**Website:** [https://en.wikipedia.org/wiki/GhostNet](https://en.wikipedia.org/wiki/GhostNet)  
-**Core teachings:** GhostNet — spiritual teacher documented on Wikipedia.  
+### [Glenn Mullin](./glenn-mullin.md)
+**Born:** 1949  
+**Nationality:** Tibetan  
+**Website:** [https://glennmullin.com](https://glennmullin.com)  
+**Core teachings:** Translator and Gelug scholar; Gelug / translator teachings  
+
+### [Gochen Tulku Sangak Rinpoche](./gochen-tulku-sangak-rinpoche.md)
+**Nationality:** Tibetan  
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Tulku Sangak Rinpoche is the world lineage holder of the Namchak lineage and the Spiritual Director of Namchak Retreat Ranch and Ewam International Centers worldwide. Born in 1952 in Chamdo in the Kham region of Tibet, Rinpoche was recognized in early childhood by the great Jamyang Khyentse Ch\u00f6kyi Lodr\u00f6 \\[1893-1959\\] and the former Dzigar Kongtrul Rinpoche as the reincarnation of the Gochen Tulku. Rinpoche\u2019s parents hoped he was the reincarnation of another master instead\u2014the great tert\u00f6n Tsasum Lingpa, founder of our Namchak lineage. In the past, Tsasum Lingpa was repeatedly reborn in their family, which had been responsible for the local Namchak Ritr\u00f6 monastery and Tsasum Lingpa\u2019s hermitage. Imagine their chagrin when, as soon as he was old enough to speak a bit, he insisted he was actually a reincarnation of another lama\u2014the Gochen Tulku! As such, he was head of the Gochen monasteries of the Namchak lineage. Soon after, he was formally recognized and confirmed as the 6th incarnation of the Gochen Tulku. Tsasum Lingpa first predicted and named the site for the first Gochen Monastery, which the first Gochen Tulku, Gyalwa Gyatso, built. Around the age of three, when Rinpoche was with his family and a large group of others harvesting hay in the fields, he was left sitting on a boulder at the foot of a cliff. There, he imparted the wondrous sign of his realization by leaving his footprint in a rock, as though in soft clay. To this day, it is still visible. During the Cultural Revolution after 1969, he received essential teachings, including Dzogchen (the Great Perfection), from Tulku Chemchok Rinpoche and practiced them deeply. Later, due to the kindness of HH Dilgo Khyentse Rinpoche, he spent 14 years studying and practicing under him outside of Tibet. At that time, His Holiness empowered him to take charge and uphold the Namchak lineage by starting the Namchak retreat center in Nepal. He published the Treasure teachings of the Namchak lineage, beginning soon after HH Dilgo Khentse Rinpoche\u2019s parinirvana. Tulku Sangak Rinpoche, an outstanding meditation master and scholar, is a primary lineage holder of the Namchak lineage and holds other widely practiced lineages of Tibet. Rinpoche is also an expert stupa builder. He has established the Turquoise Leaf Nunnery, a Nepalese convent where more than 50 nuns live and practice. When he was about seven, he first heard of the land of America. He thought of nothing else for a week and knew he would ultimately move here. He had specific visions of places here in the U.S. As an adult, on one of his early trips to America, he asked Lama Tsomo to drive him around so that he could look for a place to create a center. Rinpoche recognized from his childhood visions the land on which the Garden of One Thousand Buddhas now sits. That is where he created his first U.S. center. After living in Montana for many years, he and his family moved to Santa Fe, New Mexico, where he has established a retreat and practice center, Pema Khandro Ling. After establishing the first Ewam in the U.S., the center\u2019s Dharma activity prospered worldwide, including Taiwan, Hong Kong, Bhutan, India, and other places. In the US, Rinpoche later bestowed the Lama title on Sangak Tsomo, and she was given the responsibility to begin the work on building the retreat center and the translations of the Namchak lineage texts, to which he expressed his approval and support for Lama Tsomo\u2019s endeavors. Welcome letter from Tulku Sangak Rinpoche  
 
 ### [Gomchen Ngawang Jigdral](./ngawang-jigdral-rinpoche.md)
 **Born:** 1982  
@@ -534,6 +733,12 @@ last_updated: "2026-06-01"
 ### [Gongma Drakpa Gyaltsen](./gongma-drakpa-gyaltsen.md)
 **Website:** [https://en.wikipedia.org/wiki/Gongma_Drakpa_Gyaltsen](https://en.wikipedia.org/wiki/Gongma_Drakpa_Gyaltsen)  
 **Core teachings:** Gongma Drakpa Gyaltsen — spiritual teacher documented on Wikipedia.  
+
+### [Gonsar Tulku Rinpoche](./gonsar-tulku-rinpoche.md)
+**Born:** 1949  
+**Nationality:** Tibetan  
+**Website:** [https://www.rabten.eu/GonsarRinpoche_en.htm](https://www.rabten.eu/GonsarRinpoche_en.htm)  
+**Core teachings:** During the time of the 7th Dalai Lama, a young man from Amdo requested acceptance at the house of his countrymen in the Sera monastery near Lhasa. His appearance was so poor and shabby, that he was refused. Turning away from the house he met an old woman on the grounds of the monastery who suggested that he request admittance to Chadrel House and ensured him that it is there, where he belonged. He did as he was told, and then being accepted in the monastery he showed great enthusiasm in his studies. Soon the extraordinary qualities of a great master became apparent. He became famous as Master Ngawang Th\u00f6ndrup and extensively served the teachings of the Buddha as Abbot of the Sera Je monastery and as one of the tutors of His Holiness the 8th Dalai Lama. He spent a lot of time in meditation in a cave on the Gephel-mountain near Lhasa, where later the Gonsar retreat monastery was built. When the people of Lhasa observed the new monastery they started to call him \u2018Gonsar Rinpoche\u2019 which in Tibetan means \u2018the lama of the new monastery'. This name has remained with the lineage of the Gonsar Rinpoches until today. The old woman that had led the first Gonsar Rinpoche to his house in Sera college came to be known as an emanation of Palden Lhamo (the protectrin mother Goddess).; The fourth Gonsar Rinpoche, the previous incarnation to the present one, also studied in Sera monastery. After completing his studies with the Geshe examinations in his early twenties, he travelled to Mongolia and became one of the greatest masters amongst the later Buddhist masters of Mongolia. Teaching there for more than thirty years and frequently showing supernatural powers, he was greatly cherished by the population and almost all of the contemporary masters of Mongolia, such as Tsenshab Ngawang Dorje, Tsenshab Ng\u00f6dub Tsognyi, Geshe Ngawang Nyima, Geshe Senge, Guru Deva Rinpoche, etc. became his disciples. He returned to Tibet at the outbreak of the Bolshevik revolution and continued his vast activities there. His Holiness the 14th Dalai Lama's elder brother Taktser Rinpoche and the parents also belong to his distinguished disciples.  
 
 ### [Gorampa](./gorampa.md)
 **Website:** [https://en.wikipedia.org/wiki/Gorampa](https://en.wikipedia.org/wiki/Gorampa)  
@@ -555,21 +760,18 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Gyaltsab_Je](https://en.wikipedia.org/wiki/Gyaltsab_Je)  
 **Core teachings:** Gyaltsab Je — spiritual teacher documented on Wikipedia.  
 
+### [Gyumed Khensur Rinpoche Lobsang Jampa](./gyumed-khensur-lobsang-jampa--guhyasamaja-center-and-tse-chen-ling.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/usa/#va](https://fpmt.org/centers/usa/#va)  
+**Core teachings:** Gyumed Khensur Rinpoche Lobsang Jampa. FPMT Resident Teacher at FPMT.  
+
+### [Gyurmey Pema](./gyurmey-pema.md)
+**Nationality:** Tibetan  
+**Core teachings:** Young Nyingma lineage holder; Nyingma Dzogchen transmission  
+
 ### [Herbert V. Günther](./herbert-v-gunther.md)
 **Website:** [https://en.wikipedia.org/wiki/Herbert_V._G%C3%BCnther](https://en.wikipedia.org/wiki/Herbert_V._G%C3%BCnther)  
 **Core teachings:** Herbert V. Günther — spiritual teacher documented on Wikipedia.  
-
-### [How to See Yourself as You Really Are](./how-to-see-yourself-as-you-really-are.md)
-**Website:** [https://en.wikipedia.org/wiki/How_to_See_Yourself_as_You_Really_Are](https://en.wikipedia.org/wiki/How_to_See_Yourself_as_You_Really_Are)  
-**Core teachings:** How to See Yourself as You Really Are — spiritual teacher documented on Wikipedia.  
-
-### [Ignaz Trebitsch-Lincoln](./ignaz-trebitsch-lincoln.md)
-**Website:** [https://en.wikipedia.org/wiki/Ignaz_Trebitsch-Lincoln](https://en.wikipedia.org/wiki/Ignaz_Trebitsch-Lincoln)  
-**Core teachings:** Ignatius Timothy Trebitsch-Lincoln (Hungarian: Trebitsch-Lincoln Ignác, German: Ignaz Thimoteus Trebitzsch; 4 April 1879  
-
-### [Inner World](./inner-world.md)
-**Website:** [https://en.wikipedia.org/wiki/Inner_World](https://en.wikipedia.org/wiki/Inner_World)  
-**Core teachings:** Inner World is the debut studio album by the 14th Dalai Lama, released under the name Dalai Lama. It was released on the  
 
 ### [IXth Minling Khenchen Rinpoche](./ixth-minling-khenchen-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/IXth_Minling_Khenchen_Rinpoche](https://en.wikipedia.org/wiki/IXth_Minling_Khenchen_Rinpoche)  
@@ -579,12 +781,10 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Ja_Lama](https://en.wikipedia.org/wiki/Ja_Lama)  
 **Core teachings:** Ja Lama (Mongolian: Жа Лама, also known as Dambiijantsan, Mongolian: Дамбийжанцан or Dambiijaa, Mongolian: Дамбийжаа; 18  
 
-### [Jalkhanz Khutagt Sodnomyn Damdinbazar](./jalkhanz-khutagt-sodnomyn-damdinbazar.md)
-**Website:** [https://en.wikipedia.org/wiki/Jalkhanz_Khutagt_Sodnomyn_Damdinbazar](https://en.wikipedia.org/wiki/Jalkhanz_Khutagt_Sodnomyn_Damdinbazar)  
-**Core teachings:** The Jalkhanz Khutagt Sodnomyn Damdinbazar (Mongolian: Жалханз Хутагт Содномын Дамдинбазар; 1874 – 23 June 1923) was a Mo  
-
 ### [James Low](./james-low.md)
+**Born:** 1945  
 **Nationality:** Scottish  
+**Website:** [https://simplybeing.co.uk](https://simplybeing.co.uk)  
 **Core teachings:** Byangter and Khordong Dzogchen; CR Lama lineage translations  
 
 ### [Jamgon Kongtrul](./jamgon-kongtrul.md)
@@ -627,10 +827,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Je_Khenpo](https://en.wikipedia.org/wiki/Je_Khenpo)  
 **Core teachings:** Je Khenpo — spiritual teacher documented on Wikipedia.  
 
-### [Je Tsongkhapa](./je-tsongkhapa.md)
-**Website:** [https://en.wikipedia.org/wiki/Je_Tsongkhapa](https://en.wikipedia.org/wiki/Je_Tsongkhapa)  
-**Core teachings:** Je Tsongkhapa — spiritual teacher documented on Wikipedia.  
-
 ### [Jean-Luc Achard](./jean-luc-achard.md)
 **Nationality:** French  
 **Core teachings:** Dzogchen philological research; Seventeen Tantras scholarship  
@@ -656,6 +852,10 @@ last_updated: "2026-06-01"
 **Nationality:** American  
 **Core teachings:** Recognition as a tulku in the West; Kunzang Palyul Choling and Palyul lineage activity  
 
+### [Jetsunma Jamyang Yeshe Palmo](./jetsunma-jamyang-yeshe-palmo.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Jetsunma Jamyang Yeshe Palmo spent nine years in a monastic university program studying all of the major subjects of Buddhism. She then followed her studies by spending nine years in closed retreat. For this reason, Tulku Sangak Rinpoche offered her the honored title of Jetsunma. She is the director of the study and practice centers of Turquoise Leaf Nunnery and Kusum Khandro Ling in Nepal. It is Rinpoche’s hope that she will be uniquely qualified to be entrusted with upholding this dharma lineage in the future. Jetsunma has been living in the U.S. for the last few years, where she previously spent two years studying psychology and Western philosophy at Harvard University. She currently divides her time between living in Montana and New York.  
+
 ### [Jigdal Dagchen Sakya](./jigdal-dagchen-sakya.md)
 **Website:** [https://en.wikipedia.org/wiki/Jigdal_Dagchen_Sakya](https://en.wikipedia.org/wiki/Jigdal_Dagchen_Sakya)  
 **Core teachings:** Jigdal Dagchen Sakya — spiritual teacher documented on Wikipedia.  
@@ -663,6 +863,11 @@ last_updated: "2026-06-01"
 ### [Jigme Chhoeda](./jigme-chhoeda.md)
 **Website:** [https://en.wikipedia.org/wiki/Jigme_Chhoeda](https://en.wikipedia.org/wiki/Jigme_Chhoeda)  
 **Core teachings:** Tulku Jigme Chhoeda (born 5th August 1955) is the 70th and current Je Khenpo (Chief Abbot of The Central Monastic Body)   
+
+### [Jigme Khyentse Rinpoche](./jigme-khyentse-rinpoche.md)
+**Nationality:** Tibetan  
+**Website:** [https://jigmekhyentse.org](https://jigmekhyentse.org)  
+**Core teachings:** Son of Dilgo Khyentse; Dhondrup Ling centers; Nyingma teachings  
 
 ### [Jigme Lingpa](./jigme-lingpa.md)
 **Website:** [https://en.wikipedia.org/wiki/Jigme_Lingpa](https://en.wikipedia.org/wiki/Jigme_Lingpa)  
@@ -694,13 +899,15 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Jnanasutra](https://en.wikipedia.org/wiki/Jnanasutra)  
 **Core teachings:** There appear to be two Jnanasutras, with different Tibetan orthographies for their names.  
 
-### [John Crook (ethologist)](./john-crook.md)
-**Website:** [https://en.wikipedia.org/wiki/John_Crook_%28ethologist%29](https://en.wikipedia.org/wiki/John_Crook_%28ethologist%29)  
-**Core teachings:** John Crook (ethologist) — spiritual teacher documented on Wikipedia.  
-
 ### [Judith Simmer-Brown](./judith-simmer-brown.md)
-**Website:** [https://en.wikipedia.org/wiki/Judith_Simmer-Brown](https://en.wikipedia.org/wiki/Judith_Simmer-Brown)  
-**Core teachings:** Judith Simmer-Brown — spiritual teacher documented on Wikipedia.  
+**Born:** 1945  
+**Nationality:** Tibetan  
+**Website:** [https://naropa.edu](https://naropa.edu)  
+**Core teachings:** Naropa University professor; Shambhala teacher; Kagyu / Rimé teachings  
+
+### [Justin Kirkwood](./justin-kirkwood.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Justin began his study and practice of Buddhism and the Tibetan language in his home state of Indiana. Soon after, he set off with a one-way ticket to India. By living with Tibetans and avoiding the English language at all costs, he quickly became fluent in Tibetan and began his studies in earnest. After studying more fundamental topics of Buddhist philosophy at Sera Monastery and the Thosamling Institute (where he also served as interpreter), he ordained and formally entered the Sherabling Institute for Higher Buddhist Studies (Lungrik Jampeling), where he studied for three years. Following his studies, he spent another couple of years receiving practice instructions and doing retreats in Tsopema, an important pilgrimage site of Padmasambhava. He finally returned to the United States after eight years in India. Justin now lives in Montana, where he serves as an interpreter for both Tulku Sangak Rinpoche and Khen Rinpoche and as a dharma teacher for the Namchak Foundation.  
 
 ### [Kalu Rinpoche](./kalu-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Kalu_Rinpoche](https://en.wikipedia.org/wiki/Kalu_Rinpoche)  
@@ -730,10 +937,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Karma_Thinley_Rinpoche](https://en.wikipedia.org/wiki/Karma_Thinley_Rinpoche)  
 **Core teachings:** Karma Thinley Rinpoche — spiritual teacher documented on Wikipedia.  
 
-### [Karmapa](./karmapa.md)
-**Website:** [https://en.wikipedia.org/wiki/Karmapa](https://en.wikipedia.org/wiki/Karmapa)  
-**Core teachings:** The Karmapa Tulku lineage of the Gyalwa Karmapa is the oldest among the major incarnating lineages of Tibetan Buddhism,   
-
 ### [Karmapa Ogyen Trinley Dorje](./karmapa-ogyen-trinley-dorje.md)
 **Website:** [https://en.wikipedia.org/wiki/Karmapa_Ogyen_Trinley_Dorje](https://en.wikipedia.org/wiki/Karmapa_Ogyen_Trinley_Dorje)  
 **Core teachings:** Karmapa Ogyen Trinley Dorje — spiritual teacher documented on Wikipedia.  
@@ -743,7 +946,9 @@ last_updated: "2026-06-01"
 **Core teachings:** Katok Rigdzin Tsewang Norbu (Tibetan: ཀཿ་ཐོག་ཚེ་དབང་ནོར་བུ, Wylie: ka' thog tshe dbang nor bu, 1698–1755) was a teacher   
 
 ### [Keith Dowman](./keith-dowman.md)
+**Born:** 1945  
 **Nationality:** British  
+**Website:** [https://keithdowman.net](https://keithdowman.net)  
 **Core teachings:** Radical nonsectarian Dzogchen; Longchenpa translations  
 
 ### [Kelsang Gyatso](./kelsang-gyatso.md)
@@ -767,7 +972,9 @@ last_updated: "2026-06-01"
 **Core teachings:** The Khamtrul tulku lineage is part of the Dongyud Palden section of the Drukpa Lineage of the Kagyu school of Tibetan Bu  
 
 ### [Khandro Rinpoche](./khandro-rinpoche.md)
+**Born:** 1967  
 **Nationality:** Indian Tibetan  
+**Website:** [https://khandro.net](https://khandro.net)  
 **Core teachings:** Mindrolling lineage; Dakini practice and women's dharma  
 
 ### [Khatsun Namkha Lekpa Gyaltsen](./khatsun-namkha-lekpa-gyaltsen.md)
@@ -778,13 +985,23 @@ last_updated: "2026-06-01"
 **Nationality:** Tibetan  
 **Core teachings:** Yungdrung Bön Dzogchen; Inner wisdom over external attachment  
 
+### [Khen Rinpoche Geshe Thubten Chonyi](./geshe-thubten-chonyi--amitabha-buddhist-centre.md)
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org/centers/singapore/#abc](https://fpmt.org/centers/singapore/#abc)  
+**Core teachings:** Khen Rinpoche Geshe Thubten Chonyi. FPMT Resident Teacher at FPMT.  
+
 ### [Khenchen Palden Sherab Rinpoche](./khenchen-palden-sherab-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Khenchen_Palden_Sherab_Rinpoche](https://en.wikipedia.org/wiki/Khenchen_Palden_Sherab_Rinpoche)  
 **Core teachings:** Khenchen Palden Sherab Rinpoche (Tibetan: དཔལ་ལྡན་ཤེས་རབ་, Wylie: dpal ldan shes rab) (10 May 1938 – 19 June 2010), also  
 
+### [Khenchen Pema Sherab](./khenchen-pema-sherab.md)
+**Nationality:** Tibetan  
+**Core teachings:** Senior khenpo; teaches in Rigpa's program; Nyingma Dzogchen transmission  
+
 ### [Khenchen Tenpa Yungdrung](./khenchen-tenpa-yungdrung.md)
 **Born:** 1969  
 **Nationality:** Tibetan  
+**Website:** [https://shenten.org](https://shenten.org)  
 **Core teachings:** Bön Dzogchen at Triten Norbutse; Shenten Dargye Ling  
 
 ### [Khenchen Tsewang Gyatso](./khenchen-tsewang-gyatso.md)
@@ -795,6 +1012,11 @@ last_updated: "2026-06-01"
 ### [Khenpo Karthar Rinpoche](./khenpo-karthar-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Khenpo_Karthar_Rinpoche](https://en.wikipedia.org/wiki/Khenpo_Karthar_Rinpoche)  
 **Core teachings:** Khenpo Karma Tharchin Rinpoche (3 April 1924 – 6 October 2019), widely known by his abbreviated name Khenpo Karthar Rinp  
+
+### [Khenpo Kunga Wangchuk](./khenpo-kunga-wangchuk.md)
+**Nationality:** Tibetan  
+**Website:** [https://sakyatradition.org](https://sakyatradition.org)  
+**Core teachings:** Senior Sakya khenpo; Sakya teachings  
 
 ### [Khenpo Kyosang Rinpoche](./khenpo-kyosang-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Khenpo_Kyosang_Rinpoche](https://en.wikipedia.org/wiki/Khenpo_Kyosang_Rinpoche)  
@@ -809,9 +1031,21 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Khenpo_Ngawang_Pelzang](https://en.wikipedia.org/wiki/Khenpo_Ngawang_Pelzang)  
 **Core teachings:** Khenpo Ngawang Palzang (Tibetan: མཁན་པོ་ངག་དབང་དཔལ་བཟང་, Wylie: mkhan po ngag dbang dpal bzang), also known as Khenpo Ng  
 
+### [Khenpo Palden Sherab Rinpoche](./khenpo-palden-sherab.md)
+**Born:** 1940  
+**Nationality:** Tibetan  
+**Website:** [https://padmasambhavasociety.org](https://padmasambhavasociety.org)  
+**Core teachings:** Co-founder of Padmasambhava Buddhist Center (living); Nyingma teachings  
+
 ### [Khenpo Shenga](./khenpo-shenga.md)
 **Website:** [https://en.wikipedia.org/wiki/Khenpo_Shenga](https://en.wikipedia.org/wiki/Khenpo_Shenga)  
 **Core teachings:** Khenpo Shenga Rinpoche, also Shenpen Chökyi Nangwa (1871–1927) was a Tibetan scholar in the Nyingma and Sakya traditions  
+
+### [Khenpo Sodargye](./khenpo-sodargye.md)
+**Born:** 1962  
+**Nationality:** Tibetan  
+**Website:** [https://khenposodargye.org](https://khenposodargye.org)  
+**Core teachings:** Larung Gar teacher; widely followed online; Nyingma teachings  
 
 ### [Khenpo Sonam](./khenpo-sonam.md)
 **Nationality:** Tibetan  
@@ -824,7 +1058,13 @@ last_updated: "2026-06-01"
 ### [Khenpo Tsewang Dongyal](./khenpo-tsewang-dongyal.md)
 **Born:** 1950  
 **Nationality:** Tibetan  
+**Website:** [https://padmasambhava.org](https://padmasambhava.org)  
 **Core teachings:** Padmasambhava Buddhist Center; Nyingma cultural preservation  
+
+### [Khenpo Tsewong](./khenpo-tsewong.md)
+**Nationality:** Tibetan  
+**Website:** [https://sakyatradition.org](https://sakyatradition.org)  
+**Core teachings:** Sakya khenpo and scholar; Sakya teachings  
 
 ### [Khenpo Tsultrim Gyamtso Rinpoche](./khenpo-tsultrim-gyamtso-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Khenpo_Tsultrim_Gyamtso_Rinpoche](https://en.wikipedia.org/wiki/Khenpo_Tsultrim_Gyamtso_Rinpoche)  
@@ -838,9 +1078,11 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Khentrul_Jamphel_Lodr%C3%B6_Rinpoche](https://en.wikipedia.org/wiki/Khentrul_Jamphel_Lodr%C3%B6_Rinpoche)  
 **Core teachings:** Khentrul Jamphel Lodrö Rinpoche — spiritual teacher documented on Wikipedia.  
 
-### [Khentrul Lodro Thaye Rinpoche](./khentrul-lodro-thaye-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Khentrul_Lodro_Thaye_Rinpoche](https://en.wikipedia.org/wiki/Khentrul_Lodro_Thaye_Rinpoche)  
-**Core teachings:** Khentrul Lodro Thaye Rinpoche — spiritual teacher documented on Wikipedia.  
+### [Khentrul Rinpoche](./khentrul-lodro-thaye-rinpoche.md)
+**Born:** 1972  
+**Nationality:** Tibetan  
+**Website:** [https://jonangfoundation.org](https://jonangfoundation.org)  
+**Core teachings:** Jonang Kalachakra and Zhentong teacher; Jonang teachings  
 
 ### [Khunu Lama Tenzin Gyaltsen](./khunu-lama-tenzin-gyaltsen.md)
 **Website:** [https://en.wikipedia.org/wiki/Khunu_Lama_Tenzin_Gyaltsen](https://en.wikipedia.org/wiki/Khunu_Lama_Tenzin_Gyaltsen)  
@@ -857,15 +1099,12 @@ last_updated: "2026-06-01"
 ### [Khyentse Yangsi](./khyentse-yangsi.md)
 **Born:** 1993  
 **Nationality:** Nepalese  
+**Website:** [https://khyentseyangsi.org](https://khyentseyangsi.org)  
 **Core teachings:** Dilgo Khyentse reincarnation lineage; Shechen monastic education  
 
 ### [Khyongla Rato](./khyongla-rato.md)
 **Website:** [https://en.wikipedia.org/wiki/Khyongla_Rato](https://en.wikipedia.org/wiki/Khyongla_Rato)  
 **Core teachings:** Khyongla Rato — spiritual teacher documented on Wikipedia.  
-
-### [Khön clan of Sakya](./khon-clan-of-sakya.md)
-**Website:** [https://en.wikipedia.org/wiki/Kh%C3%B6n_clan_of_Sakya](https://en.wikipedia.org/wiki/Kh%C3%B6n_clan_of_Sakya)  
-**Core teachings:** Khön clan of Sakya — spiritual teacher documented on Wikipedia.  
 
 ### [Khön Könchok Gyalpo](./khon-konchok-gyalpo.md)
 **Website:** [https://en.wikipedia.org/wiki/Kh%C3%B6n_K%C3%B6nchok_Gyalpo](https://en.wikipedia.org/wiki/Kh%C3%B6n_K%C3%B6nchok_Gyalpo)  
@@ -873,6 +1112,7 @@ last_updated: "2026-06-01"
 
 ### [Kilung Rinpoche](./kilung-rinpoche.md)
 **Nationality:** Tibetan  
+**Website:** [https://kilung.org](https://kilung.org)  
 **Core teachings:** Longchen Nyingtik lineage; Kilung Monastery renewal  
 
 ### [Kunga Lekpa](./kunga-lekpa.md)
@@ -911,6 +1151,10 @@ last_updated: "2026-06-01"
 ### [Lama](./lama.md)
 **Website:** [https://en.wikipedia.org/wiki/Lama](https://en.wikipedia.org/wiki/Lama)  
 **Core teachings:** Lama (Tibetan: བླ་མ་, Wylie: bla-ma) is a title bestowed to a realized practitioner of the Dharma in Tibetan Buddhism. N  
+
+### [Lama Chönyi](./lama-chonyi.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Lama Kunzang Chönyi Zangmo (Lihi Eliaz) began her Buddhist practice as a young child under the guidance of Chagdud Tulku Rinpoche. In her early teens, she began spending her summers in retreat and entered a one-year retreat at 14\. Upon completing high school, she returned to retreat for another three years, emphasizing all the stages of Dzogchen practice. Lama Chönyi then went to India and Nepal to study Tibetan and communicate directly with Tulku Sangak Rinpoche. Upon returning to the United States, she received a number of Dzogchen cycles from Tulku Sangak Rinpoche, including the Yangti Nagpo cycle that she had yearned to receive since she was a child. In 2018, Tulku Sangak Rinpoche bestowed the title Lama on her and requested that she continue to hold the lineage and teach students. She works with students both one-on-one and in the context of group retreats and enjoys supporting people from different walks of life, wherever they may be on the path.  
 
 ### [Lama Dampa Sonam Gyaltsen](./lama-dampa-sonam-gyaltsen.md)
 **Website:** [https://en.wikipedia.org/wiki/Lama_Dampa_Sonam_Gyaltsen](https://en.wikipedia.org/wiki/Lama_Dampa_Sonam_Gyaltsen)  
@@ -989,7 +1233,18 @@ last_updated: "2026-06-01"
 
 ### [Lama Tony Duff](./lama-tony-duff.md)
 **Nationality:** Australian  
+**Website:** [https://tibet.dharmabook.com](https://tibet.dharmabook.com)  
 **Core teachings:** Mahamudra and Dzogchen translation; Padma Karpo translations  
+
+### [Lama Tsomo](./lama-tsomo.md)
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Lama Tsomo is an American lama, author, and co-founder of the Namchak Foundation and Namchak Retreat Ranch. Lama Tsomo followed a path of spiritual inquiry and study that ultimately led to her ordination as one of the few American lamas in Tibetan Buddhism. Under the tutelage of Tulku Sangak Rinpoche, international holder of the Namchak lineage, Lama Tsomo has done extensive spiritual retreats in the U.S. and abroad, and is fluent in Tibetan. Today, she is dedicated to sharing the teachings of the Namchak lineage with Western students, bringing greater happiness and meaning to life through meditation practice, community, and retreat. She is especially passionate about reaching young people and supporting those working for positive social change. Her teaching has inspired American and international students, who appreciate her informal and often humorous style. Lama Tsomo holds an M.A. in Counseling Psychology with an emphasis in Jungian studies. She is the author of _Why Is the Dalai Lama Always Smiling?_, an introduction and guide to Tibetan Buddhist Practice, and winner of a 2016 Independent Publisher award. In addition, she\u2019s authored the Ancient Wisdom For Our Times series, an exploration of Tibetan Buddhism meditation that includes: _Why Bother? An Introduction_ _;_ _Wisdom & Compassion (Starting with Yourself)_ _;_ and book three of the series, _Deepening Wisdom, Deepening Connection_. This wise and accessible series based on the Vajrayana path gifts readers tangible ways to cultivate joy, compassion, focus, and fulfillment in everyday life. Along with the Namchak Community, she created _Taking a Breath: A Meditation and Reflection Journal_ _,_ a hands-on guide for developing and improving meditation practice. Lama Tsomo teaches a variety of events and retreats, such as The Four Immeasurables and Waking Up in Community. Passionate about making Tibetan Buddhist teachings and practices accessible for Westerners, she is known for her stories, humor, and real-life applications of meditation practice.  
+
+### [Lama Zopa Rinpoche](./thubten-zopa-rinpoche.md)
+**Born:** 1946  
+**Nationality:** Tibetan  
+**Website:** [https://fpmt.org](https://fpmt.org)  
+**Core teachings:** Spiritual director of FPMT; Gelug / FPMT teachings  
 
 ### [Lati Rinpoche](./lati-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Lati_Rinpoche](https://en.wikipedia.org/wiki/Lati_Rinpoche)  
@@ -997,6 +1252,7 @@ last_updated: "2026-06-01"
 
 ### [Latri Nyima Dakpa](./latri-nyima-dakpa.md)
 **Nationality:** Tibetan  
+**Website:** [https://latrinytmadakpa.org](https://latrinytmadakpa.org)  
 **Core teachings:** Bön Dzogchen; Latri Monastery lineage  
 
 ### [Lawapa](./lawapa.md)
@@ -1023,10 +1279,6 @@ last_updated: "2026-06-01"
 ### [Ling Rinpoche](./ling-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Ling_Rinpoche](https://en.wikipedia.org/wiki/Ling_Rinpoche)  
 **Core teachings:** Ling Rinpoche — spiritual teacher documented on Wikipedia.  
-
-### [Lion Throne](./lion-throne.md)
-**Website:** [https://en.wikipedia.org/wiki/Lion_Throne](https://en.wikipedia.org/wiki/Lion_Throne)  
-**Core teachings:** Lion Throne — spiritual teacher documented on Wikipedia.  
 
 ### [Lobsang Gyatso (monk)](./lobsang-gyatso.md)
 **Website:** [https://en.wikipedia.org/wiki/Lobsang_Gyatso_%28monk%29](https://en.wikipedia.org/wiki/Lobsang_Gyatso_%28monk%29)  
@@ -1084,10 +1336,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Lotro_Gyaltsen](https://en.wikipedia.org/wiki/Lotro_Gyaltsen)  
 **Core teachings:** Lotro Gyaltsen in orthographic spelling, bLo gros rgyal mts'an, was a ruler of Sakya, who lived from 1332-1365. The cler  
 
-### [Lowell Thomas Jr.](./lowell-thomas-jr.md)
-**Website:** [https://en.wikipedia.org/wiki/Lowell_Thomas_Jr.](https://en.wikipedia.org/wiki/Lowell_Thomas_Jr.)  
-**Core teachings:** Lowell Thomas Jr. (October 6, 1923 – October 1, 2016) was an American politician and film producer who collaborated with  
-
 ### [Lubsan Sharab Tepkin](./lubsan-sharab-tepkin.md)
 **Website:** [https://en.wikipedia.org/wiki/Lubsan_Sharab_Tepkin](https://en.wikipedia.org/wiki/Lubsan_Sharab_Tepkin)  
 **Core teachings:** Lubsan Sharab Tepkin (Russian: Лувсан-Шарап Тепкин, romanized: Luvsan-Sharap Tepkin; 1875 – after 1941) was a Kalmyk Bud  
@@ -1106,6 +1354,7 @@ last_updated: "2026-06-01"
 
 ### [Malcolm Smith](./malcolm-smith.md)
 **Nationality:** American  
+**Website:** [https://lotsawahouse.org](https://lotsawahouse.org)  
 **Core teachings:** Seventeen Dzogchen Tantras translation; Aural and textual Dzogchen lineages  
 
 ### [Mandāravā](./mandarava.md)
@@ -1129,10 +1378,6 @@ last_updated: "2026-06-01"
 ### [Mañjuśrīmitra](./manjusrimitra.md)
 **Website:** [https://en.wikipedia.org/wiki/Ma%C3%B1ju%C5%9Br%C4%ABmitra](https://en.wikipedia.org/wiki/Ma%C3%B1ju%C5%9Br%C4%ABmitra)  
 **Core teachings:** Mañjuśrīmitra — spiritual teacher documented on Wikipedia.  
-
-### [Men-Tsee-Khang](./men-tsee-khang.md)
-**Website:** [https://en.wikipedia.org/wiki/Men-Tsee-Khang](https://en.wikipedia.org/wiki/Men-Tsee-Khang)  
-**Core teachings:** Men-Tsee-Khang — spiritual teacher documented on Wikipedia.  
 
 ### [Menko Bormanzhinov](./menko-bormanzhinov.md)
 **Website:** [https://en.wikipedia.org/wiki/Menko_Bormanzhinov](https://en.wikipedia.org/wiki/Menko_Bormanzhinov)  
@@ -1159,9 +1404,10 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Mipham_Chokyi_Lodro](https://en.wikipedia.org/wiki/Mipham_Chokyi_Lodro)  
 **Core teachings:** Mipham Chokyi Lodro — spiritual teacher documented on Wikipedia.  
 
-### [My Spiritual Autobiography](./my-spiritual-autobiography.md)
-**Website:** [https://en.wikipedia.org/wiki/My_Spiritual_Autobiography](https://en.wikipedia.org/wiki/My_Spiritual_Autobiography)  
-**Core teachings:** My Spiritual Autobiography — spiritual teacher documented on Wikipedia.  
+### [Namchak Khen Rinpoche](./namchak-khen-rinpoche.md)
+**Nationality:** Tibetan  
+**Website:** [https://www.namchak.org/](https://www.namchak.org/)  
+**Core teachings:** Khen Rinpoche is one of the younger brothers of Tulku Sangak Rinpoche. They are descendents of the Great Treasure Revealer Tsasum Lingpa, nearly three centuries ago, and became known as the Namchak family. The Namchak family originates from the Sum (pronounced “soom”) family of the Tong clan, one of the six original clans of the Tibetan people. After entering the Namdroling Monastery Shedra of HH Penor Rinpoche, Khen Rinpoche completed the study of all the Indian Buddhist philosophical traditions and the Nyingma School of Tibetan Buddhism under numerous great teachers. He also completed nine years of rigorous training and served at the Namdroling monastery for several years. Enthroned as Khenpo by HH Penor Rinpoche, he taught at the Shedras of Ringo Tulku and Shechen Monastery for many years. Khen Rinpoche strictly abides by his precepts in everyday life and is diligent in his practice. As it was necessary to assist Tulku Sangak Rinpoche, Khen Rinpoche was sent forth from Namdroling by HH Penor Rinpoche. He taught at the Nunnery and Purbaling retreat centers in Nepal, beginning from the Preliminary Practices through the generation and completion stages, and then to Tsalung. Besides representing Tulku Sangak Rinpoche as his spiritual heir, he visits and teaches a variety of places around the world, including the Namchak Foundation and the Namchak Retreat Ranch, Taiwan, Hong Kong, and other locations. While in the U.S., he resides and meditates at the Garden of One Thousand Buddhas in Arlee, Montana. Khen Rinpoche teaches a variety of retreats and programs, including The 37 Practices of a Bodhisattva, The Four Thoughts that Turn the Mind, and our two-year Shamata Vipassana program, Walking the Path. His students revere him as a teacher who thoroughly answers questions and infuses profound wisdom with humor and levity.  
 
 ### [Namchö Mingyur Dorje](./namcho-mingyur-dorje.md)
 **Website:** [https://en.wikipedia.org/wiki/Namch%C3%B6_Mingyur_Dorje](https://en.wikipedia.org/wiki/Namch%C3%B6_Mingyur_Dorje)  
@@ -1170,10 +1416,6 @@ last_updated: "2026-06-01"
 ### [Namgyal Lhamo Taklha](./namgyal-lhamo-taklha.md)
 **Website:** [https://en.wikipedia.org/wiki/Namgyal_Lhamo_Taklha](https://en.wikipedia.org/wiki/Namgyal_Lhamo_Taklha)  
 **Core teachings:** Namgyal Lhamo Taklha — spiritual teacher documented on Wikipedia.  
-
-### [Namgyal Monastery](./namgyal-monastery.md)
-**Website:** [https://en.wikipedia.org/wiki/Namgyal_Monastery](https://en.wikipedia.org/wiki/Namgyal_Monastery)  
-**Core teachings:** Namgyal Monastery — spiritual teacher documented on Wikipedia.  
 
 ### [Namgyal Rinpoche](./namgyal-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Namgyal_Rinpoche](https://en.wikipedia.org/wiki/Namgyal_Rinpoche)  
@@ -1196,29 +1438,25 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Nawang_Tashi_Rapten](https://en.wikipedia.org/wiki/Nawang_Tashi_Rapten)  
 **Core teachings:** Nawang Tashi Rapten — spiritual teacher documented on Wikipedia.  
 
-### [Nenang Pawo](./nenang-pawo.md)
-**Website:** [https://en.wikipedia.org/wiki/Nenang_Pawo](https://en.wikipedia.org/wiki/Nenang_Pawo)  
-**Core teachings:** Nenang Pawo is one of the highest lamas of the Karma Kagyu school of Tibetan Buddhism. The Pawos form a lineage of tulku  
-
-### [Neten Chokling](./neten-chokling.md)
-**Website:** [https://en.wikipedia.org/wiki/Neten_Chokling](https://en.wikipedia.org/wiki/Neten_Chokling)  
-**Core teachings:** Neten Chokling Rinpoche (Tibetan: གནས་བརྟན་མཆོག་གླིང་རིན་པོ་ཆེ, Wylie: gnas brtan mchog gling rin po che, THL: né-ten ch  
+### [Neten Chokling Rinpoche](./neten-chokling.md)
+**Born:** 1973  
+**Nationality:** Tibetan  
+**Website:** [https://choklingtersar.com](https://choklingtersar.com)  
+**Core teachings:** 4th Neten Chokling; filmmaker and lineage holder; Nyingma Dzogchen transmission  
 
 ### [Ngagi Wangpo](./ngagi-wangpo.md)
 **Website:** [https://en.wikipedia.org/wiki/Ngagi_Wangpo](https://en.wikipedia.org/wiki/Ngagi_Wangpo)  
 **Core teachings:** Ngagi Wangpo (Tibetan: ངག་གི་དབང་པོ, Wylie: Ngag gi dbang po, 1439 – 8 July 1491), also known as Chen-nga Tsenyepa (Wyli  
 
 ### [Ngakchang Rinpoche](./ngakchang-rinpoche.md)
+**Born:** 1952  
 **Nationality:** British  
+**Website:** [https://aroter.org](https://aroter.org)  
 **Core teachings:** Aro gTér lineage; Ngakpa non-monastic training  
 
 ### [Ngawang Namgyal](./ngawang-namgyal.md)
 **Website:** [https://en.wikipedia.org/wiki/Ngawang_Namgyal](https://en.wikipedia.org/wiki/Ngawang_Namgyal)  
 **Core teachings:** Ngawang Namgyal (Tibetan: ཞབས་དྲུང་ངག་དབང་རྣམ་རྒྱལ་, Wylie: zhabs drung ngag dbang rnam rgyal; alternative spellings inc  
-
-### [Ngawang Samten](./ngawang-samten.md)
-**Website:** [https://en.wikipedia.org/wiki/Ngawang_Samten](https://en.wikipedia.org/wiki/Ngawang_Samten)  
-**Core teachings:** Ngawang Samten is a Tibetan educationist, Tibetologist and the vice chancellor of the Central University for Tibetan Stu  
 
 ### [Ngawang Tashi Bapu](./ngawang-tashi-bapu.md)
 **Website:** [https://en.wikipedia.org/wiki/Ngawang_Tashi_Bapu](https://en.wikipedia.org/wiki/Ngawang_Tashi_Bapu)  
@@ -1243,6 +1481,7 @@ last_updated: "2026-06-01"
 ### [Nida Chenagtsang](./nida-chenagtsang.md)
 **Born:** 1971  
 **Nationality:** Tibetan  
+**Website:** [https://sorig.com](https://sorig.com)  
 **Core teachings:** Tibetan medicine (Sowa Rigpa); Ngakpa lay yogic tradition  
 
 ### [Niguma](./niguma.md)
@@ -1294,9 +1533,11 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Orgyen_Lingpa](https://en.wikipedia.org/wiki/Orgyen_Lingpa)  
 **Core teachings:** Orgyen Lingpa — spiritual teacher documented on Wikipedia.  
 
-### [Orgyen Tobgyal](./orgyen-tobgyal.md)
-**Website:** [https://en.wikipedia.org/wiki/Orgyen_Tobgyal](https://en.wikipedia.org/wiki/Orgyen_Tobgyal)  
-**Core teachings:** Orgyen Tobgyal — spiritual teacher documented on Wikipedia.  
+### [Orgyen Tobgyal Rinpoche](./orgyen-tobgyal.md)
+**Born:** 1951  
+**Nationality:** Tibetan  
+**Website:** [https://orgyentobgyal.com](https://orgyentobgyal.com)  
+**Core teachings:** Master of Chokling Tersar; biographer of Guru Rinpoche lineage holders; Nyingma Dzogchen transmission  
 
 ### [Pabongkhapa Déchen Nyingpo](./pabongkhapa-dechen-nyingpo.md)
 **Website:** [https://en.wikipedia.org/wiki/Pabongkhapa_D%C3%A9chen_Nyingpo](https://en.wikipedia.org/wiki/Pabongkhapa_D%C3%A9chen_Nyingpo)  
@@ -1309,10 +1550,6 @@ last_updated: "2026-06-01"
 ### [Padmasambhava](./padmasambhava.md)
 **Website:** [https://en.wikipedia.org/wiki/Padmasambhava](https://en.wikipedia.org/wiki/Padmasambhava)  
 **Core teachings:** Padmasambhava ('Born from a Lotus'), also known as Guru Rinpoche ('Precious Guru'), was a semi-legendary tantric Buddhis  
-
-### [Pagbalha Geleg Namgyai](./pagbalha-geleg-namgyai.md)
-**Website:** [https://en.wikipedia.org/wiki/Pagbalha_Geleg_Namgyai](https://en.wikipedia.org/wiki/Pagbalha_Geleg_Namgyai)  
-**Core teachings:** Pagbalha Geleg Namgyai (Tibetan: འཕགས་པ་ལྷ་དགེ་ལེགས་རྣམ་རྒྱལ་; Chinese: 帕巴拉·格列朗杰; born February 1940) is the 11th Qamdo   
 
 ### [Paltul Rinpoche](./paltul-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Paltul_Rinpoche](https://en.wikipedia.org/wiki/Paltul_Rinpoche)  
@@ -1361,6 +1598,7 @@ last_updated: "2026-06-01"
 **Core teachings:** Working with difficult emotions as the path; \"The places that scare you\" — leaning into groundlessness  
 
 ### [Pema Khandro](./pema-khandro.md)
+**Born:** 1975  
 **Nationality:** American  
 **Website:** [https://www.pemakhandro.org/](https://www.pemakhandro.org/)  
 **Core teachings:** Ngakpa non-monastic Vajrayana; Dakini Mountain retreats  
@@ -1391,22 +1629,20 @@ last_updated: "2026-06-01"
 **Website:** [https://chokgyurlingpa.org/](https://chokgyurlingpa.org/)  
 **Core teachings:** Taklung Kagyu lineage; Chokgyur Lingpa Foundation  
 
+### [Rabten Tulku Rinpoche](./rabten-tulku-rinpoche.md)
+**Born:** 1988  
+**Nationality:** Tibetan  
+**Website:** [https://www.rabten.eu/RabtenRinpoche_en.htm](https://www.rabten.eu/RabtenRinpoche_en.htm)  
+**Core teachings:** The extraordinary signs that occured when Geshe Rinpoche passed away in 1986 made his pupils realise that they were confronted not only with the passing away of a great teacher but that of a truly enlightened master. During the months after his death, many students experienced an unusual closeness of Geshe during their meditations.; Three years later, Gonsar Rinpoche, Geshe\u2019s dearest and closest disciple discovered Geshe Rinpoche's incarnation, and by a thorrough series of consultations to H.H.Dalai Lama and various other authorative sources out of 180 candidates Kelsang Tsering, the son of Mr. Tenzin Dargye and Mrs. Pasang Gyalmo, was confirmed as the true incarnation of Geshe Rabten Rinpoche.  
+
 ### [Rahob Tulku](./rahob-tulku.md)
 **Nationality:** Tibetan  
 **Core teachings:** Rahob Monastery lineage; Cross-tradition Buddhist study  
-
-### [Rajiv Mehrotra](./rajiv-mehrotra.md)
-**Website:** [https://en.wikipedia.org/wiki/Rajiv_Mehrotra](https://en.wikipedia.org/wiki/Rajiv_Mehrotra)  
-**Core teachings:** Rajiv Mehrotra is an Indian writer, television producer-director, documentary film maker, a personal student of the Dala  
 
 ### [Ranyak Patrul](./dzogchen-ranyak-patrul-rinpoche.md)
 **Born:** 1963  
 **Nationality:** Tibetan  
 **Core teachings:** Patrul Rinpoche lineage; Dzogchen Centre Belgium  
-
-### [Ratna Vajra Rinpoche](./ratna-vajra-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Ratna_Vajra_Rinpoche](https://en.wikipedia.org/wiki/Ratna_Vajra_Rinpoche)  
-**Core teachings:** Ratna Vajra Rinpoche — spiritual teacher documented on Wikipedia.  
 
 ### [Ratnākaraśānti](./ratnakarasanti.md)
 **Website:** [https://en.wikipedia.org/wiki/Ratn%C4%81kara%C5%9B%C4%81nti](https://en.wikipedia.org/wiki/Ratn%C4%81kara%C5%9B%C4%81nti)  
@@ -1415,10 +1651,6 @@ last_updated: "2026-06-01"
 ### [Rechung Dorje Drakpa](./rechung-dorje-drakpa.md)
 **Website:** [https://en.wikipedia.org/wiki/Rechung_Dorje_Drakpa](https://en.wikipedia.org/wiki/Rechung_Dorje_Drakpa)  
 **Core teachings:** Rechung Dorje Drakpa (Tibetan: རས་ཆུང་རྡོ་རྗེ་གྲགས་པ་, Wylie: ras chung rdo rje grags pa, THL: ré chung dor jé drak pa,   
-
-### [Reginald Ray](./reginald-ray.md)
-**Website:** [https://en.wikipedia.org/wiki/Reginald_Ray](https://en.wikipedia.org/wiki/Reginald_Ray)  
-**Core teachings:** Reginald Ray (born 1942) is an American Buddhist academic and teacher.  
 
 ### [Reting Rinpoche](./reting-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Reting_Rinpoche](https://en.wikipedia.org/wiki/Reting_Rinpoche)  
@@ -1453,13 +1685,27 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Rinchen_Zangpo](https://en.wikipedia.org/wiki/Rinchen_Zangpo)  
 **Core teachings:** Rinchen Zangpo — spiritual teacher documented on Wikipedia.  
 
-### [Rinpoche](./rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Rinpoche](https://en.wikipedia.org/wiki/Rinpoche)  
-**Core teachings:** Rinpoche — spiritual teacher documented on Wikipedia.  
+### [Ringu Tulku Rinpoche](./ringu-tulku-rinpoche.md)
+**Born:** 1952  
+**Nationality:** Tibetan  
+**Website:** [https://bodhicharya.org](https://bodhicharya.org)  
+**Core teachings:** Founder of Bodhicharya; widely traveled teacher; Nyingma / Kagyu Dzogchen transmission  
 
 ### [Rizong Rinpoche](./rizong-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Rizong_Rinpoche](https://en.wikipedia.org/wiki/Rizong_Rinpoche)  
 **Core teachings:** Rizong Rinpoche — spiritual teacher documented on Wikipedia.  
+
+### [Robert Thurman](./robert-thurman.md)
+**Born:** 1941  
+**Nationality:** Tibetan  
+**Website:** [https://bobthurman.com](https://bobthurman.com)  
+**Core teachings:** Columbia professor; Tibet House US co-founder; Gelug / academic teachings  
+
+### [Robina Courtin](./robina-courtin.md)
+**Born:** 1944  
+**Nationality:** Tibetan  
+**Website:** [https://robinacourtin.com](https://robinacourtin.com)  
+**Core teachings:** FPMT teacher; prison and outreach programs; Gelug / FPMT teachings  
 
 ### [Rongzom Chökyi Zangpo](./rongzom-chokyi-zangpo.md)
 **Website:** [https://en.wikipedia.org/wiki/Rongzom_Ch%C3%B6kyi_Zangpo](https://en.wikipedia.org/wiki/Rongzom_Ch%C3%B6kyi_Zangpo)  
@@ -1481,13 +1727,27 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Sakya_Trizin](https://en.wikipedia.org/wiki/Sakya_Trizin)  
 **Core teachings:** Sakya Trizin — spiritual teacher documented on Wikipedia.  
 
+### [Sakya Trizin Gyana Vajra Rinpoche](./gyana-vajra-rinpoche.md)
+**Born:** 1979  
+**Nationality:** Tibetan  
+**Website:** [https://sakya.org](https://sakya.org)  
+**Core teachings:** 42nd Sakya Trizin; co-head of Sakya lineage; Sakya teachings  
+
 ### [Sakya Trizin Ngawang Kunga](./sakya-trizin-ngawang-kunga.md)
 **Website:** [https://en.wikipedia.org/wiki/Sakya_Trizin_Ngawang_Kunga](https://en.wikipedia.org/wiki/Sakya_Trizin_Ngawang_Kunga)  
 **Core teachings:** Sakya Trizin Ngawang Kunga — spiritual teacher documented on Wikipedia.  
 
-### [Sakyong Mipham](./sakyong-mipham.md)
-**Website:** [https://en.wikipedia.org/wiki/Sakyong_Mipham](https://en.wikipedia.org/wiki/Sakyong_Mipham)  
-**Core teachings:** Sakyong Mipham — spiritual teacher documented on Wikipedia.  
+### [Sakya Trizin Ratna Vajra Rinpoche](./ratna-vajra-rinpoche.md)
+**Born:** 1974  
+**Nationality:** Tibetan  
+**Website:** [https://sakyatradition.org](https://sakyatradition.org)  
+**Core teachings:** 41st Sakya Trizin (head of Sakya); Sakya teachings  
+
+### [Sakyong Mipham Rinpoche](./sakyong-mipham.md)
+**Born:** 1962  
+**Nationality:** Tibetan  
+**Website:** [https://sakyong.com](https://sakyong.com)  
+**Core teachings:** Head of Shambhala lineage; Kagyu / Nyingma / Shambhala teachings  
 
 ### [Samdhong Rinpoche](./samdhong-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Samdhong_Rinpoche](https://en.wikipedia.org/wiki/Samdhong_Rinpoche)  
@@ -1526,10 +1786,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Shabkar_Tsokdruk_Rangdrol](https://en.wikipedia.org/wiki/Shabkar_Tsokdruk_Rangdrol)  
 **Core teachings:** Shabkar Tsokdruk Rangdrol — spiritual teacher documented on Wikipedia.  
 
-### [Shadow Network](./shadow-network.md)
-**Website:** [https://en.wikipedia.org/wiki/Shadow_Network](https://en.wikipedia.org/wiki/Shadow_Network)  
-**Core teachings:** Shadow Network — spiritual teacher documented on Wikipedia.  
-
 ### [Shamarpa](./shamarpa.md)
 **Website:** [https://en.wikipedia.org/wiki/Shamarpa](https://en.wikipedia.org/wiki/Shamarpa)  
 **Core teachings:** The Shamarpa (Tibetan: ཞྭ་དམར་པ་, Wylie: zhwa dmar pa; literally, \"Person (i.e. Holder) of the Red Crown\"), also known a  
@@ -1538,13 +1794,16 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Shashi_Dhoj_Tulachan](https://en.wikipedia.org/wiki/Shashi_Dhoj_Tulachan)  
 **Core teachings:** Shashi Dhoj Tulachan, called Guru Nawang Chhogyall Tenzin, is the spiritual leader of the Chhairo gompa, of Nyingma Tibe  
 
-### [Shechen Gyaltsab](./shechen-gyaltsab.md)
-**Website:** [https://en.wikipedia.org/wiki/Shechen_Gyaltsab](https://en.wikipedia.org/wiki/Shechen_Gyaltsab)  
-**Core teachings:** Shechen Gyaltsab (Tibetan: སེ་ཆེན་རྒྱལ་ཚབ; full name: Shechen Gyaltsab Gyurme Pema Namgyal; 1871–1926) was a principal l  
+### [Shechen Gyaltsab Rinpoche](./shechen-gyaltsab.md)
+**Born:** 1963  
+**Nationality:** Tibetan  
+**Website:** [https://shechen.org](https://shechen.org)  
+**Core teachings:** Shechen lineage holder; Nyingma teachings  
 
 ### [Shechen Rabjam](./shechen-rabjam.md)
 **Born:** 1967  
 **Nationality:** Tibetan  
+**Website:** [https://shechen.org](https://shechen.org)  
 **Core teachings:** Shechen Monastery leadership; Dilgo Khyentse lineage  
 
 ### [Shenpen Hookham](./shenpen-hookham.md)
@@ -1592,10 +1851,6 @@ last_updated: "2026-06-01"
 **Nationality:** Nepalese  
 **Core teachings:** Non-sectarian Buddhist tradition; Long retreat practice  
 
-### [Steven Seagal](./steven-seagal.md)
-**Website:** [https://en.wikipedia.org/wiki/Steven_Seagal](https://en.wikipedia.org/wiki/Steven_Seagal)  
-**Core teachings:** Steven Frederic Seagal ( sih-GAHL; born April 10, 1952) is an American actor, producer, screenwriter, martial artist, an  
-
 ### [Subhūti](./subhuti.md)
 **Website:** [https://en.wikipedia.org/wiki/Subh%C5%ABti](https://en.wikipedia.org/wiki/Subh%C5%ABti)  
 **Core teachings:** Subhūti — spiritual teacher documented on Wikipedia.  
@@ -1610,13 +1865,11 @@ last_updated: "2026-06-01"
 **Website:** [https://www.surya.org/](https://www.surya.org/)  
 **Core teachings:** Dzogchen Foundation teachings; Nyoshul Khenpo lineage  
 
-### [Tai Situ Changchub Gyaltsen](./tai-situ-changchub-gyaltsen.md)
-**Website:** [https://en.wikipedia.org/wiki/Tai_Situ_Changchub_Gyaltsen](https://en.wikipedia.org/wiki/Tai_Situ_Changchub_Gyaltsen)  
-**Core teachings:** Tai Situ Changchub Gyaltsen (Tibetan: ཏའི་སི་ཏུ་བྱང་ཆུབ་རྒྱལ་མཚན, Wylie: ta'i si tu byang chub rgyal mtshan) (1302 – 21   
-
 ### [Tai Situ Rinpoche](./tai-situ-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Tai_Situ_Rinpoche](https://en.wikipedia.org/wiki/Tai_Situ_Rinpoche)  
-**Core teachings:** Tai Situ Rinpoche — spiritual teacher documented on Wikipedia.  
+**Born:** 1954  
+**Nationality:** Tibetan  
+**Website:** [https://kagyuoffice.org](https://kagyuoffice.org)  
+**Core teachings:** Senior Karma Kagyu lineage holder; Mahamudra transmission holder; Karma Kagyu teachings  
 
 ### [Tai Situpa](./tai-situpa.md)
 **Website:** [https://en.wikipedia.org/wiki/Tai_Situpa](https://en.wikipedia.org/wiki/Tai_Situpa)  
@@ -1651,8 +1904,10 @@ last_updated: "2026-06-01"
 **Core teachings:** Tare Lhamo — spiritual teacher documented on Wikipedia.  
 
 ### [Tarthang Tulku](./tarthang-tulku.md)
-**Website:** [https://en.wikipedia.org/wiki/Tarthang_Tulku](https://en.wikipedia.org/wiki/Tarthang_Tulku)  
-**Core teachings:** Tarthang Tulku — spiritual teacher documented on Wikipedia.  
+**Born:** 1935  
+**Nationality:** Tibetan  
+**Website:** [https://nitartha.org](https://nitartha.org)  
+**Core teachings:** Founder of Nyingma organizations in California; Nyingma teachings  
 
 ### [Tashi Tsering (Australian Geshe)](./tashi-tsering.md)
 **Website:** [https://en.wikipedia.org/wiki/Tashi_Tsering_%28Australian_Geshe%29](https://en.wikipedia.org/wiki/Tashi_Tsering_%28Australian_Geshe%29)  
@@ -1679,8 +1934,10 @@ last_updated: "2026-06-01"
 **Core teachings:** Tenzin Jigme (Thutob Wangchuk) (Lhasa, 1948 – February 13, 1997) was a Tibetan tulku and the sixth Reting Rinpoche.  
 
 ### [Tenzin Palmo](./tenzin-palmo.md)
-**Website:** [https://en.wikipedia.org/wiki/Tenzin_Palmo](https://en.wikipedia.org/wiki/Tenzin_Palmo)  
-**Core teachings:** Jetsunma Tenzin Palmo (born 1943) is a bhikṣuṇī in the Drukpa Kagyu lineage of the Kagyu school of Tibetan Buddhism. She  
+**Born:** 1943  
+**Nationality:** Tibetan  
+**Website:** [https://tenzinpalmo.com](https://tenzinpalmo.com)  
+**Core teachings:** Dongyu Gatsal Ling founder; cave yogini; Drukpa Kagyu teachings  
 
 ### [Tenzin Phuntsok Rinpoche](./tenzin-phuntsok-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Tenzin_Phuntsok_Rinpoche](https://en.wikipedia.org/wiki/Tenzin_Phuntsok_Rinpoche)  
@@ -1700,14 +1957,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Tenzin_%C3%96sel_Hita](https://en.wikipedia.org/wiki/Tenzin_%C3%96sel_Hita)  
 **Core teachings:** Tenzin Ösel Hita y Torres (born 1985 in Bubión, Granada, Spain), is a Tibetan Buddhist tulku,  and spiritual teacher. He  
 
-### [Terma (religion)](./terma.md)
-**Website:** [https://en.wikipedia.org/wiki/Terma_%28religion%29](https://en.wikipedia.org/wiki/Terma_%28religion%29)  
-**Core teachings:** Terma (Tibetan: གཏེར་མ, Wylie: gter ma; \"hidden treasure\") are various forms of hidden teachings that are key to the Vaj  
-
-### [Tertön](./terton.md)
-**Website:** [https://en.wikipedia.org/wiki/Tert%C3%B6n](https://en.wikipedia.org/wiki/Tert%C3%B6n)  
-**Core teachings:** In Tibetan Buddhism, a Tertön (Tibetan: གཏེར་སྟོན་, Wylie: gter ston) is a person who is a discoverer of ancient hidden   
-
 ### [Tertön Sogyal](./terton-sogyal.md)
 **Website:** [https://en.wikipedia.org/wiki/Tert%C3%B6n_Sogyal](https://en.wikipedia.org/wiki/Tert%C3%B6n_Sogyal)  
 **Core teachings:** Tertön Sogyal Lerab Lingpa (Tibetan: གཏེར་སྟོན་བསོད་རྒྱལ་ལས་རབ་གླིང་པ་, Wylie: gter ston bsod rgyal las rab gling pa, 18  
@@ -1724,13 +1973,11 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Thinley_Norbu](https://en.wikipedia.org/wiki/Thinley_Norbu)  
 **Core teachings:** Thinley Norbu — spiritual teacher documented on Wikipedia.  
 
-### [Thrangu Rinpoche](./thrangu-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Thrangu_Rinpoche](https://en.wikipedia.org/wiki/Thrangu_Rinpoche)  
-**Core teachings:** Thrangu Rinpoche (Tibetan: ཁྲ་འགུ་, Wylie: Khra-'gu) (1933  – 4 June 2023) was a tulku (reincarnated lama) in the Kagyu   
-
 ### [Thubten Chodron](./thubten-chodron.md)
-**Website:** [https://en.wikipedia.org/wiki/Thubten_Chodron](https://en.wikipedia.org/wiki/Thubten_Chodron)  
-**Core teachings:** Thubten Chodron (德林 — De Lin), born Cheryl Greene, is an American Tibetan Buddhist nun, author, teacher, and the founder  
+**Born:** 1950  
+**Nationality:** Tibetan  
+**Website:** [https://thubtenchodron.org](https://thubtenchodron.org)  
+**Core teachings:** Abbess and author; Sravasti Abbey founder; Gelug / FPMT teachings  
 
 ### [Thubten Gyatso (Australian monk)](./thubten-gyatso.md)
 **Website:** [https://en.wikipedia.org/wiki/Thubten_Gyatso_%28Australian_monk%29](https://en.wikipedia.org/wiki/Thubten_Gyatso_%28Australian_monk%29)  
@@ -1744,13 +1991,11 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Thubten_Yeshe](https://en.wikipedia.org/wiki/Thubten_Yeshe)  
 **Core teachings:** Thubten Yeshe (1935–1984) was a Tibetan lama who, while exiled in Nepal, co-founded Kopan Monastery (1969) and the Found  
 
-### [Thubten Zopa Rinpoche](./thubten-zopa-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Thubten_Zopa_Rinpoche](https://en.wikipedia.org/wiki/Thubten_Zopa_Rinpoche)  
-**Core teachings:** Thubten Zopa Rinpoche (Tibetan: ཐུབ་བསྟན་བཟོད་པ་, Wylie: Thub-bstan Bzod-pa; born Dawa Chötar, 3 December 1945 – 13 Apri  
-
 ### [Thupten Jinpa](./thupten-jinpa.md)
-**Website:** [https://en.wikipedia.org/wiki/Thupten_Jinpa](https://en.wikipedia.org/wiki/Thupten_Jinpa)  
-**Core teachings:** Thupten Jinpa — spiritual teacher documented on Wikipedia.  
+**Born:** 1958  
+**Nationality:** Tibetan  
+**Website:** [https://thuptenjinpa.org](https://thuptenjinpa.org)  
+**Core teachings:** Principal English translator for the Dalai Lama; Gelug teachings  
 
 ### [Thupten Phelgye](./thupten-phelgye.md)
 **Website:** [https://en.wikipedia.org/wiki/Thupten_Phelgye](https://en.wikipedia.org/wiki/Thupten_Phelgye)  
@@ -1770,6 +2015,7 @@ last_updated: "2026-06-01"
 
 ### [Traktung Yeshe Dorje](./traktung-yeshe-dorje.md)
 **Nationality:** American  
+**Website:** [https://vajrayana.com](https://vajrayana.com)  
 **Core teachings:** Do Khyentse Yeshe Dorje lineage; Flaming Jewel sangha  
 
 ### [Traleg Kyabgon Rinpoche](./traleg-kyabgon-rinpoche.md)
@@ -1779,10 +2025,6 @@ last_updated: "2026-06-01"
 ### [Trijang Chocktrul Rinpoche](./trijang-chocktrul-rinpoche.md)
 **Website:** [https://en.wikipedia.org/wiki/Trijang_Chocktrul_Rinpoche](https://en.wikipedia.org/wiki/Trijang_Chocktrul_Rinpoche)  
 **Core teachings:** Kyabje Trijang Chocktrul Rinpoche (born October 15, 1982) is the current tulku of the third Trijang Rinpoche, and succee  
-
-### [Trijang Lobsang Yeshe Tenzin Gyatso](./trijang-lobsang-yeshe-tenzin-gyatso.md)
-**Website:** [https://en.wikipedia.org/wiki/Trijang_Lobsang_Yeshe_Tenzin_Gyatso](https://en.wikipedia.org/wiki/Trijang_Lobsang_Yeshe_Tenzin_Gyatso)  
-**Core teachings:** The Third Trijang Rinpoche, Lobsang Yeshe Tenzin Gyatso (1901–1981) was a Gelugpa Lama and a direct disciple of Pabongkh  
 
 ### [Trinley Thaye Dorje](./trinley-thaye-dorje.md)
 **Website:** [https://en.wikipedia.org/wiki/Trinley_Thaye_Dorje](https://en.wikipedia.org/wiki/Trinley_Thaye_Dorje)  
@@ -1849,9 +2091,14 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Tulku_Dragpa_Gyaltsen](https://en.wikipedia.org/wiki/Tulku_Dragpa_Gyaltsen)  
 **Core teachings:** Tulku Dragpa Gyaltsen — spiritual teacher documented on Wikipedia.  
 
+### [Tulku Ridgzin Pema Rinpoche](./tulku-ridgzin-pema-rinpoche.md)
+**Nationality:** Tibetan  
+**Core teachings:** Listed among Rigpa-affiliated teachers; Nyingma Dzogchen transmission  
+
 ### [Tulku Sang-ngag](./tulku-sang-ngag.md)
 **Born:** 1952  
 **Nationality:** Tibetan  
+**Website:** [https://ewam.org](https://ewam.org)  
 **Core teachings:** Namchak lineage meditation; Dzogchen and scholarship  
 
 ### [Tulku Thadral](./tulku-thadral.md)
@@ -1871,6 +2118,38 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Vairotsana](https://en.wikipedia.org/wiki/Vairotsana)  
 **Core teachings:** Vairotsana (Tibetan: བཻ་རོ་ཙ་ན་, Wylie: ba gor bai ro tsa na) was a lotsawa or \"translator\" living during the reign of K  
 
+### [Ven. Fabio Poza](./fabio-poza--all-spanish-centers.md)
+**Website:** [https://fpmt.org/centers/spain/](https://fpmt.org/centers/spain/)  
+**Core teachings:** Ven. Fabio Poza. FPMT Resident Teacher at FPMT.  
+
+### [Ven. Fedor Stracke](./fedor-stracke--aryatara-institut.md)
+**Website:** [https://fpmt.org/centers/germany/#ati](https://fpmt.org/centers/germany/#ati)  
+**Core teachings:** Ven. Fedor Stracke. FPMT Resident Teacher at FPMT.  
+
+### [Ven. Olivier Rossi](./olivier-rossi--centro-muni-gyana.md)
+**Website:** [https://centromunigyana.it/](https://centromunigyana.it/)  
+**Core teachings:** Ven. Olivier Rossi. FPMT Resident Teacher at FPMT.  
+
+### [Ven. Tenzin Thegchog](./tenzin-thegchog--tushita-meditation-centre.md)
+**Website:** [https://fpmt.org/centers/india/](https://fpmt.org/centers/india/)  
+**Core teachings:** Ven. Tenzin Thegchog. FPMT Resident Teacher at FPMT.  
+
+### [Ven. Thubten Gyalmo](./thubten-gyalmo--ganden-do-ngag-shedrup-ling.md)
+**Website:** [https://fpmt.org/centers/mongolia/](https://fpmt.org/centers/mongolia/)  
+**Core teachings:** Ven. Thubten Gyalmo. FPMT Resident Teacher at FPMT.  
+
+### [Ven. Thubten Khadro](./thubten-khadro--yeshin-norbu-center.md)
+**Website:** [https://fpmt.org/centers/sweden/](https://fpmt.org/centers/sweden/)  
+**Core teachings:** Ven. Thubten Khadro. FPMT Resident Teacher at FPMT.  
+
+### [Venerable Chokyi](./chokyi--tara-meditation-center.md)
+**Website:** [https://fpmt.org/centers/australia/#wa](https://fpmt.org/centers/australia/#wa)  
+**Core teachings:** Venerable Chokyi. FPMT Resident Teacher at FPMT.  
+
+### [Venerable Dondrub](./dondrub--buddha-house.md)
+**Website:** [https://fpmt.org/centers/australia/#sa](https://fpmt.org/centers/australia/#sa)  
+**Core teachings:** Venerable Dondrub. FPMT Resident Teacher at FPMT.  
+
 ### [Vimalamitra](./vimalamitra.md)
 **Website:** [https://en.wikipedia.org/wiki/Vimalamitra](https://en.wikipedia.org/wiki/Vimalamitra)  
 **Core teachings:** Vimalamitra — spiritual teacher documented on Wikipedia.  
@@ -1878,10 +2157,6 @@ last_updated: "2026-06-01"
 ### [Virūpa](./virupa.md)
 **Website:** [https://en.wikipedia.org/wiki/Vir%C5%ABpa](https://en.wikipedia.org/wiki/Vir%C5%ABpa)  
 **Core teachings:** Virupa (Sanskrit: Virūpa; Tib. bi ru pa or bir wa pa, lit. 'ugly one'), also known as Virupaksa and Tutop Wangchuk, was   
-
-### [Voice for the Voiceless (book)](./voice-for-the-voiceless.md)
-**Website:** [https://en.wikipedia.org/wiki/Voice_for_the_Voiceless_%28book%29](https://en.wikipedia.org/wiki/Voice_for_the_Voiceless_%28book%29)  
-**Core teachings:** Voice for the Voiceless (book) — spiritual teacher documented on Wikipedia.  
 
 ### [Wangchen Tenzin](./wangchen-tenzin.md)
 **Website:** [https://en.wikipedia.org/wiki/Wangchen_Tenzin](https://en.wikipedia.org/wiki/Wangchen_Tenzin)  
@@ -1900,9 +2175,16 @@ last_updated: "2026-06-01"
 **Nationality:** German  
 **Core teachings:** German-language Dharma books and meditation instruction; Bridging Tibetan Buddhism and psychotherapy  
 
+### [Yangsi Rinpoche](./yangsi-rinpoche--maitripa-college.md)
+**Nationality:** Tibetan  
+**Website:** [http://www.maitripa.org](http://www.maitripa.org)  
+**Core teachings:** Yangsi Rinpoche. FPMT Resident Teacher at FPMT.  
+
 ### [Yangthang Rinpoche](./yangthang-rinpoche.md)
-**Website:** [https://en.wikipedia.org/wiki/Yangthang_Rinpoche](https://en.wikipedia.org/wiki/Yangthang_Rinpoche)  
-**Core teachings:** Yangthang Rinpoche — spiritual teacher documented on Wikipedia.  
+**Born:** 1948  
+**Nationality:** Tibetan  
+**Website:** [https://sakyatradition.org](https://sakyatradition.org)  
+**Core teachings:** Senior Sakya master; Sakya teachings  
 
 ### [Yeshe Gyatso](./yeshe-gyatso.md)
 **Website:** [https://en.wikipedia.org/wiki/Yeshe_Gyatso](https://en.wikipedia.org/wiki/Yeshe_Gyatso)  
@@ -2161,6 +2443,7 @@ last_updated: "2026-06-01"
 ### [Bardor Tulku] (1949–?)(./third-bardor-tulku-rinpoche.md)
 **Born:** 1949  
 **Nationality:** Tibetan  
+**Website:** [https://ktbuddhistcenter.org](https://ktbuddhistcenter.org)  
 **Core teachings:** Barom Kagyu treasure teachings; Kunzang Palchen Ling  
 
 ### [Choekyi Gyaltsen, 10th Panchen Lama](./choekyi-gyaltsen-10th-panchen-lama.md)
@@ -2173,7 +2456,8 @@ last_updated: "2026-06-01"
 **Website:** [https://www.shambhala.org/](https://www.shambhala.org/)  
 **Core teachings:** Crazy wisdom — the spontaneous transmission beyond conventional expectations; Shambhala — the path of enlightened society rooted in Basic Goodness  
 
-### [Daniel Brown](./daniel-brown.md)
+### [Daniel Brown] (1947–?)(./daniel-brown.md)
+**Born:** 1947  
 **Nationality:** American  
 **Core teachings:** Trauma and meditation integration; Hypnosis and behavioral medicine  
 
@@ -2191,6 +2475,7 @@ last_updated: "2026-06-01"
 ### [Dudjom Pema Zhepa] (1990–?)(./dudjom-pema-zhepa.md)
 **Born:** 1990  
 **Nationality:** Tibetan  
+**Website:** [https://dudjomrinpoche.org](https://dudjomrinpoche.org)  
 **Core teachings:** Dudjom Tersar lineage; Global empowerment ceremonies  
 
 ### [Ensapa Lobsang Döndrup, 3rd Panchen Lama](./ensapa-lobsang-dondrup-3rd-panchen-lama.md)
@@ -2202,6 +2487,11 @@ last_updated: "2026-06-01"
 **Nationality:** Tibetan  
 **Core teachings:** The Jewel Ornament of Liberation - synthesis of all Mahayana paths; Integration of Kadampa Lam Rim with Mahamudra  
 
+### [Geshe Rabten Rinpoche] (?–1986)(./geshe-rabten.md)
+**Nationality:** Tibetan  
+**Website:** [https://www.rabten.eu/GesheRabten_en.htm](https://www.rabten.eu/GesheRabten_en.htm)  
+**Core teachings:** \"From the time I was a small child, I met monks in their maroon robes returning from the great monastic universities near Lhasa. I admired them very much. I also occasionally visited the large monastery in our region; and when I watched the monks debating, I was again filled with admiration. When I was about fifteen years old I began to notice how simple, pure and efficient their lives were. I also saw how my own home life, in comparison, was so complicated and demanding of tasks that were never finished. In order to be counted as a qualified monk in the nearby Dhargye Monastery, one had to spend at least three to four years studying and training one's mind in the Buddha Dharma in one of the three monastic universities near Lhasa. With the thought of becoming such a monk in Dhargye Monastery, I decided at the age of seventeen to go to one of these monastic universities, although at that time I had no desire to become greatly learned in the Dharma\".; Extract from Geshe Rabten's Biography, \"Life of a Tibetan Monk\", Edition Rabten  
+
 ### [Gesshin Prabhasa Dharma (Anna Cox)](./prabhasa-dharma.md)
 **Nationality:** American  
 **Core teachings:** Zen and Tibetan practice synthesis; Women's transmission in American Buddhism  
@@ -2210,6 +2500,12 @@ last_updated: "2026-06-01"
 **Born:** 1925  
 **Nationality:** Tibetan  
 **Core teachings:** Palyul Nyingma lineage; Dzogchen retreat practice  
+
+### [Je Tsongkhapa] (1357–1419)(./je-tsongkhapa.md)
+**Born/Died:** 1357–1419  
+**Nationality:** Tibetan  
+**Website:** [https://www.rabten.eu/geden/index_en.htm](https://www.rabten.eu/geden/index_en.htm)  
+**Core teachings:** Je Tsongkhapa (1357–1419), known as the Jewel Ornament of the Sages of the Land of Snow, was the founder of the Gelug tradition. He appears in the Rabten Choeling transmission lineage as the source of the New Kadampa teachings continued through Trijang Rinpoche, Geshe Rabten, Gonsar Rinpoche, and Rabten Tulku Rinpoche.  
 
 ### [Jetsun Pema (born 1940)](./jetsun-pema.md)
 **Website:** [https://en.wikipedia.org/wiki/Jetsun_Pema_%28born_1940%29](https://en.wikipedia.org/wiki/Jetsun_Pema_%28born_1940%29)  
@@ -2230,6 +2526,12 @@ last_updated: "2026-06-01"
 ### [Khedrup Gelek Pelzang, 1st Panchen Lama](./khedrup-gelek-pelzang-1st-panchen-lama.md)
 **Website:** [https://en.wikipedia.org/wiki/Khedrup_Gelek_Pelzang%2C_1st_Panchen_Lama](https://en.wikipedia.org/wiki/Khedrup_Gelek_Pelzang%2C_1st_Panchen_Lama)  
 **Core teachings:** Khedrup Gelek Pelzang, 1st Panchen Lama (1385–1438 CE) – better known as Khedrup Je – was one of the main disciples of J  
+
+### [Kyabje Trijang Rinpoche] (1901–1981)(./trijang-lobsang-yeshe-tenzin-gyatso.md)
+**Born/Died:** 1901–1981  
+**Nationality:** Tibetan  
+**Website:** [https://www.rabten.eu/TrijangDorjeChang_en.htm](https://www.rabten.eu/TrijangDorjeChang_en.htm)  
+**Core teachings:** At the time when Buddha was living his life as Prince Siddhartha in the palace of his father he made a request to tour his kingdom. On three occasions the king arranged visits for his son to various destinations in Magada, carefully preparing in advance every detail to make sure that his son would not encounter any unpleasant sights. Nevertheless on these three occasions Prince Siddhartha was confronted with sickness, old age and death. He asked his friend and charioteer, Channa, about the meaning of these unexpected sights and each time Channa replied with the appropriate answer, leading the Prince to a complete realisation of suffering. Filled with renunciation, the Prince secretly fled from the palace, leaving all his attendants and friends behind, with the exception of Channa and his horse who were the only ones allowed to accompany him.; After Buddha's enlightenment Channa became his disciple and attained the state of an Arhat. This closest friend of Buddha Shakyamuni continued to serve the Buddha's teachings in innumerable incarnations, repeatedly appearing as a key master for the pure continuation of the teachings.  
 
 ### [Lachen Gomchen Rinpoche] (1867–1947)(./lachen-gomchen-rinpoche.md)
 **Born/Died:** 1867–1947  
@@ -2266,6 +2568,7 @@ last_updated: "2026-06-01"
 ### [Lopon Tenzin Namdak] (1925–2025)(./lopon-tenzin-namdak.md)
 **Born/Died:** 1925–2025  
 **Nationality:** Tibetan  
+**Website:** [https://ligmincha.org](https://ligmincha.org)  
 **Core teachings:** Bon Dzogchen and Mother Tantras; Menri Monastery education  
 
 ### [Milarepa] (1052–1135)(./milarepa.md)
@@ -2312,10 +2615,6 @@ last_updated: "2026-06-01"
 **Website:** [https://www.rigpa.org/](https://www.rigpa.org/)  
 **Core teachings:** Dzogchen — the luminous nature of mind; The bardos — intermediate states including death  
 
-### [Succession of the 14th Dalai Lama](./succession-of-the-14th-dalai-lama.md)
-**Website:** [https://en.wikipedia.org/wiki/Succession_of_the_14th_Dalai_Lama](https://en.wikipedia.org/wiki/Succession_of_the_14th_Dalai_Lama)  
-**Core teachings:** Succession of the 14th Dalai Lama — spiritual teacher documented on Wikipedia.  
-
 ### [Sönam Choklang, 2nd Panchen Lama](./sonam-choklang-2nd-panchen-lama.md)
 **Website:** [https://en.wikipedia.org/wiki/S%C3%B6nam_Choklang%2C_2nd_Panchen_Lama](https://en.wikipedia.org/wiki/S%C3%B6nam_Choklang%2C_2nd_Panchen_Lama)  
 **Core teachings:** Sönam Choklang (1439–1504) was a Tibetan Buddhist religious leader. He was from Tsang Province. He was posthumously reco  
@@ -2323,6 +2622,12 @@ last_updated: "2026-06-01"
 ### [Tenpai Wangchuk, 8th Panchen Lama](./tenpai-wangchuk-8th-panchen-lama.md)
 **Website:** [https://en.wikipedia.org/wiki/Tenpai_Wangchuk%2C_8th_Panchen_Lama](https://en.wikipedia.org/wiki/Tenpai_Wangchuk%2C_8th_Panchen_Lama)  
 **Core teachings:** Tenpai Wangchuk, 8th Panchen Lama — spiritual teacher documented on Wikipedia.  
+
+### [Thrangu Rinpoche] (1933–2023)(./thrangu-rinpoche.md)
+**Born/Died:** 1933–2023  
+**Nationality:** Tibetan  
+**Website:** [https://thrangu.org](https://thrangu.org)  
+**Core teachings:** Major Karma Kagyu teacher; author of Mahamudra texts; Karma Kagyu teachings  
 
 ### [Thubten Choekyi Nyima, 9th Panchen Lama](./thubten-choekyi-nyima-9th-panchen-lama.md)
 **Website:** [https://en.wikipedia.org/wiki/Thubten_Choekyi_Nyima%2C_9th_Panchen_Lama](https://en.wikipedia.org/wiki/Thubten_Choekyi_Nyima%2C_9th_Panchen_Lama)  
@@ -2340,14 +2645,11 @@ last_updated: "2026-06-01"
 ### [Tulku Thondup] (1939–?)(./tulku-thondup.md)
 **Born:** 1939  
 **Nationality:** Tibetan  
+**Website:** [https://tulku.org](https://tulku.org)  
 **Core teachings:** Nyingma text translation; Healing and peaceful death  
 
 ### [Tulku Urgyen Rinpoche] (1920–1996)(./tulku-urgyen.md)
 **Born/Died:** 1920–1996  
 **Nationality:** Tibetan  
 **Core teachings:** Dzogchen pointing-out instructions; Mahamudra recognition  
-
-### [Yoddha (1992 film)](./yoddha.md)
-**Website:** [https://en.wikipedia.org/wiki/Yoddha_%281992_film%29](https://en.wikipedia.org/wiki/Yoddha_%281992_film%29)  
-**Core teachings:** Yoddha (1992 film) — spiritual teacher documented on Wikipedia.  
 

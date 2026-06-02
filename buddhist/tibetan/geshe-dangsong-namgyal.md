@@ -34,6 +34,8 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-india
+  - user-curated-dzogchen
+  - bon
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

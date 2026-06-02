@@ -25,13 +25,18 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://sorig.com"
 online_teachings: true
 tags:
   - dzogchen
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - bon
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_associated
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

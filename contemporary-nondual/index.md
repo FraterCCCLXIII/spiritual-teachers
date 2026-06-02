@@ -1,13 +1,13 @@
 ---
 id: contemporary-nondual-index
 title: "Contemporary Nondual (Western)"
-description: "137 teachers"
+description: "136 teachers"
 last_updated: "2026-06-01"
 ---
 
 # Contemporary Nondual (Western)
 
-**137 teachers** &nbsp;|&nbsp; 🟢 130 living &nbsp;|&nbsp; ⚫ 7 historical
+**136 teachers** &nbsp;|&nbsp; 🟢 129 living &nbsp;|&nbsp; ⚫ 7 historical
 
 ---
 
@@ -292,10 +292,6 @@ last_updated: "2026-06-01"
 ### [Joseph Sadony](./joseph-sadony.md)
 **Website:** [https://www.spiritualteachers.org/joseph-sadony/](https://www.spiritualteachers.org/joseph-sadony/)  
 **Core teachings:** 3-star rating on SpiritualTeachers.org; Joseph Sadony is profiled on SpiritualTeachers.org.  
-
-### [Joshua Newton (writer)](./joshua-newton.md)
-**Website:** [https://en.wikipedia.org/wiki/Joshua_Newton_%28writer%29](https://en.wikipedia.org/wiki/Joshua_Newton_%28writer%29)  
-**Core teachings:** Joshua Newton (writer) — spiritual teacher documented on Wikipedia.  
 
 ### [Judith Ansara](./judith-ansara.md)
 **Website:** [https://www.sacredunion.com/](https://www.sacredunion.com/)  

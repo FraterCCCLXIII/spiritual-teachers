@@ -2,7 +2,7 @@
 id: dzigar-kongtrul-rinpoche
 name: Dzigar Kongtrul Rinpoche
 photo_url: ""
-born: null
+born: "1964"
 died: null
 status: living
 nationality: Tibetan
@@ -32,6 +32,11 @@ tags:
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - nyingma
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_associated
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

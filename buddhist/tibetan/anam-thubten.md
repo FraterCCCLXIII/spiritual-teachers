@@ -2,7 +2,7 @@
 id: anam-thubten
 name: Anam Thubten
 photo_url: ""
-born: null
+born: "1958"
 died: null
 status: living
 nationality: Tibetan
@@ -32,6 +32,8 @@ tags:
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - nyingma
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

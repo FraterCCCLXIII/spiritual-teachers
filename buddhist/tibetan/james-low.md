@@ -2,7 +2,7 @@
 id: james-low
 name: James Low
 photo_url: ""
-born: null
+born: "1945"
 died: null
 status: living
 nationality: Scottish
@@ -26,7 +26,7 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://simplybeing.co.uk"
 online_teachings: true
 tags:
   - dzogchen
@@ -34,6 +34,11 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - user-curated-dzogchen
+  - western
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

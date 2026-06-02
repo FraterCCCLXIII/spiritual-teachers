@@ -80,6 +80,10 @@ tags:
   - women
   - wikipedia-import
   - rawlinson-enlightened-masters
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - cross_tradition
+  - tibetan-teachers-roster
 era: contemporary
 nondual_emphasis: moderate
 docusaurus_category: buddhist/tibetan

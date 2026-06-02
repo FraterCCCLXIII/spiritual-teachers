@@ -51,11 +51,15 @@ tags:
   - psychology
   - north-america
   - contemporary
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - western
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: contemporary-nondual
 profile_completeness: full
-last_updated: "2026-05-31"
+last_updated: "2026-06-01"
 sources:
   - "https://lochkelly.org/"
 ---

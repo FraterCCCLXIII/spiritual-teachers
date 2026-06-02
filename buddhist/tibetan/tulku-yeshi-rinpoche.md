@@ -38,6 +38,10 @@ tags:
   - poetry
   - healing
   - region-united-states
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - nyingma
+  - mahamudra_associated
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

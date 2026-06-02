@@ -36,6 +36,8 @@ tags:
   - historical
   - sikkim
   - region-tibet-sikkim
+  - user-curated-dzogchen
+  - nyingma
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

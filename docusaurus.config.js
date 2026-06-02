@@ -1,6 +1,5 @@
 // @ts-check
 const {themes: prismThemes} = require('prism-react-renderer');
-
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Spiritual Teachers',
@@ -17,6 +16,23 @@ const config = {
     defaultLocale: 'en',
     locales: ['en'],
   },
+
+  plugins: [
+    require.resolve('./src/plugins/searchDevFix'),
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['en'],
+        highlightSearchTermsOnTargetPage: true,
+        explicitSearchResultPath: true,
+        docsRouteBasePath: '/',
+        indexDocs: true,
+        searchBarShortcut: true,
+        searchBarShortcutHint: true,
+      },
+    ],
+  ],
 
   presets: [
     [
@@ -78,10 +94,14 @@ const config = {
             position: 'left',
             label: 'Taxonomy',
           },
+          {
+            type: 'search',
+            position: 'right',
+          },
         ],
       },
       footer: {
-        style: 'dark',
+        style: 'light',
         links: [
           {
             title: 'Browse',

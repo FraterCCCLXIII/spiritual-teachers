@@ -1,13 +1,13 @@
 ---
 id: other-traditions-index
 title: "Other Traditions"
-description: "198 teachers"
+description: "175 teachers"
 last_updated: "2026-06-01"
 ---
 
 # Other Traditions
 
-**198 teachers** &nbsp;|&nbsp; 🟢 192 living &nbsp;|&nbsp; ⚫ 6 historical
+**175 teachers** &nbsp;|&nbsp; 🟢 169 living &nbsp;|&nbsp; ⚫ 6 historical
 
 ---
 
@@ -226,58 +226,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh](https://en.wikipedia.org/wiki/Guru_Gobind_Singh)  
 **Core teachings:** Guru Gobind Singh — spiritual teacher documented on Wikipedia.  
 
-### [Guru Gobind Singh Bhawan](./guru-gobind-singh-bhawan.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Bhawan](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Bhawan)  
-**Core teachings:** Guru Gobind Singh Bhawan — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Children's Foundation](./guru-gobind-singh-childrens-foundation.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Children%27s_Foundation](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Children%27s_Foundation)  
-**Core teachings:** Guru Gobind Singh Children's Foundation — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Hospital, Patna City](./guru-gobind-singh-hospital-patna-city.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Hospital%2C_Patna_City](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Hospital%2C_Patna_City)  
-**Core teachings:** Guru Gobind Singh Hospital, Patna City — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Indraprastha University](./guru-gobind-singh-indraprastha-university.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Indraprastha_University](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Indraprastha_University)  
-**Core teachings:** Guru Gobind Singh Indraprastha University — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Khalsa College](./guru-gobind-singh-khalsa-college.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Khalsa_College](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Khalsa_College)  
-**Core teachings:** Guru Gobind Singh Khalsa College — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Marg](./guru-gobind-singh-marg.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Marg](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Marg)  
-**Core teachings:** Guru Gobind Singh Marg — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Medical College](./guru-gobind-singh-medical-college.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Medical_College](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Medical_College)  
-**Core teachings:** Guru Gobind Singh Medical College — spiritual teacher documented on Wikipedia.  
-
-### [Guru Gobind Singh Polytechnic, Nasik](./guru-gobind-singh-polytechnic-nasik.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Polytechnic%2C_Nasik](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Polytechnic%2C_Nasik)  
-**Core teachings:** Guru Gobind Singh Foundation was set up in 1978 by the prominent and illustrious Punjabi residents of Nasik with the pri  
-
-### [Guru Gobind Singh Refinery](./guru-gobind-singh-refinery.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Refinery](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Refinery)  
-**Core teachings:** Guru Gobind Singh Refinery (GGSR) is a joint venture refinery owned by HMEL, a joint venture between HPCL and Mittal Ene  
-
-### [Guru Gobind Singh Stadium](./guru-gobind-singh-stadium.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Stadium](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Stadium)  
-**Core teachings:** Guru Gobind Singh Stadium is a multi-purpose stadium in Jalandhar, in the Indian Punjab state. It is currently used for   
-
-### [Guru Gobind Singh Stadium, Nanded](./guru-gobind-singh-stadium-nanded.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Stadium%2C_Nanded](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Stadium%2C_Nanded)  
-**Core teachings:** The Guru Gobind Singh Stadium is one of the main sports venues in Nanded, in the Indian state of Maharashtra. It is used  
-
-### [Guru Gobind Singh Super Thermal Power Plant](./guru-gobind-singh-super-thermal-power-plant.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Super_Thermal_Power_Plant](https://en.wikipedia.org/wiki/Guru_Gobind_Singh_Super_Thermal_Power_Plant)  
-**Core teachings:** Guru Gobind Singh Super Thermal Power Plant is located at Ghanauli near Ropar in Punjab. The power plant is one of the c  
-
-### [Guru Granth Sahib](./guru-granth-sahib.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Granth_Sahib](https://en.wikipedia.org/wiki/Guru_Granth_Sahib)  
-**Core teachings:** The Guru Granth Sahib (Punjabi: ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ, pronounced [ɡʊɾuː ɡɾənt̪ʰᵊ säː(ɦ)(ɪ)bᵊ(˦)]) is the central holy religi  
-
 ### [Guru Har Krishan](./guru-har-krishan.md)
 **Website:** [https://en.wikipedia.org/wiki/Guru_Har_Krishan](https://en.wikipedia.org/wiki/Guru_Har_Krishan)  
 **Core teachings:** Guru Har Krishan (Gurmukhi: ਗੁਰੂ ਹਰਿ ਕ੍ਰਿਸ਼ਨ, pronunciation: [ɡʊruː həɾ kɾɪʃən]; 7 July 1656–30 March 1664) also known a  
@@ -294,25 +242,9 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Guru_Nanak](https://en.wikipedia.org/wiki/Guru_Nanak)  
 **Core teachings:** Gurū Nānak (15 April 1469 – 22 September 1539; Gurmukhi: ਗੁਰੂ ਨਾਨਕ), also known as Bābā Nānak (Father Nanak), was an Ind  
 
-### [Guru Nanak College Ground](./guru-nanak-college-ground.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_College_Ground](https://en.wikipedia.org/wiki/Guru_Nanak_College_Ground)  
-**Core teachings:** Guru Nanak College Ground is a cricket ground located in the Guru Nanak College premises in Velachery, Chennai. It is na  
-
-### [Guru Nanak Dev Engineering College, Bidar](./guru-nanak-dev-engineering-college-bidar.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Dev_Engineering_College%2C_Bidar](https://en.wikipedia.org/wiki/Guru_Nanak_Dev_Engineering_College%2C_Bidar)  
-**Core teachings:** Guru Nanak Dev Engineering College (abbreviation GNDEC) is a centre of technical education, in Bidar, Karnataka. It was   
-
-### [Guru Nanak Dev Engineering College, Ludhiana](./guru-nanak-dev-engineering-college-ludhiana.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Dev_Engineering_College%2C_Ludhiana](https://en.wikipedia.org/wiki/Guru_Nanak_Dev_Engineering_College%2C_Ludhiana)  
-**Core teachings:** Guru Nanak Dev Engineering College (GNDEC or GNE Ludhiana) is one of the oldest engineering institutions of the northern  
-
 ### [Guru Nanak Dev Thermal Plant](./guru-nanak-dev-thermal-plant.md)
 **Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Dev_Thermal_Plant](https://en.wikipedia.org/wiki/Guru_Nanak_Dev_Thermal_Plant)  
 **Core teachings:** The Guru Nanak Dev Thermal Plant at Bathinda was one of the three coal-fired thermal power stations in Punjab (the other  
-
-### [Guru Nanak Dev University](./guru-nanak-dev-university.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Dev_University](https://en.wikipedia.org/wiki/Guru_Nanak_Dev_University)  
-**Core teachings:** Guru Nanak Dev University (Punjabi: ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ) is a Public State University in Amritsar, Punjab, India. T  
 
 ### [Guru Nanak Gurpurab](./guru-nanak-gurpurab.md)
 **Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab](https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab)  
@@ -321,18 +253,6 @@ last_updated: "2026-06-01"
 ### [Guru Nanak Home for Handicapped Children](./guru-nanak-home-for-handicapped-children.md)
 **Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Home_for_Handicapped_Children](https://en.wikipedia.org/wiki/Guru_Nanak_Home_for_Handicapped_Children)  
 **Core teachings:** Guru Nanak Home for Handicapped Children (GNH) is a charitable institution in Ranchi, Jharkhand, India, providing free m  
-
-### [Guru Nanak Khalsa College of Arts, Science & Commerce](./guru-nanak-khalsa-college-of-arts-science-commerce.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Khalsa_College_of_Arts%2C_Science_%26_Commerce](https://en.wikipedia.org/wiki/Guru_Nanak_Khalsa_College_of_Arts%2C_Science_%26_Commerce)  
-**Core teachings:** Guru Nanak Khalsa College is an affiliate college of University of Mumbai in Matunga, Mumbai. It offers undergraduate, M  
-
-### [Guru Nanak Nishkam Sevak Jatha](./guru-nanak-nishkam-sevak-jatha.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Nishkam_Sevak_Jatha](https://en.wikipedia.org/wiki/Guru_Nanak_Nishkam_Sevak_Jatha)  
-**Core teachings:** Guru Nanak Nishkam Sevak Jatha operates three Sikh gurdwaras in the United Kingdom, two in India and one in Kenya. The g  
-
-### [Guru Nanak Sikh Academy](./guru-nanak-sikh-academy.md)
-**Website:** [https://en.wikipedia.org/wiki/Guru_Nanak_Sikh_Academy](https://en.wikipedia.org/wiki/Guru_Nanak_Sikh_Academy)  
-**Core teachings:** Guru Nanak Sikh Academy is a mixed Sikh all-through school and sixth form. It is located in the Hayes area of the London  
 
 ### [Guru Ram Das](./guru-ram-das.md)
 **Website:** [https://en.wikipedia.org/wiki/Guru_Ram_Das](https://en.wikipedia.org/wiki/Guru_Ram_Das)  
@@ -586,10 +506,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Purana_Kassapa](https://en.wikipedia.org/wiki/Purana_Kassapa)  
 **Core teachings:** Purana Kassapa (IAST: Pūrṇa Kāśyapa; Pali: Pūraṇa Kassapa) was an Indian ascetic teacher who lived around the 6th centur  
 
-### [Radha Soami Satsang Beas](./radha-soami-satsang-beas.md)
-**Website:** [https://en.wikipedia.org/wiki/Radha_Soami_Satsang_Beas](https://en.wikipedia.org/wiki/Radha_Soami_Satsang_Beas)  
-**Core teachings:** Radha Soami Satsang Beas — spiritual teacher documented on Wikipedia.  
-
 ### [Rajesh Bhola](./rajesh-bhola.md)
 **Website:** [https://en.wikipedia.org/wiki/Rajesh_Bhola](https://en.wikipedia.org/wiki/Rajesh_Bhola)  
 **Core teachings:** Rajesh Bhola (born 26 December 1958) is a social worker, psychotherapist, journalist, author, columnist and writer on sp  
@@ -686,10 +602,6 @@ last_updated: "2026-06-01"
 **Website:** [https://en.wikipedia.org/wiki/Shuddhananda_Bharati](https://en.wikipedia.org/wiki/Shuddhananda_Bharati)  
 **Core teachings:** Shuddhananda Bharati — spiritual teacher documented on Wikipedia.  
 
-### [Sikh gurus](./sikh-gurus.md)
-**Website:** [https://en.wikipedia.org/wiki/Sikh_gurus](https://en.wikipedia.org/wiki/Sikh_gurus)  
-**Core teachings:** The Sikh gurus (Punjabi: ਸਿੱਖ ਗੁਰੂ; Hindi: सिख गुरु) are the spiritual masters or sources of learning of Sikhism, who es  
-
 ### [Sirio Carrapa](./sirio-carrapa.md)
 **Website:** [https://en.wikipedia.org/wiki/Sirio_Carrapa](https://en.wikipedia.org/wiki/Sirio_Carrapa)  
 **Core teachings:** Sirio Carrapa — spiritual teacher documented on Wikipedia.  
@@ -765,10 +677,6 @@ last_updated: "2026-06-01"
 ### [Wahiduddin Khan](./wahiduddin-khan.md)
 **Website:** [https://en.wikipedia.org/wiki/Wahiduddin_Khan](https://en.wikipedia.org/wiki/Wahiduddin_Khan)  
 **Core teachings:** Wahiduddin Khan — spiritual teacher documented on Wikipedia.  
-
-### [Waking Down in Mutuality](./waking-down-in-mutuality.md)
-**Website:** [https://en.wikipedia.org/wiki/Waking_Down_in_Mutuality](https://en.wikipedia.org/wiki/Waking_Down_in_Mutuality)  
-**Core teachings:** Waking Down in Mutuality — spiritual teacher documented on Wikipedia.  
 
 ### [Wayne Teasdale](./wayne-teasdale.md)
 **Website:** [https://en.wikipedia.org/wiki/Wayne_Teasdale](https://en.wikipedia.org/wiki/Wayne_Teasdale)  

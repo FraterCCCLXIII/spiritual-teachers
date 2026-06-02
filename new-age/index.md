@@ -1,13 +1,13 @@
 ---
 id: new-age-index
 title: "New Age"
-description: "101 teachers"
+description: "88 teachers"
 last_updated: "2026-06-01"
 ---
 
 # New Age
 
-**101 teachers** &nbsp;|&nbsp; 🟢 65 living &nbsp;|&nbsp; ⚫ 36 historical
+**88 teachers** &nbsp;|&nbsp; 🟢 52 living &nbsp;|&nbsp; ⚫ 36 historical
 
 ---
 
@@ -16,10 +16,6 @@ last_updated: "2026-06-01"
 ### [Amma (Mata Amritanandamayi)](./amma.md)
 **Website:** [https://www.amma.org/](https://www.amma.org/)  
 **Core teachings:** Indian spiritual leader known for embracing devotees and humanitarian work.  
-
-### [Amrita Rawat](./amrita-rawat.md)
-**Website:** [https://en.wikipedia.org/wiki/Amrita_Rawat](https://en.wikipedia.org/wiki/Amrita_Rawat)  
-**Core teachings:** Amrita Rawat — spiritual teacher documented on Wikipedia.  
 
 ### [Andrew Weil](./andrew-weil.md)
 **Website:** [https://drweil.com/](https://drweil.com/)  
@@ -36,10 +32,6 @@ last_updated: "2026-06-01"
 ### [Baskaran Pillai](./baskaran-pillai.md)
 **Website:** [https://www.pillaicenter.com/](https://www.pillaicenter.com/)  
 **Core teachings:** Founder of Pillai Center teaching Tamil Siddha traditions.  
-
-### [Bibliography of Prem Rawat and related organizations](./bibliography-of-prem-rawat-and-related-organizations.md)
-**Website:** [https://en.wikipedia.org/wiki/Bibliography_of_Prem_Rawat_and_related_organizations](https://en.wikipedia.org/wiki/Bibliography_of_Prem_Rawat_and_related_organizations)  
-**Core teachings:** Bibliography of Prem Rawat and related organizations lists bibliographical material regarding Prem Rawat and organizatio  
 
 ### [Brian Weiss](./brian-weiss.md)
 **Website:** [https://www.brianweiss.com/](https://www.brianweiss.com/)  
@@ -60,10 +52,6 @@ last_updated: "2026-06-01"
 **Website:** [https://peacefulwarrior.com/](https://peacefulwarrior.com/)  
 **Core teachings:** Author of Way of the Peaceful Warrior blending athletic discipline and spiritual allegory.  
 
-### [Divine Light Mission](./divine-light-mission.md)
-**Website:** [https://en.wikipedia.org/wiki/Divine_Light_Mission](https://en.wikipedia.org/wiki/Divine_Light_Mission)  
-**Core teachings:** The Divine Light Mission (Divya Sandesh Parishad; DLM) was an organization founded in 1960 by guru Hans Ji Maharaj for h  
-
 ### [don Miguel Ruiz](./don-miguel-ruiz.md)
 **Website:** [https://www.miguelruiz.com/](https://www.miguelruiz.com/)  
 **Core teachings:** Author of The Four Agreements from Toltec shamanic tradition.  
@@ -75,10 +63,6 @@ last_updated: "2026-06-01"
 ### [Eben Alexander](./eben-alexander.md)
 **Website:** [https://ebenalexander.com/](https://ebenalexander.com/)  
 **Core teachings:** Neurosurgeon author of Proof of Heaven describing a transformative NDE.  
-
-### [Elan Vital (organization)](./elan-vital.md)
-**Website:** [https://en.wikipedia.org/wiki/Elan_Vital_%28organization%29](https://en.wikipedia.org/wiki/Elan_Vital_%28organization%29)  
-**Core teachings:** Elan Vital is the name shared by several organizations that support the work of Prem Rawat, a spiritual leader also know  
 
 ### [Esther Hicks](./esther-hicks.md)
 **Website:** [https://www.abraham-hicks.com/](https://www.abraham-hicks.com/)  
@@ -140,10 +124,6 @@ last_updated: "2026-06-01"
 **Website:** [https://www.kryon.com/](https://www.kryon.com/)  
 **Core teachings:** Channeler of Kryon messages since 1989, prolific New Age author.  
 
-### [Lord of the Universe](./lord-of-the-universe.md)
-**Website:** [https://en.wikipedia.org/wiki/Lord_of_the_Universe](https://en.wikipedia.org/wiki/Lord_of_the_Universe)  
-**Core teachings:** Lord of the Universe is a 1974 American documentary film about Prem Rawat (at the time known as Guru Maharaj Ji) at an e  
-
 ### [Marc Gafni](./marc-gafni.md)
 **Core teachings:** Former rabbi and integral spirituality teacher; controversial public figure.  
 
@@ -155,14 +135,6 @@ last_updated: "2026-06-01"
 **Website:** [https://www.newmessage.org/](https://www.newmessage.org/)  
 **Core teachings:** Claimed receiver of the New Message from God; author of Steps to Knowledge.  
 
-### [Millennium '73](./millennium-73.md)
-**Website:** [https://en.wikipedia.org/wiki/Millennium_%2773](https://en.wikipedia.org/wiki/Millennium_%2773)  
-**Core teachings:** Millennium '73 — spiritual teacher documented on Wikipedia.  
-
-### [Navi Rawat](./navi-rawat.md)
-**Website:** [https://en.wikipedia.org/wiki/Navi_Rawat](https://en.wikipedia.org/wiki/Navi_Rawat)  
-**Core teachings:** Navi Rawat — spiritual teacher documented on Wikipedia.  
-
 ### [Neale Donald Walsch](./neale-donald-walsch.md)
 **Website:** [https://www.nealedonaldwalsch.com/](https://www.nealedonaldwalsch.com/)  
 **Core teachings:** Author of the Conversations with God series channeling divine dialogue.  
@@ -170,10 +142,6 @@ last_updated: "2026-06-01"
 ### [Om Swami](./om-swami.md)
 **Website:** [https://omswami.com/](https://omswami.com/)  
 **Core teachings:** Monk and author on meditation and monastic life.  
-
-### [Outline of Prem Rawat](./outline-of-prem-rawat.md)
-**Website:** [https://en.wikipedia.org/wiki/Outline_of_Prem_Rawat](https://en.wikipedia.org/wiki/Outline_of_Prem_Rawat)  
-**Core teachings:** Outline of Prem Rawat — spiritual teacher documented on Wikipedia.  
 
 ### [Patrizia Norelli-Bachelet](./patrizia-norelli-bachelet.md)
 **Born:** 1938  
@@ -207,20 +175,12 @@ last_updated: "2026-06-01"
 **Website:** [https://www.sheldrake.org/](https://www.sheldrake.org/)  
 **Core teachings:** Biologist proposing morphic fields and morphic resonance; controversial science-spirituality figure.  
 
-### [Sacred Journeys](./sacred-journeys.md)
-**Website:** [https://en.wikipedia.org/wiki/Sacred_Journeys](https://en.wikipedia.org/wiki/Sacred_Journeys)  
-**Core teachings:** Sacred Journeys: The Conversion of Young Americans to Divine Light Mission is a sociological  book about the adherents o  
-
 ### [Satpal Maharaj](./satpal-maharaj.md)
 **Website:** [https://en.wikipedia.org/wiki/Satpal_Maharaj](https://en.wikipedia.org/wiki/Satpal_Maharaj)  
 **Core teachings:** Satpal Maharaj — spiritual teacher documented on Wikipedia.  
 
 ### [Shaleia Divine](./shaleia-divine.md)
 **Core teachings:** Co-leader of Twin Flames Universe.  
-
-### [Soul Rush](./soul-rush.md)
-**Website:** [https://en.wikipedia.org/wiki/Soul_Rush](https://en.wikipedia.org/wiki/Soul_Rush)  
-**Core teachings:** Soul Rush — spiritual teacher documented on Wikipedia.  
 
 ### [Sri Sri Ravi Shankar](./sri-sri-ravi-shankar.md)
 **Website:** [https://www.srisriravishankar.org/](https://www.srisriravishankar.org/)  
@@ -234,17 +194,9 @@ last_updated: "2026-06-01"
 **Website:** [https://starhawk.org/](https://starhawk.org/)  
 **Core teachings:** Author of The Spiral Dance and co-founder of the Reclaiming witchcraft tradition.  
 
-### [Teachings of Prem Rawat](./teachings-of-prem-rawat.md)
-**Website:** [https://en.wikipedia.org/wiki/Teachings_of_Prem_Rawat](https://en.wikipedia.org/wiki/Teachings_of_Prem_Rawat)  
-**Core teachings:** Teachings of Prem Rawat — spiritual teacher documented on Wikipedia.  
-
 ### [Teal Swan](./teal-swan.md)
 **Website:** [https://tealswan.com/](https://tealswan.com/)  
 **Core teachings:** Self-help influencer known for shadow work content and large YouTube following.  
-
-### [Techniques of Knowledge](./techniques-of-knowledge.md)
-**Website:** [https://en.wikipedia.org/wiki/Techniques_of_Knowledge](https://en.wikipedia.org/wiki/Techniques_of_Knowledge)  
-**Core teachings:** Techniques of Knowledge — spiritual teacher documented on Wikipedia.  
 
 ### [Tomislav Vlašić](./tomislav-vlasic.md)
 **Core teachings:** Former leader associated with New Age communities in Europe.  
@@ -255,10 +207,6 @@ last_updated: "2026-06-01"
 
 ### [Vadim Zeland](./vadim-zeland.md)
 **Core teachings:** Russian author of Reality Transurfing series on parallel realities and intention.  
-
-### [Who Is Guru Maharaj Ji?](./who-is-guru-maharaj-ji.md)
-**Website:** [https://en.wikipedia.org/wiki/Who_Is_Guru_Maharaj_Ji%3F](https://en.wikipedia.org/wiki/Who_Is_Guru_Maharaj_Ji%3F)  
-**Core teachings:** Who Is Guru Maharaj Ji? — spiritual teacher documented on Wikipedia.  
 
 ### [Zinovia Dushkova](./zinovia-dushkova.md)
 **Core teachings:** Russian author on hidden Mahatma teachings.  

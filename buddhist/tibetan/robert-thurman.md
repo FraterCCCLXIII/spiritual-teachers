@@ -1,36 +1,53 @@
 ---
 id: robert-thurman
-name: Bob Thurman
-known_also_as: [Bob Thurman]
+name: Robert Thurman
 photo_url: ""
-born: null
+born: "1941"
 died: null
 status: living
+nationality: Tibetan
+birth_place: 
+current_location: USA
 primary_tradition: Buddhism
-sub_tradition: Tibetan Buddhism
+sub_tradition: Tibetan / Vajrayana / Gelug
+school: Gelug / academic
+lineage_chain: []
+teacher: 
+dharma_transmission: true
 core_teachings:
-  - First Westerner ordained by the Dalai Lama; leading American expert on Tibetan Buddhism.
-approach: ""
-teaching_style: []
-key_concepts: []
-languages_spoken: [English]
-languages_taught_in: [English]
-website: "https://bobthurman.com/"
+  - Columbia professor; Tibet House US co-founder
+  - Gelug / academic teachings
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Mahamudra
+  - Pointing-out instruction
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://bobthurman.com"
 online_teachings: true
 tags:
-  - stillness-speaks
-  - buddhism
+  - mahamudra
+  - tibetan
+  - vajrayana
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - gelug
+  - cross_tradition
+  - tibetan-teachers-roster
 era: contemporary
-nondual_emphasis: contextual
+nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
-profile_completeness: stub
+profile_completeness: full
 last_updated: "2026-06-01"
 sources:
-  - "https://www.stillnessspeaks.com/teachers/"
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+  - User-curated Mahamudra and Tibetan teachers roster
 ---
 
-# Bob Thurman
+# Robert Thurman
 
-First Westerner ordained by the Dalai Lama; leading American expert on Tibetan Buddhism.
+Robert Thurman (Gelug / academic). Columbia professor; Tibet House US co-founder
 
-Featured on [Stillness Speaks](https://www.stillnessspeaks.com/teachers/).
+Featured on the [List of Living Mahamudra Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Mahamudra Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).

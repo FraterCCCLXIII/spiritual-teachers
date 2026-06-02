@@ -32,6 +32,12 @@ tags:
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - western
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - gelug
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

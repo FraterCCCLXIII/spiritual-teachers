@@ -2,7 +2,7 @@
 id: chokyi-nyima-rinpoche
 name: Chökyi Nyima Rinpoche
 photo_url: ""
-born: null
+born: "1951"
 died: null
 status: living
 nationality: Tibetan
@@ -26,7 +26,7 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://shedrub.org"
 online_teachings: true
 tags:
   - dzogchen
@@ -34,6 +34,12 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-nepal
+  - user-curated-dzogchen
+  - nyingma
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - kagyu
+  - mahamudra_primary
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

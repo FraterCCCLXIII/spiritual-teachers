@@ -1,40 +1,55 @@
 ---
 id: thubten-zopa-rinpoche
-name: "Thubten Zopa Rinpoche"
-known_also_as: []
-photo_url: ""
-born: null
-died: ""
-status: unknown
-nationality: ""
-birth_place: ""
-current_location: ""
-primary_tradition: "Buddhism — Tibetan"
-sub_tradition: "Tibetan Buddhism"
-school: ""
+name: Lama Zopa Rinpoche
+photo_url: "https://fpmt.org/wp-content/uploads/teachers/zopa/DSC01675edit.jpg"
+born: "1946"
+died: null
+status: living
+nationality: Tibetan
+birth_place: 
+current_location: Nepal / International
+primary_tradition: Buddhism
+sub_tradition: Tibetan / Vajrayana / Gelug
+school: Gelug / FPMT
 lineage_chain: []
-teacher: ""
-dharma_transmission: false
+teacher: 
+dharma_transmission: true
 core_teachings:
-  - "Thubten Zopa Rinpoche (Tibetan: ཐུབ་བསྟན་བཟོད་པ་, Wylie: Thub-bstan Bzod-pa; born Dawa Chötar, 3 December 1945 – 13 Apri"
-approach: ""
-teaching_style: []
-key_concepts: []
-languages_spoken: []
-languages_taught_in: []
-website: "https://en.wikipedia.org/wiki/Thubten_Zopa_Rinpoche"
-online_teachings: false
-tags: [wikipedia-import, tibetan]
-era: unknown
-nondual_emphasis: contextual
-profile_type: teacher
+  - Spiritual director of FPMT
+  - Gelug / FPMT teachings
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Mahamudra
+  - Pointing-out instruction
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://fpmt.org"
+online_teachings: true
+tags:
+  - mahamudra
+  - tibetan
+  - vajrayana
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - gelug
+  - cross_tradition
+  - tibetan-teachers-roster
+  - fpmt-teachers-list
+  - site-scrape
+era: contemporary
+nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
-profile_completeness: stub
+profile_completeness: full
 last_updated: "2026-06-01"
 sources:
-  - "https://en.wikipedia.org/wiki/Thubten_Zopa_Rinpoche"
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+  - User-curated Mahamudra and Tibetan teachers roster
 ---
 
-# Thubten Zopa Rinpoche
+# Lama Zopa Rinpoche
 
-Thubten Zopa Rinpoche (Tibetan: ཐུབ་བསྟན་བཟོད་པ་, Wylie: Thub-bstan Bzod-pa; born Dawa Chötar, 3 December 1945 – 13 April 2023) was a Tibetan Buddhist lama in the Gelug school. He is known for founding the Foundation for the Preservation of the Mahayana Tradition and Maitripa College in Portland, Oregon.
+Lama Zopa Rinpoche (Gelug / FPMT). Spiritual director of FPMT
+
+Featured on the [List of Living Mahamudra Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Mahamudra Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).

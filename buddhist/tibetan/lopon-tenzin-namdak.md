@@ -25,13 +25,15 @@ key_concepts:
   - Rigpa
 languages_spoken: ['Tibetan', 'English']
 languages_taught_in: ['English', 'Tibetan']
-website: ""
+website: "https://ligmincha.org"
 online_teachings: true
 tags:
   - dzogchen
   - tibetan
   - vajrayana
   - dzogchen-teachers-list
+  - user-curated-dzogchen
+  - bon
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

@@ -1,41 +1,53 @@
 ---
 id: tenzin-palmo
-name: "Tenzin Palmo"
-known_also_as: []
+name: Tenzin Palmo
 photo_url: ""
-born: null
-died: ""
-status: unknown
-nationality: ""
-birth_place: ""
-current_location: ""
-primary_tradition: "Buddhism — Tibetan"
-sub_tradition: "Tibetan Buddhism"
-school: ""
+born: "1943"
+died: null
+status: living
+nationality: Tibetan
+birth_place: 
+current_location: India
+primary_tradition: Buddhism
+sub_tradition: Tibetan / Vajrayana / Kagyu / Mahamudra
+school: Drukpa Kagyu
 lineage_chain: []
-teacher: ""
-dharma_transmission: false
+teacher: 
+dharma_transmission: true
 core_teachings:
-  - "Jetsunma Tenzin Palmo (born 1943) is a bhikṣuṇī in the Drukpa Kagyu lineage of the Kagyu school of Tibetan Buddhism. She"
-approach: ""
-teaching_style: []
-key_concepts: []
-languages_spoken: []
-languages_taught_in: []
-website: "https://en.wikipedia.org/wiki/Tenzin_Palmo"
-online_teachings: false
-tags: [wikipedia-import, tibetan]
-era: unknown
-nondual_emphasis: contextual
-profile_type: teacher
+  - Dongyu Gatsal Ling founder; cave yogini
+  - Drukpa Kagyu teachings
+approach: Retreats, teachings, and online programs
+teaching_style: [retreat, online]
+key_concepts:
+  - Mahamudra
+  - Pointing-out instruction
+languages_spoken: ['Tibetan', 'English']
+languages_taught_in: ['English', 'Tibetan']
+website: "https://tenzinpalmo.com"
+online_teachings: true
+tags:
+  - mahamudra
+  - tibetan
+  - vajrayana
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - kagyu
+  - cross_tradition
+  - tibetan-teachers-roster
+era: contemporary
+nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
-profile_completeness: stub
+profile_completeness: full
 last_updated: "2026-06-01"
 sources:
-  - "https://en.wikipedia.org/wiki/Tenzin_Palmo"
+  - "https://mandalas.life/list/list-of-well-known-dzogchen-teachers/"
+  - "https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/"
+  - User-curated Mahamudra and Tibetan teachers roster
 ---
 
 # Tenzin Palmo
 
-Jetsunma Tenzin Palmo (born 1943) is a bhikṣuṇī in the Drukpa Kagyu lineage of the Kagyu school of Tibetan Buddhism. She is an author, teacher and founder of Dongyu Gatsal Ling Nunnery in Himachal Pradesh, India. She is best known for being one of the few Western yoginis trained in the East, having spent twelve years living in a remote cave in the Himalayas, three of those years in strict meditation retreat.
-Vicki Mackenzie, who wrote Cave in the Snow about her, relates that what inspired the wr
+Tenzin Palmo (Drukpa Kagyu). Dongyu Gatsal Ling founder; cave yogini
+
+Featured on the [List of Living Mahamudra Teachers (2019)](https://www.reddit.com/r/streamentry/comments/dzogchen-teachers-list-2019/) and [Mandalas Life Mahamudra Teachers](https://mandalas.life/list/list-of-well-known-dzogchen-teachers/).

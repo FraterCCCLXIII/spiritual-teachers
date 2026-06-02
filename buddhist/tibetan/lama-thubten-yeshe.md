@@ -2,7 +2,7 @@
 id: lama-thubten-yeshe
 name: Lama Thubten Yeshe
 known_also_as: ["Lama Yeshe","Thubten Yeshe"]
-photo_url: ""
+photo_url: "https://fpmt.org/wp-content/uploads/teachers/yeshe/ly-zurich-78-m.jpg"
 born: "1935-12-21"
 died: "1984-03-03"
 status: deceased
@@ -63,7 +63,7 @@ era: modern
 nondual_emphasis: moderate
 docusaurus_category: buddhist/tibetan
 profile_completeness: full
-last_updated: "2026-05-31"
+last_updated: "2026-06-01"
 sources:
   - "https://en.wikipedia.org/wiki/Thubten_Yeshe"
   - "https://www.fpmt.org/"

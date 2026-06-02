@@ -2,7 +2,7 @@
 id: pema-khandro
 name: Pema Khandro
 photo_url: ""
-born: null
+born: "1975"
 died: null
 status: living
 nationality: American
@@ -34,6 +34,11 @@ tags:
   - vajrayana
   - dzogchen-teachers-list
   - region-united-states
+  - user-curated-dzogchen
+  - nyingma
+  - mahamudra-teachers-list
+  - user-curated-mahamudra
+  - mahamudra_associated
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan

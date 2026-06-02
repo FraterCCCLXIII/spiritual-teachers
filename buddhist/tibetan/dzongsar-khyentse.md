@@ -63,7 +63,7 @@ films:
   - "Travelers and Magicians (2003)"
   - "Vara: A Blessing (2013)"
 influenced_by: [Dilgo Khyentse Rinpoche, Dudjom Rinpoche, Sakya Trizin]
-tags: [buddhism, tibetan, vajrayana, nyingma, sakya, rime, contemporary, film, madhyamaka]
+tags: [buddhism, tibetan, vajrayana, nyingma, sakya, rime, contemporary, film, madhyamaka, mahamudra-teachers-list, user-curated-mahamudra, cross_tradition, tibetan-teachers-roster]
 era: contemporary
 nondual_emphasis: high
 docusaurus_category: buddhist/tibetan
